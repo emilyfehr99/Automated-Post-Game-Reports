@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-11-29T22:47:58 · real_data_only · 867 skaters · 32 teams
+Generated 2026-11-30T15:33:58 · real_data_only · 868 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -15,7 +15,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 1. **Samuel Helenius** — 9.88  (LAK, F, n=21, 13 gp)
 2. **Marcus Foligno** — 7.73  (MIN, F, n=28, 15 gp)
 3. **Scott Sabourin** — 6.51  (TBL, F, n=15, 10 gp)
-4. **Paul Cotter** — 6.26  (VAN, F, n=52, 27 gp)
+4. **Paul Cotter** — 6.38  (VAN, F, n=54, 28 gp)
 5. **Michael Brandsegg-Nygård** — 5.96  (DET, F, n=64, 26 gp)
 
 ## Controlled entries / 60 (all) (`controlled_entries_per_60`)
@@ -36,7 +36,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 1. **Samuel Helenius** — 9.88  (LAK, F, n=21, 13 gp)
 2. **Marcus Foligno** — 7.73  (MIN, F, n=28, 15 gp)
 3. **Scott Sabourin** — 6.51  (TBL, F, n=15, 10 gp)
-4. **Paul Cotter** — 6.26  (VAN, F, n=52, 27 gp)
+4. **Paul Cotter** — 6.38  (VAN, F, n=54, 28 gp)
 5. **Michael Brandsegg-Nygård** — 5.96  (DET, F, n=64, 26 gp)
 
 ## F · Ctrl entry % rank (`f_controlled_entry_pct_rank`)
@@ -48,8 +48,8 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 
 ## F · Ctrl entry residual (`f_controlled_entry_pct_residual`)
 1. **Corey Perry** — 30.6  (LAK, F, n=16, 19 gp)
-2. **Egor Chinakhov** — 29.8  (PIT, F, n=27, 19 gp)
-3. **Noah Ostlund** — 29.6  (BUF, F, n=26, 23 gp)
+2. **Egor Chinakhov** — 29.9  (PIT, F, n=27, 19 gp)
+3. **Noah Ostlund** — 29.7  (BUF, F, n=26, 23 gp)
 4. **Seth Jarvis** — 29.1  (CAR, F, n=16, 15 gp)
 5. **Viktor Arvidsson** — 28.5  (DET, F, n=35, 26 gp)
 
@@ -75,18 +75,18 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **Matthew Schaefer** — 1.29  (NYI, D, n=15, 26 gp)
 
 ## D · DZ→ctrl exit % rank (`d_dz_retrieval_to_controlled_exit_pct_rank`)
-1. **Matthew Schaefer** — 28.2  (NYI, D, n=15, 26 gp)
+1. **Matthew Schaefer** — 28.3  (NYI, D, n=15, 26 gp)
 2. **Sam Rinzel** — 28.1  (CHI, D, n=8, 26 gp)
 3. **Philip Broberg** — 28.1  (STL, D, n=8, 27 gp)
-4. **K'Andre Miller** — 27.5  (CAR, D, n=12, 25 gp)
+4. **K'Andre Miller** — 27.6  (CAR, D, n=12, 25 gp)
 5. **Dylan Samberg** — 24.1  (WPG, D, n=11, 28 gp)
 
 ## D · Ctrl entry residual (`d_controlled_entry_pct_residual`)
-1. **J.J. Moser** — 26.8  (TBL, D, n=15, 26 gp)
-2. **Victor Hedman** — 21.2  (TBL, D, n=18, 21 gp)
-3. **Jamie Drysdale** — 20.9  (PHI, D, n=19, 29 gp)
-4. **Logan Stanley** — 20.5  (NYI, D, n=16, 24 gp)
-5. **Ben Chiarot** — 17.5  (DET, D, n=23, 26 gp)
+1. **J.J. Moser** — 26.7  (TBL, D, n=15, 26 gp)
+2. **Victor Hedman** — 21.1  (TBL, D, n=18, 21 gp)
+3. **Jamie Drysdale** — 20.8  (PHI, D, n=19, 29 gp)
+4. **Logan Stanley** — 20.4  (NYI, D, n=16, 24 gp)
+5. **Ben Chiarot** — 17.4  (DET, D, n=23, 26 gp)
 
 ## Controlled entry % (secondary, regressed n≥25) (`controlled_entry_pct_secondary`)
 1. **Brandon Hagel** — 78.6  (TBL, F, n=52, raw=86.5)
@@ -98,7 +98,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 ## Team · Ctrl entry% lead−trail (`score_ctrl_delta`)
 1. **SJS** — 13.1  (29 gp)
 2. **MIN** — 12.5  (29 gp)
-3. **VAN** — 11.5  (28 gp)
+3. **VAN** — 12.0  (29 gp)
 4. **BUF** — 10.8  (26 gp)
 5. **LAK** — 10.3  (24 gp)
 
@@ -113,8 +113,8 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 1. **OTT** — 1.36  (28 gp)
 2. **EDM** — 0.83  (29 gp)
 3. **COL** — 0.65  (26 gp)
-4. **BOS** — 0.64  (25 gp)
-5. **STL** — 0.59  (27 gp)
+4. **STL** — 0.59  (27 gp)
+5. **BOS** — 0.54  (26 gp)
 
 ## Team · P3−P1 entries / game (`p3_minus_p1_entries`)
 1. **COL** — 0.76  (26 gp)
