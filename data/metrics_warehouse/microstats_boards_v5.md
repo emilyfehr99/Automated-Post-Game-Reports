@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-12-06T21:56:35 · real_data_only · 880 skaters · 32 teams
+Generated 2026-12-06T22:48:22 · real_data_only · 880 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -19,7 +19,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **Paul Cotter** — 6.07  (VAN, F, n=59, 31 gp)
 
 ## Controlled entries / 60 (all) (`controlled_entries_per_60`)
-1. **Avery Hayes** — 7.03  (PIT, F, n=14, 6 gp)
+1. **Avery Hayes** — 7.03  (PIT, F, n=14, 7 gp)
 2. **Brandon Hagel** — 6.0  (TBL, F, n=52, 22 gp)
 3. **Anton Silaev** — 5.61  (NJD, D, n=11, 6 gp)
 4. **Ryan Leonard** — 5.54  (WSH, F, n=52, 27 gp)
@@ -47,10 +47,10 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **Matt Coronato** — 75.8  (CGY, F, n=39, 31 gp)
 
 ## F · Ctrl entry residual (`f_controlled_entry_pct_residual`)
-1. **Victor Olofsson** — 34.0  (VGK, F, n=16, 18 gp)
+1. **Victor Olofsson** — 33.9  (VGK, F, n=16, 18 gp)
 2. **Seth Jarvis** — 32.0  (CAR, F, n=22, 18 gp)
 3. **Corey Perry** — 31.6  (LAK, F, n=18, 21 gp)
-4. **Egor Chinakhov** — 30.2  (PIT, F, n=27, 19 gp)
+4. **Egor Chinakhov** — 30.1  (PIT, F, n=27, 19 gp)
 5. **Noah Ostlund** — 29.3  (BUF, F, n=26, 23 gp)
 
 ## D · Exits / 60 (`d_exits_per_60`)
@@ -71,7 +71,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 1. **Artem Duda** — 2.46  (UTA, D, n=6, 9 gp)
 2. **Luke Hughes** — 1.71  (NJD, D, n=21, 30 gp)
 3. **K'Andre Miller** — 1.5  (CAR, D, n=15, 28 gp)
-4. **Sam Dickinson** — 1.49  (SJS, D, n=13, 28 gp)
+4. **Sam Dickinson** — 1.49  (SJS, D, n=13, 29 gp)
 5. **Kaiden Guhle** — 1.38  (MTL, D, n=11, 22 gp)
 
 ## D · DZ→ctrl exit % rank (`d_dz_retrieval_to_controlled_exit_pct_rank`)
@@ -83,7 +83,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 
 ## D · Ctrl entry residual (`d_controlled_entry_pct_residual`)
 1. **J.J. Moser** — 26.8  (TBL, D, n=16, 28 gp)
-2. **Victor Hedman** — 21.2  (TBL, D, n=18, 21 gp)
+2. **Victor Hedman** — 21.3  (TBL, D, n=18, 21 gp)
 3. **Logan Stanley** — 20.6  (NYI, D, n=16, 27 gp)
 4. **Ben Chiarot** — 18.1  (DET, D, n=24, 29 gp)
 5. **Denton Mateychuk** — 17.7  (CBJ, D, n=22, 23 gp)
@@ -92,18 +92,18 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 1. **Colton Parayko** — 79.2  (STL, D, n=35, raw=91.4)
 2. **Brandon Hagel** — 78.6  (TBL, F, n=52, raw=86.5)
 3. **Roman Josi** — 77.9  (NSH, D, n=36, raw=88.9)
-4. **Dougie Hamilton** — 77.5  (NJD, D, n=35, raw=88.6)
+4. **Dougie Hamilton** — 77.6  (NJD, D, n=35, raw=88.6)
 5. **Lucas Raymond** — 76.8  (DET, F, n=46, raw=84.8)
 
 ## Team · Ctrl entry% lead−trail (`score_ctrl_delta`)
-1. **SJS** — 13.9  (32 gp)
+1. **SJS** — 13.6  (33 gp)
 2. **MIN** — 11.8  (32 gp)
 3. **BUF** — 11.2  (29 gp)
 4. **VAN** — 11.1  (32 gp)
 5. **TBL** — 9.9  (28 gp)
 
 ## Team · Dump recovery% lead−trail (`score_dump_delta`)
-1. **PIT** — 14.6  (29 gp)
+1. **PIT** — 13.9  (30 gp)
 2. **CHI** — 6.3  (30 gp)
 3. **CAR** — 4.8  (29 gp)
 4. **OTT** — 4.0  (31 gp)
@@ -119,9 +119,9 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 ## Team · P3−P1 entries / game (`p3_minus_p1_entries`)
 1. **COL** — 0.72  (29 gp)
 2. **UTA** — 0.25  (32 gp)
-3. **SJS** — 0.09  (32 gp)
-4. **SEA** — 0.0  (27 gp)
-5. **EDM** — -0.09  (31 gp)
+3. **SEA** — 0.0  (27 gp)
+4. **EDM** — -0.09  (31 gp)
+5. **SJS** — -0.09  (33 gp)
 
 ## Team · Rush chain avg length (`rush_chain_len`)
 1. **WSH** — 1.45  (27 gp)
@@ -145,11 +145,11 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **TBL: Carlson-Kucherov-Guentzel-Point-Hagel** — 4.75  (TBL, n=44, 8 gp)
 
 ## Goalie · rebound-diet × opp slot pressure (higher=worse) (`goalie_rebound_diet_x_slot`)
-1. **Alex Nedeljkovic** — 3.336  (SJS, 12 gp, rebCtrl=0.8833)
+1. **Alex Nedeljkovic** — 3.317  (SJS, 12 gp, rebCtrl=0.8833)
 2. **Semyon Varlamov** — 3.254  (NYI, 10 gp, rebCtrl=0.8745)
 3. **Igor Shesterkin** — 3.033  (NYR, 5 gp, rebCtrl=0.8716)
-4. **Yaroslav Askarov** — 2.95  (SJS, 21 gp, rebCtrl=0.8968)
-5. **Laurent Brossoit** — 2.942  (ANA, 8 gp, rebCtrl=0.8788)
+4. **Laurent Brossoit** — 2.942  (ANA, 8 gp, rebCtrl=0.8788)
+5. **Yaroslav Askarov** — 2.933  (SJS, 21 gp, rebCtrl=0.8968)
 
 ## Goalie · best rebound diet × slot (lower=better) (`goalie_rebound_diet_best`)
 1. **Casey DeSmith** — 1.129  (DAL, 8 gp, rebCtrl=0.9464)
