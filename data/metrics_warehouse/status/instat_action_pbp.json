@@ -1,0 +1,17 @@
+{
+  "pbp_dir": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/instat_pbp",
+  "csv_count": 0,
+  "ready": false,
+  "gear1_available": [
+    "passes_to_slot",
+    "successful_entries_instat_tagged"
+  ],
+  "pending_action_pbp": [
+    "puck_battle_win_pct_by_zone",
+    "botched_retrievals_instat",
+    "fc_to_shot_pct_true"
+  ],
+  "ingest_hint": "Drop NHL InStat match PBP CSVs into curated/instat_pbp/ (via automated-scraping player_cards/instat_pbp_fetch.py), then re-run this module.",
+  "ok": false,
+  "reason": "no_instat_pbp_csvs"
+}

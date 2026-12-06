@@ -1,0 +1,34 @@
+{
+  "updated_at": "2026-12-06T21:52:19",
+  "stores": {
+    "teams": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/teams_season.json",
+    "skaters_nhl_pbp": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/skaters_season.json",
+    "skaters_instat": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/skaters/instat_season_flat.json",
+    "goalies_lld": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/goalies_season.json",
+    "goalies_instat_league": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/goalies/instat_league.json",
+    "goalies_instat_aggs": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/goalies/instat_aggs.json",
+    "status_instat": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/status/instat.json",
+    "status_lld": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/status/lld_goalies.json"
+  },
+  "build": {
+    "lld_goalies": {
+      "ok": true,
+      "result": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/goalies/lld_season.json"
+    },
+    "skater_pbp": {
+      "ok": true,
+      "result": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/skaters/nhl_pbp_microstats.json"
+    },
+    "apgr_teams": {
+      "ok": true,
+      "result": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/teams/nhl_combined.json"
+    },
+    "instat": {
+      "skipped": true,
+      "disconnected": true,
+      "cached_skater_rows": 1316,
+      "cached_season_id": 38,
+      "cache_mtime": "2026-12-06T21:51:52"
+    }
+  }
+}

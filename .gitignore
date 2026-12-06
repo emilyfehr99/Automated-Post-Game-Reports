@@ -104,3 +104,8 @@ outputs/
 !data/outcome_skip_game_ids.json
 !data/starting_goalies_consensus_cache.json
 !data/score_model_tuning.json
+
+# Metrics warehouse curated publish (hub CI syncs JSON here)
+!data/metrics_warehouse/
+!data/metrics_warehouse/**/*.json
+!data/metrics_warehouse/**/*.md

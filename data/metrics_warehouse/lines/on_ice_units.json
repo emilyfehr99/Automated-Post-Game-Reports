@@ -1,0 +1,7276 @@
+{
+  "updated_at": "2026-12-06T21:52:30",
+  "line_count": 316,
+  "game_count": 475,
+  "lines": {
+    "TOR:8476853-8478178-8478458-8479318-8480893": {
+      "line_id": "TOR:8476853-8478178-8478458-8479318-8480893",
+      "team": "TOR",
+      "player_ids": [
+        8476853,
+        8478178,
+        8478458,
+        8479318,
+        8480893
+      ],
+      "events": 33,
+      "sc_for": 18,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.6,
+        "sc_for_per_game": 3.6,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 6.6
+      }
+    },
+    "TOR:8475166-8477939-8478178-8479318-8480893": {
+      "line_id": "TOR:8475166-8477939-8478178-8479318-8480893",
+      "team": "TOR",
+      "player_ids": [
+        8475166,
+        8477939,
+        8478178,
+        8479318,
+        8480893
+      ],
+      "events": 47,
+      "sc_for": 41,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 12,
+      "rates": {
+        "sc_diff_per_game": 2.92,
+        "sc_for_per_game": 3.42,
+        "sc_against_per_game": 0.5,
+        "events_per_game": 3.92
+      }
+    },
+    "TOR:8475166-8476853-8477939-8478178-8486067": {
+      "line_id": "TOR:8475166-8476853-8477939-8478178-8486067",
+      "team": "TOR",
+      "player_ids": [
+        8475166,
+        8476853,
+        8477939,
+        8478178,
+        8486067
+      ],
+      "events": 24,
+      "sc_for": 15,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.2,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 1.8,
+        "events_per_game": 4.8
+      }
+    },
+    "CAR:8475791-8480336-8480817-8482702-8482809": {
+      "line_id": "CAR:8475791-8480336-8480817-8482702-8482809",
+      "team": "CAR",
+      "player_ids": [
+        8475791,
+        8480336,
+        8480817,
+        8482702,
+        8482809
+      ],
+      "events": 61,
+      "sc_for": 36,
+      "sc_against": 25,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 12,
+      "rates": {
+        "sc_diff_per_game": 0.92,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 2.08,
+        "events_per_game": 5.08
+      }
+    },
+    "FLA:8477495-8478859-8480185-8482113-8483771": {
+      "line_id": "FLA:8477495-8478859-8480185-8482113-8483771",
+      "team": "FLA",
+      "player_ids": [
+        8477495,
+        8478859,
+        8480185,
+        8482113,
+        8483771
+      ],
+      "events": 42,
+      "sc_for": 24,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 12,
+      "rates": {
+        "sc_diff_per_game": 0.5,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 1.5,
+        "events_per_game": 3.5
+      }
+    },
+    "CAR:8473533-8476921-8476958-8477940-8478970": {
+      "line_id": "CAR:8473533-8476921-8476958-8477940-8478970",
+      "team": "CAR",
+      "player_ids": [
+        8473533,
+        8476921,
+        8476958,
+        8477940,
+        8478970
+      ],
+      "events": 27,
+      "sc_for": 12,
+      "sc_against": 15,
+      "goals_for": 1,
+      "goals_against": 2,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": -0.3,
+        "sc_for_per_game": 1.2,
+        "sc_against_per_game": 1.5,
+        "events_per_game": 2.7
+      }
+    },
+    "FLA:8477409-8477495-8477935-8478859-8479314": {
+      "line_id": "FLA:8477409-8477495-8477935-8478859-8479314",
+      "team": "FLA",
+      "player_ids": [
+        8477409,
+        8477495,
+        8477935,
+        8478859,
+        8479314
+      ],
+      "events": 48,
+      "sc_for": 23,
+      "sc_against": 25,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": -0.18,
+        "sc_for_per_game": 2.09,
+        "sc_against_per_game": 2.27,
+        "events_per_game": 4.36
+      }
+    },
+    "CAR:8476958-8478427-8478970-8480762-8480830": {
+      "line_id": "CAR:8476958-8478427-8478970-8480762-8480830",
+      "team": "CAR",
+      "player_ids": [
+        8476958,
+        8478427,
+        8478970,
+        8480762,
+        8480830
+      ],
+      "events": 25,
+      "sc_for": 12,
+      "sc_against": 13,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.17,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 2.17,
+        "events_per_game": 4.17
+      }
+    },
+    "CAR:8473533-8476906-8478427-8480830-8482809": {
+      "line_id": "CAR:8473533-8476906-8478427-8480830-8482809",
+      "team": "CAR",
+      "player_ids": [
+        8473533,
+        8476906,
+        8478427,
+        8480830,
+        8482809
+      ],
+      "events": 26,
+      "sc_for": 22,
+      "sc_against": 4,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 2.25,
+        "sc_for_per_game": 2.75,
+        "sc_against_per_game": 0.5,
+        "events_per_game": 3.25
+      }
+    },
+    "CAR:8476906-8477940-8478427-8480830-8482809": {
+      "line_id": "CAR:8476906-8477940-8478427-8480830-8482809",
+      "team": "CAR",
+      "player_ids": [
+        8476906,
+        8477940,
+        8478427,
+        8480830,
+        8482809
+      ],
+      "events": 92,
+      "sc_for": 85,
+      "sc_against": 7,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 18,
+      "rates": {
+        "sc_diff_per_game": 4.33,
+        "sc_for_per_game": 4.72,
+        "sc_against_per_game": 0.39,
+        "events_per_game": 5.11
+      }
+    },
+    "FLA:8477495-8477933-8477935-8479314-8480801": {
+      "line_id": "FLA:8477495-8477933-8477935-8479314-8480801",
+      "team": "FLA",
+      "player_ids": [
+        8477495,
+        8477933,
+        8477935,
+        8479314,
+        8480801
+      ],
+      "events": 23,
+      "sc_for": 15,
+      "sc_against": 8,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 1.75,
+        "sc_for_per_game": 3.75,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 5.75
+      }
+    },
+    "LAK:8474563-8475208-8477960-8478550-8482124": {
+      "line_id": "LAK:8474563-8475208-8477960-8478550-8482124",
+      "team": "LAK",
+      "player_ids": [
+        8474563,
+        8475208,
+        8477960,
+        8478550,
+        8482124
+      ],
+      "events": 27,
+      "sc_for": 12,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -0.75,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 3.75,
+        "events_per_game": 6.75
+      }
+    },
+    "COL:8477476-8477492-8478038-8480039-8480069": {
+      "line_id": "COL:8477476-8477492-8478038-8480039-8480069",
+      "team": "COL",
+      "player_ids": [
+        8477476,
+        8477492,
+        8478038,
+        8480039,
+        8480069
+      ],
+      "events": 113,
+      "sc_for": 59,
+      "sc_against": 54,
+      "goals_for": 2,
+      "goals_against": 1,
+      "games": 14,
+      "rates": {
+        "sc_diff_per_game": 0.36,
+        "sc_for_per_game": 4.21,
+        "sc_against_per_game": 3.86,
+        "events_per_game": 8.07
+      }
+    },
+    "COL:8475172-8475754-8476455-8476967-8484258": {
+      "line_id": "COL:8475172-8475754-8476455-8476967-8484258",
+      "team": "COL",
+      "player_ids": [
+        8475172,
+        8475754,
+        8476455,
+        8476967,
+        8484258
+      ],
+      "events": 21,
+      "sc_for": 10,
+      "sc_against": 11,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -0.12,
+        "sc_for_per_game": 1.25,
+        "sc_against_per_game": 1.38,
+        "events_per_game": 2.62
+      }
+    },
+    "COL:8470613-8475172-8475754-8476312-8476455": {
+      "line_id": "COL:8470613-8475172-8475754-8476312-8476455",
+      "team": "COL",
+      "player_ids": [
+        8470613,
+        8475172,
+        8475754,
+        8476312,
+        8476455
+      ],
+      "events": 30,
+      "sc_for": 10,
+      "sc_against": 20,
+      "goals_for": 2,
+      "goals_against": 2,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": -1.0,
+        "sc_for_per_game": 1.0,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 3.0
+      }
+    },
+    "COL:8470613-8475768-8476312-8482768-8486171": {
+      "line_id": "COL:8470613-8475768-8476312-8482768-8486171",
+      "team": "COL",
+      "player_ids": [
+        8470613,
+        8475768,
+        8476312,
+        8482768,
+        8486171
+      ],
+      "events": 21,
+      "sc_for": 16,
+      "sc_against": 5,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": 1.22,
+        "sc_for_per_game": 1.78,
+        "sc_against_per_game": 0.56,
+        "events_per_game": 2.33
+      }
+    },
+    "BUF:8479420-8480064-8480807-8480839-8482659": {
+      "line_id": "BUF:8479420-8480064-8480807-8480839-8482659",
+      "team": "BUF",
+      "player_ids": [
+        8479420,
+        8480064,
+        8480807,
+        8480839,
+        8482659
+      ],
+      "events": 26,
+      "sc_for": 14,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 0.5,
+        "sc_for_per_game": 3.5,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 6.5
+      }
+    },
+    "CBJ:8475745-8478460-8479671-8482705-8483485": {
+      "line_id": "CBJ:8475745-8478460-8479671-8482705-8483485",
+      "team": "CBJ",
+      "player_ids": [
+        8475745,
+        8478460,
+        8479671,
+        8482705,
+        8483485
+      ],
+      "events": 26,
+      "sc_for": 12,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.33,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 2.33,
+        "events_per_game": 4.33
+      }
+    },
+    "BUF:8480807-8480839-8482097-8483500-8484145": {
+      "line_id": "BUF:8480807-8480839-8482097-8483500-8484145",
+      "team": "BUF",
+      "player_ids": [
+        8480807,
+        8480839,
+        8482097,
+        8483500,
+        8484145
+      ],
+      "events": 43,
+      "sc_for": 28,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 12,
+      "rates": {
+        "sc_diff_per_game": 1.08,
+        "sc_for_per_game": 2.33,
+        "sc_against_per_game": 1.25,
+        "events_per_game": 3.58
+      }
+    },
+    "CBJ:8475745-8478460-8482660-8482720-8484166": {
+      "line_id": "CBJ:8475745-8478460-8482660-8482720-8484166",
+      "team": "CBJ",
+      "player_ids": [
+        8475745,
+        8478460,
+        8482660,
+        8482720,
+        8484166
+      ],
+      "events": 99,
+      "sc_for": 85,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 19,
+      "rates": {
+        "sc_diff_per_game": 3.74,
+        "sc_for_per_game": 4.47,
+        "sc_against_per_game": 0.74,
+        "events_per_game": 5.21
+      }
+    },
+    "VAN:8476467-8478498-8480012-8483476-8484240": {
+      "line_id": "VAN:8476467-8478498-8480012-8483476-8484240",
+      "team": "VAN",
+      "player_ids": [
+        8476467,
+        8478498,
+        8480012,
+        8483476,
+        8484240
+      ],
+      "events": 42,
+      "sc_for": 10,
+      "sc_against": 32,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -3.67,
+        "sc_for_per_game": 1.67,
+        "sc_against_per_game": 5.33,
+        "events_per_game": 7.0
+      }
+    },
+    "VAN:8479425-8481024-8482055-8484136-8484798": {
+      "line_id": "VAN:8479425-8481024-8482055-8484136-8484798",
+      "team": "VAN",
+      "player_ids": [
+        8479425,
+        8481024,
+        8482055,
+        8484136,
+        8484798
+      ],
+      "events": 27,
+      "sc_for": 11,
+      "sc_against": 16,
+      "goals_for": 0,
+      "goals_against": 2,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -1.25,
+        "sc_for_per_game": 2.75,
+        "sc_against_per_game": 4.0,
+        "events_per_game": 6.75
+      }
+    },
+    "VAN:8478444-8478498-8479425-8480012-8482079": {
+      "line_id": "VAN:8478444-8478498-8479425-8480012-8482079",
+      "team": "VAN",
+      "player_ids": [
+        8478444,
+        8478498,
+        8479425,
+        8480012,
+        8482079
+      ],
+      "events": 22,
+      "sc_for": 20,
+      "sc_against": 2,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": 2.0,
+        "sc_for_per_game": 2.22,
+        "sc_against_per_game": 0.22,
+        "events_per_game": 2.44
+      }
+    },
+    "SEA:8474586-8476457-8476905-8478407-8482259": {
+      "line_id": "SEA:8474586-8476457-8476905-8478407-8482259",
+      "team": "SEA",
+      "player_ids": [
+        8474586,
+        8476457,
+        8476905,
+        8478407,
+        8482259
+      ],
+      "events": 62,
+      "sc_for": 27,
+      "sc_against": 35,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": -0.8,
+        "sc_for_per_game": 2.7,
+        "sc_against_per_game": 3.5,
+        "events_per_game": 6.2
+      }
+    },
+    "SEA:8474586-8476905-8477986-8482259-8482858": {
+      "line_id": "SEA:8474586-8476905-8477986-8482259-8482858",
+      "team": "SEA",
+      "player_ids": [
+        8474586,
+        8476905,
+        8477986,
+        8482259,
+        8482858
+      ],
+      "events": 57,
+      "sc_for": 36,
+      "sc_against": 21,
+      "goals_for": 2,
+      "goals_against": 1,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 1.88,
+        "sc_for_per_game": 4.5,
+        "sc_against_per_game": 2.62,
+        "events_per_game": 7.12
+      }
+    },
+    "CGY:8480028-8480797-8482679-8484768-8484860": {
+      "line_id": "CGY:8480028-8480797-8482679-8484768-8484860",
+      "team": "CGY",
+      "player_ids": [
+        8480028,
+        8480797,
+        8482679,
+        8484768,
+        8484860
+      ],
+      "events": 72,
+      "sc_for": 62,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 25,
+      "rates": {
+        "sc_diff_per_game": 2.08,
+        "sc_for_per_game": 2.48,
+        "sc_against_per_game": 0.4,
+        "events_per_game": 2.88
+      }
+    },
+    "SEA:8474586-8476905-8477955-8478407-8482259": {
+      "line_id": "SEA:8474586-8476905-8477955-8478407-8482259",
+      "team": "SEA",
+      "player_ids": [
+        8474586,
+        8476905,
+        8477955,
+        8478407,
+        8482259
+      ],
+      "events": 31,
+      "sc_for": 30,
+      "sc_against": 1,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": 3.22,
+        "sc_for_per_game": 3.33,
+        "sc_against_per_game": 0.11,
+        "events_per_game": 3.44
+      }
+    },
+    "EDM:8477934-8477953-8478402-8480803-8481617": {
+      "line_id": "EDM:8477934-8477953-8478402-8480803-8481617",
+      "team": "EDM",
+      "player_ids": [
+        8477934,
+        8477953,
+        8478402,
+        8480803,
+        8481617
+      ],
+      "events": 41,
+      "sc_for": 38,
+      "sc_against": 3,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 3.5,
+        "sc_for_per_game": 3.8,
+        "sc_against_per_game": 0.3,
+        "events_per_game": 4.1
+      }
+    },
+    "EDM:8476473-8478472-8478854-8480029-8486161": {
+      "line_id": "EDM:8476473-8478472-8478854-8480029-8486161",
+      "team": "EDM",
+      "player_ids": [
+        8476473,
+        8478472,
+        8478854,
+        8480029,
+        8486161
+      ],
+      "events": 47,
+      "sc_for": 14,
+      "sc_against": 33,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": -1.9,
+        "sc_for_per_game": 1.4,
+        "sc_against_per_game": 3.3,
+        "events_per_game": 4.7
+      }
+    },
+    "EDM:8475218-8477934-8478402-8480803-8481617": {
+      "line_id": "EDM:8475218-8477934-8478402-8480803-8481617",
+      "team": "EDM",
+      "player_ids": [
+        8475218,
+        8477934,
+        8478402,
+        8480803,
+        8481617
+      ],
+      "events": 283,
+      "sc_for": 156,
+      "sc_against": 127,
+      "goals_for": 3,
+      "goals_against": 1,
+      "games": 25,
+      "rates": {
+        "sc_diff_per_game": 1.16,
+        "sc_for_per_game": 6.24,
+        "sc_against_per_game": 5.08,
+        "events_per_game": 11.32
+      }
+    },
+    "NYI:8475151-8476917-8477500-8481601-8485366": {
+      "line_id": "NYI:8475151-8476917-8477500-8481601-8485366",
+      "team": "NYI",
+      "player_ids": [
+        8475151,
+        8476917,
+        8477500,
+        8481601,
+        8485366
+      ],
+      "events": 27,
+      "sc_for": 15,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 0.38,
+        "sc_for_per_game": 1.88,
+        "sc_against_per_game": 1.5,
+        "events_per_game": 3.38
+      }
+    },
+    "NYI:8475151-8475170-8477500-8481711-8485366": {
+      "line_id": "NYI:8475151-8475170-8477500-8481711-8485366",
+      "team": "NYI",
+      "player_ids": [
+        8475151,
+        8475170,
+        8477500,
+        8481711,
+        8485366
+      ],
+      "events": 34,
+      "sc_for": 29,
+      "sc_against": 5,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 4.0,
+        "sc_for_per_game": 4.83,
+        "sc_against_per_game": 0.83,
+        "events_per_game": 5.67
+      }
+    },
+    "NYR:8476468-8477416-8478882-8479323-8481604": {
+      "line_id": "NYR:8476468-8477416-8478882-8479323-8481604",
+      "team": "NYR",
+      "player_ids": [
+        8476468,
+        8477416,
+        8478882,
+        8479323,
+        8481604
+      ],
+      "events": 28,
+      "sc_for": 16,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 2,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.8,
+        "sc_for_per_game": 3.2,
+        "sc_against_per_game": 2.4,
+        "events_per_game": 5.6
+      }
+    },
+    "NYR:8476459-8482073-8482109-8484210-8485957": {
+      "line_id": "NYR:8476459-8482073-8482109-8484210-8485957",
+      "team": "NYR",
+      "player_ids": [
+        8476459,
+        8482073,
+        8482109,
+        8484210,
+        8485957
+      ],
+      "events": 31,
+      "sc_for": 16,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": 0.11,
+        "sc_for_per_game": 1.78,
+        "sc_against_per_game": 1.67,
+        "events_per_game": 3.44
+      }
+    },
+    "NYR:8476459-8477969-8480434-8482109-8484210": {
+      "line_id": "NYR:8476459-8477969-8480434-8482109-8484210",
+      "team": "NYR",
+      "player_ids": [
+        8476459,
+        8477969,
+        8480434,
+        8482109,
+        8484210
+      ],
+      "events": 36,
+      "sc_for": 17,
+      "sc_against": 19,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": -0.22,
+        "sc_for_per_game": 1.89,
+        "sc_against_per_game": 2.11,
+        "events_per_game": 4.0
+      }
+    },
+    "NYR:8476459-8476468-8479323-8481604-8482109": {
+      "line_id": "NYR:8476459-8476468-8479323-8481604-8482109",
+      "team": "NYR",
+      "player_ids": [
+        8476459,
+        8476468,
+        8479323,
+        8481604,
+        8482109
+      ],
+      "events": 55,
+      "sc_for": 49,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 17,
+      "rates": {
+        "sc_diff_per_game": 2.53,
+        "sc_for_per_game": 2.88,
+        "sc_against_per_game": 0.35,
+        "events_per_game": 3.24
+      }
+    },
+    "TBL:8474590-8476453-8477404-8478010-8479542": {
+      "line_id": "TBL:8474590-8476453-8477404-8478010-8479542",
+      "team": "TBL",
+      "player_ids": [
+        8474590,
+        8476453,
+        8477404,
+        8478010,
+        8479542
+      ],
+      "events": 44,
+      "sc_for": 41,
+      "sc_against": 3,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 4.75,
+        "sc_for_per_game": 5.12,
+        "sc_against_per_game": 0.38,
+        "events_per_game": 5.5
+      }
+    },
+    "NYR:8480009-8482073-8482157-8483690-8485957": {
+      "line_id": "NYR:8480009-8482073-8482157-8483690-8485957",
+      "team": "NYR",
+      "player_ids": [
+        8480009,
+        8482073,
+        8482157,
+        8483690,
+        8485957
+      ],
+      "events": 41,
+      "sc_for": 17,
+      "sc_against": 24,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": -0.7,
+        "sc_for_per_game": 1.7,
+        "sc_against_per_game": 2.4,
+        "events_per_game": 4.1
+      }
+    },
+    "NYR:8476459-8478882-8479323-8482109-8484210": {
+      "line_id": "NYR:8476459-8478882-8479323-8482109-8484210",
+      "team": "NYR",
+      "player_ids": [
+        8476459,
+        8478882,
+        8479323,
+        8482109,
+        8484210
+      ],
+      "events": 78,
+      "sc_for": 43,
+      "sc_against": 35,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 18,
+      "rates": {
+        "sc_diff_per_game": 0.44,
+        "sc_for_per_game": 2.39,
+        "sc_against_per_game": 1.94,
+        "events_per_game": 4.33
+      }
+    },
+    "NYR:8478882-8479323-8480009-8482157-8483690": {
+      "line_id": "NYR:8478882-8479323-8480009-8482157-8483690",
+      "team": "NYR",
+      "player_ids": [
+        8478882,
+        8479323,
+        8480009,
+        8482157,
+        8483690
+      ],
+      "events": 36,
+      "sc_for": 22,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 12,
+      "rates": {
+        "sc_diff_per_game": 0.67,
+        "sc_for_per_game": 1.83,
+        "sc_against_per_game": 1.17,
+        "events_per_game": 3.0
+      }
+    },
+    "TBL:8474590-8476453-8478519-8479542-8482655": {
+      "line_id": "TBL:8474590-8476453-8478519-8479542-8482655",
+      "team": "TBL",
+      "player_ids": [
+        8474590,
+        8476453,
+        8478519,
+        8479542,
+        8482655
+      ],
+      "events": 33,
+      "sc_for": 24,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 2.5,
+        "sc_for_per_game": 4.0,
+        "sc_against_per_game": 1.5,
+        "events_per_game": 5.5
+      }
+    },
+    "NYR:8477969-8480009-8480434-8482157-8483690": {
+      "line_id": "NYR:8477969-8480009-8480434-8482157-8483690",
+      "team": "NYR",
+      "player_ids": [
+        8477969,
+        8480009,
+        8480434,
+        8482157,
+        8483690
+      ],
+      "events": 44,
+      "sc_for": 16,
+      "sc_against": 28,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 14,
+      "rates": {
+        "sc_diff_per_game": -0.86,
+        "sc_for_per_game": 1.14,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 3.14
+      }
+    },
+    "VGK:8475913-8476881-8477447-8478403-8478483": {
+      "line_id": "VGK:8475913-8476881-8477447-8478403-8478483",
+      "team": "VGK",
+      "player_ids": [
+        8475913,
+        8476881,
+        8477447,
+        8478403,
+        8478483
+      ],
+      "events": 27,
+      "sc_for": 21,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 2.5,
+        "sc_for_per_game": 3.5,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 4.5
+      }
+    },
+    "VGK:8475913-8477964-8478396-8478403-8478468": {
+      "line_id": "VGK:8475913-8477964-8478396-8478403-8478468",
+      "team": "VGK",
+      "player_ids": [
+        8475913,
+        8477964,
+        8478396,
+        8478403,
+        8478468
+      ],
+      "events": 33,
+      "sc_for": 20,
+      "sc_against": 13,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 1.0,
+        "sc_for_per_game": 2.86,
+        "sc_against_per_game": 1.86,
+        "events_per_game": 4.71
+      }
+    },
+    "VGK:8475188-8476448-8477447-8478483-8479353": {
+      "line_id": "VGK:8475188-8476448-8477447-8478483-8479353",
+      "team": "VGK",
+      "player_ids": [
+        8475188,
+        8476448,
+        8477447,
+        8478483,
+        8479353
+      ],
+      "events": 70,
+      "sc_for": 35,
+      "sc_against": 35,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 17,
+      "rates": {
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 2.06,
+        "sc_against_per_game": 2.06,
+        "events_per_game": 4.12
+      }
+    },
+    "VGK:8476881-8478109-8478396-8478468-8484803": {
+      "line_id": "VGK:8476881-8478109-8478396-8478468-8484803",
+      "team": "VGK",
+      "player_ids": [
+        8476881,
+        8478109,
+        8478396,
+        8478468,
+        8484803
+      ],
+      "events": 25,
+      "sc_for": 16,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 1.75,
+        "sc_for_per_game": 4.0,
+        "sc_against_per_game": 2.25,
+        "events_per_game": 6.25
+      }
+    },
+    "VGK:8475188-8475343-8477447-8483553-8483890": {
+      "line_id": "VGK:8475188-8475343-8477447-8483553-8483890",
+      "team": "VGK",
+      "player_ids": [
+        8475188,
+        8475343,
+        8477447,
+        8483553,
+        8483890
+      ],
+      "events": 62,
+      "sc_for": 27,
+      "sc_against": 35,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 17,
+      "rates": {
+        "sc_diff_per_game": -0.47,
+        "sc_for_per_game": 1.59,
+        "sc_against_per_game": 2.06,
+        "events_per_game": 3.65
+      }
+    },
+    "CHI:8478413-8482062-8482176-8483450-8484783": {
+      "line_id": "CHI:8478413-8482062-8482176-8483450-8484783",
+      "team": "CHI",
+      "player_ids": [
+        8478413,
+        8482062,
+        8482176,
+        8483450,
+        8484783
+      ],
+      "events": 32,
+      "sc_for": 18,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 0.67,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 2.33,
+        "events_per_game": 5.33
+      }
+    },
+    "VGK:8476448-8478396-8478468-8478483-8479353": {
+      "line_id": "VGK:8476448-8478396-8478468-8478483-8479353",
+      "team": "VGK",
+      "player_ids": [
+        8476448,
+        8478396,
+        8478468,
+        8478483,
+        8479353
+      ],
+      "events": 31,
+      "sc_for": 13,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -0.71,
+        "sc_for_per_game": 1.86,
+        "sc_against_per_game": 2.57,
+        "events_per_game": 4.43
+      }
+    },
+    "VGK:8475188-8476881-8477447-8478109-8484803": {
+      "line_id": "VGK:8475188-8476881-8477447-8478109-8484803",
+      "team": "VGK",
+      "player_ids": [
+        8475188,
+        8476881,
+        8477447,
+        8478109,
+        8484803
+      ],
+      "events": 21,
+      "sc_for": 11,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.2,
+        "sc_for_per_game": 2.2,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 4.2
+      }
+    },
+    "VGK:8476448-8478397-8478450-8478483-8479353": {
+      "line_id": "VGK:8476448-8478397-8478450-8478483-8479353",
+      "team": "VGK",
+      "player_ids": [
+        8476448,
+        8478397,
+        8478450,
+        8478483,
+        8479353
+      ],
+      "events": 34,
+      "sc_for": 17,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 2.43,
+        "sc_against_per_game": 2.43,
+        "events_per_game": 4.86
+      }
+    },
+    "VGK:8475343-8478397-8478450-8483553-8483890": {
+      "line_id": "VGK:8475343-8478397-8478450-8483553-8483890",
+      "team": "VGK",
+      "player_ids": [
+        8475343,
+        8478397,
+        8478450,
+        8483553,
+        8483890
+      ],
+      "events": 26,
+      "sc_for": 14,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 0.25,
+        "sc_for_per_game": 1.75,
+        "sc_against_per_game": 1.5,
+        "events_per_game": 3.25
+      }
+    },
+    "VGK:8475188-8475913-8477447-8477964-8478403": {
+      "line_id": "VGK:8475188-8475913-8477447-8477964-8478403",
+      "team": "VGK",
+      "player_ids": [
+        8475188,
+        8475913,
+        8477447,
+        8477964,
+        8478403
+      ],
+      "events": 87,
+      "sc_for": 42,
+      "sc_against": 45,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 17,
+      "rates": {
+        "sc_diff_per_game": -0.18,
+        "sc_for_per_game": 2.47,
+        "sc_against_per_game": 2.65,
+        "events_per_game": 5.12
+      }
+    },
+    "VGK:8475913-8477964-8478397-8478403-8478450": {
+      "line_id": "VGK:8475913-8477964-8478397-8478403-8478450",
+      "team": "VGK",
+      "player_ids": [
+        8475913,
+        8477964,
+        8478397,
+        8478403,
+        8478450
+      ],
+      "events": 24,
+      "sc_for": 11,
+      "sc_against": 13,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.33,
+        "sc_for_per_game": 1.83,
+        "sc_against_per_game": 2.17,
+        "events_per_game": 4.0
+      }
+    },
+    "VGK:8475343-8478396-8478468-8483553-8483890": {
+      "line_id": "VGK:8475343-8478396-8478468-8483553-8483890",
+      "team": "VGK",
+      "player_ids": [
+        8475343,
+        8478396,
+        8478468,
+        8483553,
+        8483890
+      ],
+      "events": 23,
+      "sc_for": 11,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -0.12,
+        "sc_for_per_game": 1.38,
+        "sc_against_per_game": 1.5,
+        "events_per_game": 2.88
+      }
+    },
+    "NJD:8476462-8478399-8478414-8480002-8482146": {
+      "line_id": "NJD:8476462-8478399-8478414-8480002-8482146",
+      "team": "NJD",
+      "player_ids": [
+        8476462,
+        8478399,
+        8478414,
+        8480002,
+        8482146
+      ],
+      "events": 79,
+      "sc_for": 46,
+      "sc_against": 33,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 14,
+      "rates": {
+        "sc_diff_per_game": 0.93,
+        "sc_for_per_game": 3.29,
+        "sc_against_per_game": 2.36,
+        "events_per_game": 5.64
+      }
+    },
+    "NJD:8477488-8478414-8480002-8482146-8482684": {
+      "line_id": "NJD:8477488-8478414-8480002-8482146-8482684",
+      "team": "NJD",
+      "player_ids": [
+        8477488,
+        8478414,
+        8480002,
+        8482146,
+        8482684
+      ],
+      "events": 75,
+      "sc_for": 40,
+      "sc_against": 35,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": 0.38,
+        "sc_for_per_game": 3.08,
+        "sc_against_per_game": 2.69,
+        "events_per_game": 5.77
+      }
+    },
+    "NJD:8476462-8478399-8478542-8481721-8482110": {
+      "line_id": "NJD:8476462-8478399-8478542-8481721-8482110",
+      "team": "NJD",
+      "player_ids": [
+        8476462,
+        8478399,
+        8478542,
+        8481721,
+        8482110
+      ],
+      "events": 31,
+      "sc_for": 25,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 3.8,
+        "sc_for_per_game": 5.0,
+        "sc_against_per_game": 1.2,
+        "events_per_game": 6.2
+      }
+    },
+    "NJD:8477488-8479407-8481559-8481721-8482684": {
+      "line_id": "NJD:8477488-8479407-8481559-8481721-8482684",
+      "team": "NJD",
+      "player_ids": [
+        8477488,
+        8479407,
+        8481559,
+        8481721,
+        8482684
+      ],
+      "events": 54,
+      "sc_for": 33,
+      "sc_against": 21,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": 0.92,
+        "sc_for_per_game": 2.54,
+        "sc_against_per_game": 1.62,
+        "events_per_game": 4.15
+      }
+    },
+    "NJD:8479407-8480002-8481559-8482146-8482684": {
+      "line_id": "NJD:8479407-8480002-8481559-8482146-8482684",
+      "team": "NJD",
+      "player_ids": [
+        8479407,
+        8480002,
+        8481559,
+        8482146,
+        8482684
+      ],
+      "events": 34,
+      "sc_for": 33,
+      "sc_against": 1,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 4.57,
+        "sc_for_per_game": 4.71,
+        "sc_against_per_game": 0.14,
+        "events_per_game": 4.86
+      }
+    },
+    "NJD:8477488-8477511-8479407-8481559-8482684": {
+      "line_id": "NJD:8477488-8477511-8479407-8481559-8482684",
+      "team": "NJD",
+      "player_ids": [
+        8477488,
+        8477511,
+        8479407,
+        8481559,
+        8482684
+      ],
+      "events": 24,
+      "sc_for": 15,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.2,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 1.8,
+        "events_per_game": 4.8
+      }
+    },
+    "NJD:8477488-8478542-8481721-8482110-8482684": {
+      "line_id": "NJD:8477488-8478542-8481721-8482110-8482684",
+      "team": "NJD",
+      "player_ids": [
+        8477488,
+        8478542,
+        8481721,
+        8482110,
+        8482684
+      ],
+      "events": 27,
+      "sc_for": 16,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.0,
+        "sc_for_per_game": 3.2,
+        "sc_against_per_game": 2.2,
+        "events_per_game": 5.4
+      }
+    },
+    "PIT:8471215-8471724-8477845-8478438-8482475": {
+      "line_id": "PIT:8471215-8471724-8477845-8478438-8482475",
+      "team": "PIT",
+      "player_ids": [
+        8471215,
+        8471724,
+        8477845,
+        8478438,
+        8482475
+      ],
+      "events": 23,
+      "sc_for": 11,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -0.25,
+        "sc_for_per_game": 2.75,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 5.75
+      }
+    },
+    "PIT:8471215-8478438-8479398-8481527-8482475": {
+      "line_id": "PIT:8471215-8478438-8479398-8481527-8482475",
+      "team": "PIT",
+      "player_ids": [
+        8471215,
+        8478438,
+        8479398,
+        8481527,
+        8482475
+      ],
+      "events": 32,
+      "sc_for": 17,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 0.25,
+        "sc_for_per_game": 2.12,
+        "sc_against_per_game": 1.88,
+        "events_per_game": 4.0
+      }
+    },
+    "PIT:8471675-8471724-8476483-8477845-8481582": {
+      "line_id": "PIT:8471675-8471724-8476483-8477845-8481582",
+      "team": "PIT",
+      "player_ids": [
+        8471675,
+        8471724,
+        8476483,
+        8477845,
+        8481582
+      ],
+      "events": 34,
+      "sc_for": 22,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 3.33,
+        "sc_for_per_game": 7.33,
+        "sc_against_per_game": 4.0,
+        "events_per_game": 11.33
+      }
+    },
+    "PIT:8471215-8474578-8478438-8482475-8483398": {
+      "line_id": "PIT:8471215-8474578-8478438-8482475-8483398",
+      "team": "PIT",
+      "player_ids": [
+        8471215,
+        8474578,
+        8478438,
+        8482475,
+        8483398
+      ],
+      "events": 25,
+      "sc_for": 15,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.71,
+        "sc_for_per_game": 2.14,
+        "sc_against_per_game": 1.43,
+        "events_per_game": 3.57
+      }
+    },
+    "UTA:8476389-8477346-8477951-8479343-8479410": {
+      "line_id": "UTA:8476389-8477346-8477951-8479343-8479410",
+      "team": "UTA",
+      "player_ids": [
+        8476389,
+        8477346,
+        8477951,
+        8479343,
+        8479410
+      ],
+      "events": 30,
+      "sc_for": 24,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 3.0,
+        "sc_for_per_game": 4.0,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 5.0
+      }
+    },
+    "UTA:8475314-8479369-8482699-8483431-8484386": {
+      "line_id": "UTA:8475314-8479369-8482699-8483431-8484386",
+      "team": "UTA",
+      "player_ids": [
+        8475314,
+        8479369,
+        8482699,
+        8483431,
+        8484386
+      ],
+      "events": 34,
+      "sc_for": 19,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.57,
+        "sc_for_per_game": 2.71,
+        "sc_against_per_game": 2.14,
+        "events_per_game": 4.86
+      }
+    },
+    "UTA:8477346-8478474-8479410-8480849-8480855": {
+      "line_id": "UTA:8477346-8478474-8479410-8480849-8480855",
+      "team": "UTA",
+      "player_ids": [
+        8477346,
+        8478474,
+        8479410,
+        8480849,
+        8480855
+      ],
+      "events": 26,
+      "sc_for": 22,
+      "sc_against": 4,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 3.0,
+        "sc_for_per_game": 3.67,
+        "sc_against_per_game": 0.67,
+        "events_per_game": 4.33
+      }
+    },
+    "UTA:8476389-8477220-8477951-8478507-8479343": {
+      "line_id": "UTA:8476389-8477220-8477951-8478507-8479343",
+      "team": "UTA",
+      "player_ids": [
+        8476389,
+        8477220,
+        8477951,
+        8478507,
+        8479343
+      ],
+      "events": 22,
+      "sc_for": 17,
+      "sc_against": 5,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 2.0,
+        "sc_for_per_game": 2.83,
+        "sc_against_per_game": 0.83,
+        "events_per_game": 3.67
+      }
+    },
+    "UTA:8475314-8477220-8478507-8482699-8483431": {
+      "line_id": "UTA:8475314-8477220-8478507-8482699-8483431",
+      "team": "UTA",
+      "player_ids": [
+        8475314,
+        8477220,
+        8478507,
+        8482699,
+        8483431
+      ],
+      "events": 20,
+      "sc_for": 8,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -0.8,
+        "sc_for_per_game": 1.6,
+        "sc_against_per_game": 2.4,
+        "events_per_game": 4.0
+      }
+    },
+    "UTA:8477951-8479343-8479410-8482699-8483431": {
+      "line_id": "UTA:8477951-8479343-8479410-8482699-8483431",
+      "team": "UTA",
+      "player_ids": [
+        8477951,
+        8479343,
+        8479410,
+        8482699,
+        8483431
+      ],
+      "events": 64,
+      "sc_for": 61,
+      "sc_against": 3,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 15,
+      "rates": {
+        "sc_diff_per_game": 3.87,
+        "sc_for_per_game": 4.07,
+        "sc_against_per_game": 0.2,
+        "events_per_game": 4.27
+      }
+    },
+    "UTA:8477220-8478474-8478507-8480849-8480855": {
+      "line_id": "UTA:8477220-8478474-8478507-8480849-8480855",
+      "team": "UTA",
+      "player_ids": [
+        8477220,
+        8478474,
+        8478507,
+        8480849,
+        8480855
+      ],
+      "events": 21,
+      "sc_for": 10,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.17,
+        "sc_for_per_game": 1.67,
+        "sc_against_per_game": 1.83,
+        "events_per_game": 3.5
+      }
+    },
+    "UTA:8477220-8478507-8478831-8479619-8484388": {
+      "line_id": "UTA:8477220-8478507-8478831-8479619-8484388",
+      "team": "UTA",
+      "player_ids": [
+        8477220,
+        8478507,
+        8478831,
+        8479619,
+        8484388
+      ],
+      "events": 22,
+      "sc_for": 16,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 1.67,
+        "sc_for_per_game": 2.67,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 3.67
+      }
+    },
+    "UTA:8477346-8477951-8478474-8479343-8479410": {
+      "line_id": "UTA:8477346-8477951-8478474-8479343-8479410",
+      "team": "UTA",
+      "player_ids": [
+        8477346,
+        8477951,
+        8478474,
+        8479343,
+        8479410
+      ],
+      "events": 27,
+      "sc_for": 13,
+      "sc_against": 14,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": -0.11,
+        "sc_for_per_game": 1.44,
+        "sc_against_per_game": 1.56,
+        "events_per_game": 3.0
+      }
+    },
+    "CHI:8474013-8476882-8477479-8481568-8485391": {
+      "line_id": "CHI:8474013-8476882-8477479-8481568-8485391",
+      "team": "CHI",
+      "player_ids": [
+        8474013,
+        8476882,
+        8477479,
+        8481568,
+        8485391
+      ],
+      "events": 29,
+      "sc_for": 14,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.17,
+        "sc_for_per_game": 2.33,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 4.83
+      }
+    },
+    "SJS:8475200-8475726-8484152-8484994-8485402": {
+      "line_id": "SJS:8475200-8475726-8484152-8484994-8485402",
+      "team": "SJS",
+      "player_ids": [
+        8475200,
+        8475726,
+        8484152,
+        8484994,
+        8485402
+      ],
+      "events": 22,
+      "sc_for": 2,
+      "sc_against": 20,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -6.0,
+        "sc_for_per_game": 0.67,
+        "sc_against_per_game": 6.67,
+        "events_per_game": 7.33
+      }
+    },
+    "SJS:8475200-8478975-8484152-8484227-8484801": {
+      "line_id": "SJS:8475200-8478975-8484152-8484227-8484801",
+      "team": "SJS",
+      "player_ids": [
+        8475200,
+        8478975,
+        8484152,
+        8484227,
+        8484801
+      ],
+      "events": 23,
+      "sc_for": 12,
+      "sc_against": 11,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.2,
+        "sc_for_per_game": 2.4,
+        "sc_against_per_game": 2.2,
+        "events_per_game": 4.6
+      }
+    },
+    "MIN:8474716-8476399-8478493-8480800-8481557": {
+      "line_id": "MIN:8474716-8476399-8478493-8480800-8481557",
+      "team": "MIN",
+      "player_ids": [
+        8474716,
+        8476399,
+        8478493,
+        8480800,
+        8481557
+      ],
+      "events": 29,
+      "sc_for": 10,
+      "sc_against": 19,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -1.8,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 3.8,
+        "events_per_game": 5.8
+      }
+    },
+    "MIN:8474716-8478493-8478864-8480800-8481557": {
+      "line_id": "MIN:8474716-8478493-8478864-8480800-8481557",
+      "team": "MIN",
+      "player_ids": [
+        8474716,
+        8478493,
+        8478864,
+        8480800,
+        8481557
+      ],
+      "events": 73,
+      "sc_for": 46,
+      "sc_against": 27,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": 1.46,
+        "sc_for_per_game": 3.54,
+        "sc_against_per_game": 2.08,
+        "events_per_game": 5.62
+      }
+    },
+    "MIN:8478493-8478864-8480800-8481557-8485702": {
+      "line_id": "MIN:8478493-8478864-8480800-8481557-8485702",
+      "team": "MIN",
+      "player_ids": [
+        8478493,
+        8478864,
+        8480800,
+        8481557,
+        8485702
+      ],
+      "events": 124,
+      "sc_for": 106,
+      "sc_against": 18,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 22,
+      "rates": {
+        "sc_diff_per_game": 4.0,
+        "sc_for_per_game": 4.82,
+        "sc_against_per_game": 0.82,
+        "events_per_game": 5.64
+      }
+    },
+    "NSH:8474564-8474600-8475158-8476539-8476887": {
+      "line_id": "NSH:8474564-8474600-8475158-8476539-8476887",
+      "team": "NSH",
+      "player_ids": [
+        8474564,
+        8474600,
+        8475158,
+        8476539,
+        8476887
+      ],
+      "events": 85,
+      "sc_for": 69,
+      "sc_against": 16,
+      "goals_for": 5,
+      "goals_against": 1,
+      "games": 30,
+      "rates": {
+        "sc_diff_per_game": 1.77,
+        "sc_for_per_game": 2.3,
+        "sc_against_per_game": 0.53,
+        "events_per_game": 2.83
+      }
+    },
+    "BOS:8476854-8478401-8478840-8479987-8479999": {
+      "line_id": "BOS:8476854-8478401-8478840-8479987-8479999",
+      "team": "BOS",
+      "player_ids": [
+        8476854,
+        8478401,
+        8478840,
+        8479987,
+        8479999
+      ],
+      "events": 33,
+      "sc_for": 11,
+      "sc_against": 22,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -3.67,
+        "sc_for_per_game": 3.67,
+        "sc_against_per_game": 7.33,
+        "events_per_game": 11.0
+      }
+    },
+    "BOS:8476854-8477496-8477956-8478840-8482175": {
+      "line_id": "BOS:8476854-8477496-8477956-8478840-8482175",
+      "team": "BOS",
+      "player_ids": [
+        8476854,
+        8477496,
+        8477956,
+        8478840,
+        8482175
+      ],
+      "events": 26,
+      "sc_for": 16,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 1.5,
+        "sc_for_per_game": 4.0,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 6.5
+      }
+    },
+    "DET:8477429-8478042-8479337-8481542-8482078": {
+      "line_id": "DET:8477429-8478042-8479337-8481542-8482078",
+      "team": "DET",
+      "player_ids": [
+        8477429,
+        8478042,
+        8479337,
+        8481542,
+        8482078
+      ],
+      "events": 38,
+      "sc_for": 30,
+      "sc_against": 8,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": 2.0,
+        "sc_for_per_game": 2.73,
+        "sc_against_per_game": 0.73,
+        "events_per_game": 3.45
+      }
+    },
+    "NYR:8476468-8478882-8479323-8481604-8481789": {
+      "line_id": "NYR:8476468-8478882-8479323-8481604-8481789",
+      "team": "NYR",
+      "player_ids": [
+        8476468,
+        8478882,
+        8479323,
+        8481604,
+        8481789
+      ],
+      "events": 51,
+      "sc_for": 31,
+      "sc_against": 20,
+      "goals_for": 0,
+      "goals_against": 2,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": 0.85,
+        "sc_for_per_game": 2.38,
+        "sc_against_per_game": 1.54,
+        "events_per_game": 3.92
+      }
+    },
+    "CAR:8475791-8476958-8478970-8482702-8482809": {
+      "line_id": "CAR:8475791-8476958-8478970-8482702-8482809",
+      "team": "CAR",
+      "player_ids": [
+        8475791,
+        8476958,
+        8478970,
+        8482702,
+        8482809
+      ],
+      "events": 46,
+      "sc_for": 25,
+      "sc_against": 21,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 0.4,
+        "sc_for_per_game": 2.5,
+        "sc_against_per_game": 2.1,
+        "events_per_game": 4.6
+      }
+    },
+    "WSH:8471214-8476880-8478440-8479345-8479385": {
+      "line_id": "WSH:8471214-8476880-8478440-8479345-8479385",
+      "team": "WSH",
+      "player_ids": [
+        8471214,
+        8476880,
+        8478440,
+        8479345,
+        8479385
+      ],
+      "events": 32,
+      "sc_for": 25,
+      "sc_against": 7,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 2.25,
+        "sc_for_per_game": 3.12,
+        "sc_against_per_game": 0.88,
+        "events_per_game": 4.0
+      }
+    },
+    "STL:8480023-8481598-8482077-8483516-8484790": {
+      "line_id": "STL:8480023-8481598-8482077-8483516-8484790",
+      "team": "STL",
+      "player_ids": [
+        8480023,
+        8481598,
+        8482077,
+        8483516,
+        8484790
+      ],
+      "events": 26,
+      "sc_for": 18,
+      "sc_against": 8,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 1.25,
+        "sc_for_per_game": 2.25,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 3.25
+      }
+    },
+    "DAL:8478420-8478449-8480027-8480036-8482740": {
+      "line_id": "DAL:8478420-8478449-8480027-8480036-8482740",
+      "team": "DAL",
+      "player_ids": [
+        8478420,
+        8478449,
+        8480027,
+        8480036,
+        8482740
+      ],
+      "events": 97,
+      "sc_for": 88,
+      "sc_against": 9,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 19,
+      "rates": {
+        "sc_diff_per_game": 4.16,
+        "sc_for_per_game": 4.63,
+        "sc_against_per_game": 0.47,
+        "events_per_game": 5.11
+      }
+    },
+    "STL:8475764-8478443-8480023-8482077-8483516": {
+      "line_id": "STL:8475764-8478443-8480023-8482077-8483516",
+      "team": "STL",
+      "player_ids": [
+        8475764,
+        8478443,
+        8480023,
+        8482077,
+        8483516
+      ],
+      "events": 44,
+      "sc_for": 18,
+      "sc_against": 26,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": -0.62,
+        "sc_for_per_game": 1.38,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 3.38
+      }
+    },
+    "STL:8476892-8480023-8481598-8482077-8483516": {
+      "line_id": "STL:8476892-8480023-8481598-8482077-8483516",
+      "team": "STL",
+      "player_ids": [
+        8476892,
+        8480023,
+        8481598,
+        8482077,
+        8483516
+      ],
+      "events": 24,
+      "sc_for": 7,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -1.43,
+        "sc_for_per_game": 1.0,
+        "sc_against_per_game": 2.43,
+        "events_per_game": 3.43
+      }
+    },
+    "ANA:8475798-8481605-8483445-8484153-8484762": {
+      "line_id": "ANA:8475798-8481605-8483445-8484153-8484762",
+      "team": "ANA",
+      "player_ids": [
+        8475798,
+        8481605,
+        8483445,
+        8484153,
+        8484762
+      ],
+      "events": 82,
+      "sc_for": 77,
+      "sc_against": 5,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 20,
+      "rates": {
+        "sc_diff_per_game": 3.6,
+        "sc_for_per_game": 3.85,
+        "sc_against_per_game": 0.25,
+        "events_per_game": 4.1
+      }
+    },
+    "ANA:8478421-8481605-8483445-8483482-8484153": {
+      "line_id": "ANA:8478421-8481605-8483445-8483482-8484153",
+      "team": "ANA",
+      "player_ids": [
+        8478421,
+        8481605,
+        8483445,
+        8483482,
+        8484153
+      ],
+      "events": 27,
+      "sc_for": 11,
+      "sc_against": 16,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -1.67,
+        "sc_for_per_game": 3.67,
+        "sc_against_per_game": 5.33,
+        "events_per_game": 9.0
+      }
+    },
+    "WPG:8476331-8476460-8477504-8478398-8482149": {
+      "line_id": "WPG:8476331-8476460-8477504-8478398-8482149",
+      "team": "WPG",
+      "player_ids": [
+        8476331,
+        8476460,
+        8477504,
+        8478398,
+        8482149
+      ],
+      "events": 48,
+      "sc_for": 22,
+      "sc_against": 26,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -1.33,
+        "sc_for_per_game": 7.33,
+        "sc_against_per_game": 8.67,
+        "events_per_game": 16.0
+      }
+    },
+    "WPG:8476392-8480049-8480145-8480289-8483471": {
+      "line_id": "WPG:8476392-8480049-8480145-8480289-8483471",
+      "team": "WPG",
+      "player_ids": [
+        8476392,
+        8480049,
+        8480145,
+        8480289,
+        8483471
+      ],
+      "events": 37,
+      "sc_for": 10,
+      "sc_against": 27,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -4.25,
+        "sc_for_per_game": 2.5,
+        "sc_against_per_game": 6.75,
+        "events_per_game": 9.25
+      }
+    },
+    "WPG:8476460-8477504-8478398-8480014-8482149": {
+      "line_id": "WPG:8476460-8477504-8478398-8480014-8482149",
+      "team": "WPG",
+      "player_ids": [
+        8476460,
+        8477504,
+        8478398,
+        8480014,
+        8482149
+      ],
+      "events": 66,
+      "sc_for": 63,
+      "sc_against": 3,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 14,
+      "rates": {
+        "sc_diff_per_game": 4.29,
+        "sc_for_per_game": 4.5,
+        "sc_against_per_game": 0.21,
+        "events_per_game": 4.71
+      }
+    },
+    "WPG:8476331-8476460-8478398-8480049-8482149": {
+      "line_id": "WPG:8476331-8476460-8478398-8480049-8482149",
+      "team": "WPG",
+      "player_ids": [
+        8476331,
+        8476460,
+        8478398,
+        8480049,
+        8482149
+      ],
+      "events": 22,
+      "sc_for": 8,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -1.2,
+        "sc_for_per_game": 1.6,
+        "sc_against_per_game": 2.8,
+        "events_per_game": 4.4
+      }
+    },
+    "WPG:8476460-8478398-8480049-8480145-8482149": {
+      "line_id": "WPG:8476460-8478398-8480049-8480145-8482149",
+      "team": "WPG",
+      "player_ids": [
+        8476460,
+        8478398,
+        8480049,
+        8480145,
+        8482149
+      ],
+      "events": 42,
+      "sc_for": 24,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 0.75,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 2.25,
+        "events_per_game": 5.25
+      }
+    },
+    "WPG:8476460-8477504-8478398-8480145-8482149": {
+      "line_id": "WPG:8476460-8477504-8478398-8480145-8482149",
+      "team": "WPG",
+      "player_ids": [
+        8476460,
+        8477504,
+        8478398,
+        8480145,
+        8482149
+      ],
+      "events": 29,
+      "sc_for": 20,
+      "sc_against": 9,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 2.2,
+        "sc_for_per_game": 4.0,
+        "sc_against_per_game": 1.8,
+        "events_per_game": 5.8
+      }
+    },
+    "WPG:8476460-8478398-8480014-8480049-8480145": {
+      "line_id": "WPG:8476460-8478398-8480014-8480049-8480145",
+      "team": "WPG",
+      "player_ids": [
+        8476460,
+        8478398,
+        8480014,
+        8480049,
+        8480145
+      ],
+      "events": 81,
+      "sc_for": 43,
+      "sc_against": 38,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 18,
+      "rates": {
+        "sc_diff_per_game": 0.28,
+        "sc_for_per_game": 2.39,
+        "sc_against_per_game": 2.11,
+        "events_per_game": 4.5
+      }
+    },
+    "OTT:8473512-8478020-8478469-8481596-8481606": {
+      "line_id": "OTT:8473512-8478020-8478469-8481596-8481606",
+      "team": "OTT",
+      "player_ids": [
+        8473512,
+        8478020,
+        8478469,
+        8481596,
+        8481606
+      ],
+      "events": 42,
+      "sc_for": 24,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.86,
+        "sc_for_per_game": 3.43,
+        "sc_against_per_game": 2.57,
+        "events_per_game": 6.0
+      }
+    },
+    "PIT:8471675-8474578-8476483-8478438-8485414": {
+      "line_id": "PIT:8471675-8474578-8476483-8478438-8485414",
+      "team": "PIT",
+      "player_ids": [
+        8471675,
+        8474578,
+        8476483,
+        8478438,
+        8485414
+      ],
+      "events": 35,
+      "sc_for": 34,
+      "sc_against": 1,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 3.3,
+        "sc_for_per_game": 3.4,
+        "sc_against_per_game": 0.1,
+        "events_per_game": 3.5
+      }
+    },
+    "MTL:8475184-8480018-8481540-8483457-8483515": {
+      "line_id": "MTL:8475184-8480018-8481540-8483457-8483515",
+      "team": "MTL",
+      "player_ids": [
+        8475184,
+        8480018,
+        8481540,
+        8483457,
+        8483515
+      ],
+      "events": 31,
+      "sc_for": 29,
+      "sc_against": 2,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 4.5,
+        "sc_for_per_game": 4.83,
+        "sc_against_per_game": 0.33,
+        "events_per_game": 5.17
+      }
+    },
+    "BUF:8482097-8482671-8482803-8483500-8484145": {
+      "line_id": "BUF:8482097-8482671-8482803-8483500-8484145",
+      "team": "BUF",
+      "player_ids": [
+        8482097,
+        8482671,
+        8482803,
+        8483500,
+        8484145
+      ],
+      "events": 24,
+      "sc_for": 18,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 2.0,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 4.0
+      }
+    },
+    "CHI:8474013-8478413-8481568-8482062-8483450": {
+      "line_id": "CHI:8474013-8478413-8481568-8482062-8483450",
+      "team": "CHI",
+      "player_ids": [
+        8474013,
+        8478413,
+        8481568,
+        8482062,
+        8483450
+      ],
+      "events": 34,
+      "sc_for": 14,
+      "sc_against": 20,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -0.86,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 2.86,
+        "events_per_game": 4.86
+      }
+    },
+    "STL:8475764-8480023-8482077-8483516-8484790": {
+      "line_id": "STL:8475764-8480023-8482077-8483516-8484790",
+      "team": "STL",
+      "player_ids": [
+        8475764,
+        8480023,
+        8482077,
+        8483516,
+        8484790
+      ],
+      "events": 20,
+      "sc_for": 5,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -1.43,
+        "sc_for_per_game": 0.71,
+        "sc_against_per_game": 2.14,
+        "events_per_game": 2.86
+      }
+    },
+    "COL:8476967-8477476-8477492-8480039-8480069": {
+      "line_id": "COL:8476967-8477476-8477492-8480039-8480069",
+      "team": "COL",
+      "player_ids": [
+        8476967,
+        8477476,
+        8477492,
+        8480039,
+        8480069
+      ],
+      "events": 21,
+      "sc_for": 7,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": -0.78,
+        "sc_for_per_game": 0.78,
+        "sc_against_per_game": 1.56,
+        "events_per_game": 2.33
+      }
+    },
+    "COL:8476967-8477476-8477492-8480039-8484258": {
+      "line_id": "COL:8476967-8477476-8477492-8480039-8484258",
+      "team": "COL",
+      "player_ids": [
+        8476967,
+        8477476,
+        8477492,
+        8480039,
+        8484258
+      ],
+      "events": 25,
+      "sc_for": 8,
+      "sc_against": 17,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": -1.0,
+        "sc_for_per_game": 0.89,
+        "sc_against_per_game": 1.89,
+        "events_per_game": 2.78
+      }
+    },
+    "TBL:8474590-8476453-8478010-8482201-8482655": {
+      "line_id": "TBL:8474590-8476453-8478010-8482201-8482655",
+      "team": "TBL",
+      "player_ids": [
+        8474590,
+        8476453,
+        8478010,
+        8482201,
+        8482655
+      ],
+      "events": 66,
+      "sc_for": 43,
+      "sc_against": 23,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 3.33,
+        "sc_for_per_game": 7.17,
+        "sc_against_per_game": 3.83,
+        "events_per_game": 11.0
+      }
+    },
+    "TBL:8474151-8476878-8478416-8480995-8481624": {
+      "line_id": "TBL:8474151-8476878-8478416-8480995-8481624",
+      "team": "TBL",
+      "player_ids": [
+        8474151,
+        8476878,
+        8478416,
+        8480995,
+        8481624
+      ],
+      "events": 106,
+      "sc_for": 57,
+      "sc_against": 49,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 14,
+      "rates": {
+        "sc_diff_per_game": 0.57,
+        "sc_for_per_game": 4.07,
+        "sc_against_per_game": 3.5,
+        "events_per_game": 7.57
+      }
+    },
+    "TBL:8474151-8476453-8478416-8478519-8479542": {
+      "line_id": "TBL:8474151-8476453-8478416-8478519-8479542",
+      "team": "TBL",
+      "player_ids": [
+        8474151,
+        8476453,
+        8478416,
+        8478519,
+        8479542
+      ],
+      "events": 24,
+      "sc_for": 7,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -1.43,
+        "sc_for_per_game": 1.0,
+        "sc_against_per_game": 2.43,
+        "events_per_game": 3.43
+      }
+    },
+    "NYI:8475170-8477950-8479378-8484221-8485388": {
+      "line_id": "NYI:8475170-8477950-8479378-8484221-8485388",
+      "team": "NYI",
+      "player_ids": [
+        8475170,
+        8477950,
+        8479378,
+        8484221,
+        8485388
+      ],
+      "events": 30,
+      "sc_for": 12,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -1.5,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 4.5,
+        "events_per_game": 7.5
+      }
+    },
+    "NSH:8476869-8477021-8480246-8480835-8481726": {
+      "line_id": "NSH:8476869-8477021-8480246-8480835-8481726",
+      "team": "NSH",
+      "player_ids": [
+        8476869,
+        8477021,
+        8480246,
+        8480835,
+        8481726
+      ],
+      "events": 20,
+      "sc_for": 13,
+      "sc_against": 7,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 2.0,
+        "sc_for_per_game": 4.33,
+        "sc_against_per_game": 2.33,
+        "events_per_game": 6.67
+      }
+    },
+    "NSH:8476869-8479525-8480246-8480835-8481726": {
+      "line_id": "NSH:8476869-8479525-8480246-8480835-8481726",
+      "team": "NSH",
+      "player_ids": [
+        8476869,
+        8479525,
+        8480246,
+        8480835,
+        8481726
+      ],
+      "events": 94,
+      "sc_for": 31,
+      "sc_against": 63,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 20,
+      "rates": {
+        "sc_diff_per_game": -1.6,
+        "sc_for_per_game": 1.55,
+        "sc_against_per_game": 3.15,
+        "events_per_game": 4.7
+      }
+    },
+    "DAL:8478420-8479351-8480878-8481581-8482740": {
+      "line_id": "DAL:8478420-8479351-8480878-8481581-8482740",
+      "team": "DAL",
+      "player_ids": [
+        8478420,
+        8479351,
+        8480878,
+        8481581,
+        8482740
+      ],
+      "events": 26,
+      "sc_for": 16,
+      "sc_against": 10,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 0.6,
+        "sc_for_per_game": 1.6,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 2.6
+      }
+    },
+    "DAL:8476902-8478420-8479351-8480036-8482740": {
+      "line_id": "DAL:8476902-8478420-8479351-8480036-8482740",
+      "team": "DAL",
+      "player_ids": [
+        8476902,
+        8478420,
+        8479351,
+        8480036,
+        8482740
+      ],
+      "events": 31,
+      "sc_for": 21,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 1.38,
+        "sc_for_per_game": 2.62,
+        "sc_against_per_game": 1.25,
+        "events_per_game": 3.88
+      }
+    },
+    "CAR:8475791-8476422-8476906-8482702-8482809": {
+      "line_id": "CAR:8475791-8476422-8476906-8482702-8482809",
+      "team": "CAR",
+      "player_ids": [
+        8475791,
+        8476422,
+        8476906,
+        8482702,
+        8482809
+      ],
+      "events": 21,
+      "sc_for": 12,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.6,
+        "sc_for_per_game": 2.4,
+        "sc_against_per_game": 1.8,
+        "events_per_game": 4.2
+      }
+    },
+    "CAR:8477478-8478427-8480336-8480817-8480830": {
+      "line_id": "CAR:8477478-8478427-8480336-8480817-8480830",
+      "team": "CAR",
+      "player_ids": [
+        8477478,
+        8478427,
+        8480336,
+        8480817,
+        8480830
+      ],
+      "events": 124,
+      "sc_for": 87,
+      "sc_against": 37,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 21,
+      "rates": {
+        "sc_diff_per_game": 2.38,
+        "sc_for_per_game": 4.14,
+        "sc_against_per_game": 1.76,
+        "events_per_game": 5.9
+      }
+    },
+    "CAR:8476958-8477478-8478427-8478970-8480830": {
+      "line_id": "CAR:8476958-8477478-8478427-8478970-8480830",
+      "team": "CAR",
+      "player_ids": [
+        8476958,
+        8477478,
+        8478427,
+        8478970,
+        8480830
+      ],
+      "events": 159,
+      "sc_for": 89,
+      "sc_against": 70,
+      "goals_for": 1,
+      "goals_against": 1,
+      "games": 22,
+      "rates": {
+        "sc_diff_per_game": 0.86,
+        "sc_for_per_game": 4.05,
+        "sc_against_per_game": 3.18,
+        "events_per_game": 7.23
+      }
+    },
+    "CAR:8476422-8476873-8476906-8480762-8480829": {
+      "line_id": "CAR:8476422-8476873-8476906-8480762-8480829",
+      "team": "CAR",
+      "player_ids": [
+        8476422,
+        8476873,
+        8476906,
+        8480762,
+        8480829
+      ],
+      "events": 21,
+      "sc_for": 14,
+      "sc_against": 7,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 1.75,
+        "sc_for_per_game": 3.5,
+        "sc_against_per_game": 1.75,
+        "events_per_game": 5.25
+      }
+    },
+    "WPG:8476460-8478398-8479983-8480145-8482149": {
+      "line_id": "WPG:8476460-8478398-8479983-8480145-8482149",
+      "team": "WPG",
+      "player_ids": [
+        8476460,
+        8478398,
+        8479983,
+        8480145,
+        8482149
+      ],
+      "events": 21,
+      "sc_for": 14,
+      "sc_against": 7,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.4,
+        "sc_for_per_game": 2.8,
+        "sc_against_per_game": 1.4,
+        "events_per_game": 4.2
+      }
+    },
+    "LAK:8476979-8477960-8478550-8482124-8482730": {
+      "line_id": "LAK:8476979-8477960-8478550-8482124-8482730",
+      "team": "LAK",
+      "player_ids": [
+        8476979,
+        8477960,
+        8478550,
+        8482124,
+        8482730
+      ],
+      "events": 30,
+      "sc_for": 26,
+      "sc_against": 4,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 5.5,
+        "sc_for_per_game": 6.5,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 7.5
+      }
+    },
+    "VGK:8475913-8476881-8478109-8478403-8478483": {
+      "line_id": "VGK:8475913-8476881-8478109-8478403-8478483",
+      "team": "VGK",
+      "player_ids": [
+        8475913,
+        8476881,
+        8478109,
+        8478403,
+        8478483
+      ],
+      "events": 67,
+      "sc_for": 57,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 12,
+      "rates": {
+        "sc_diff_per_game": 3.92,
+        "sc_for_per_game": 4.75,
+        "sc_against_per_game": 0.83,
+        "events_per_game": 5.58
+      }
+    },
+    "SEA:8476457-8477955-8478407-8482665-8482713": {
+      "line_id": "SEA:8476457-8477955-8478407-8482665-8482713",
+      "team": "SEA",
+      "player_ids": [
+        8476457,
+        8477955,
+        8478407,
+        8482665,
+        8482713
+      ],
+      "events": 50,
+      "sc_for": 17,
+      "sc_against": 33,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -2.29,
+        "sc_for_per_game": 2.43,
+        "sc_against_per_game": 4.71,
+        "events_per_game": 7.14
+      }
+    },
+    "SEA:8477955-8477986-8482665-8482713-8482858": {
+      "line_id": "SEA:8477955-8477986-8482665-8482713-8482858",
+      "team": "SEA",
+      "player_ids": [
+        8477955,
+        8477986,
+        8482665,
+        8482713,
+        8482858
+      ],
+      "events": 41,
+      "sc_for": 24,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 1.0,
+        "sc_for_per_game": 3.43,
+        "sc_against_per_game": 2.43,
+        "events_per_game": 5.86
+      }
+    },
+    "SEA:8477986-8481554-8482858-8483524-8484800": {
+      "line_id": "SEA:8477986-8481554-8482858-8483524-8484800",
+      "team": "SEA",
+      "player_ids": [
+        8477986,
+        8481554,
+        8482858,
+        8483524,
+        8484800
+      ],
+      "events": 30,
+      "sc_for": 14,
+      "sc_against": 16,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": -0.22,
+        "sc_for_per_game": 1.56,
+        "sc_against_per_game": 1.78,
+        "events_per_game": 3.33
+      }
+    },
+    "SEA:8476457-8478407-8481554-8483524-8484800": {
+      "line_id": "SEA:8476457-8478407-8481554-8483524-8484800",
+      "team": "SEA",
+      "player_ids": [
+        8476457,
+        8478407,
+        8481554,
+        8483524,
+        8484800
+      ],
+      "events": 34,
+      "sc_for": 13,
+      "sc_against": 21,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -1.14,
+        "sc_for_per_game": 1.86,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 4.86
+      }
+    },
+    "PIT:8474578-8480980-8481481-8481582-8483398": {
+      "line_id": "PIT:8474578-8480980-8481481-8481582-8483398",
+      "team": "PIT",
+      "player_ids": [
+        8474578,
+        8480980,
+        8481481,
+        8481582,
+        8483398
+      ],
+      "events": 20,
+      "sc_for": 10,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 1.43,
+        "sc_against_per_game": 1.43,
+        "events_per_game": 2.86
+      }
+    },
+    "PIT:8479398-8480980-8481481-8481527-8481582": {
+      "line_id": "PIT:8479398-8480980-8481481-8481527-8481582",
+      "team": "PIT",
+      "player_ids": [
+        8479398,
+        8480980,
+        8481481,
+        8481527,
+        8481582
+      ],
+      "events": 27,
+      "sc_for": 16,
+      "sc_against": 11,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": 0.45,
+        "sc_for_per_game": 1.45,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 2.45
+      }
+    },
+    "PIT:8471215-8471675-8471724-8474578-8476483": {
+      "line_id": "PIT:8471215-8471675-8471724-8474578-8476483",
+      "team": "PIT",
+      "player_ids": [
+        8471215,
+        8471675,
+        8471724,
+        8474578,
+        8476483
+      ],
+      "events": 52,
+      "sc_for": 35,
+      "sc_against": 17,
+      "goals_for": 7,
+      "goals_against": 9,
+      "games": 23,
+      "rates": {
+        "sc_diff_per_game": 0.78,
+        "sc_for_per_game": 1.52,
+        "sc_against_per_game": 0.74,
+        "events_per_game": 2.26
+      }
+    },
+    "OTT:8473512-8478020-8481596-8482095-8484759": {
+      "line_id": "OTT:8473512-8478020-8481596-8482095-8484759",
+      "team": "OTT",
+      "player_ids": [
+        8473512,
+        8478020,
+        8481596,
+        8482095,
+        8484759
+      ],
+      "events": 31,
+      "sc_for": 9,
+      "sc_against": 22,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -1.62,
+        "sc_for_per_game": 1.12,
+        "sc_against_per_game": 2.75,
+        "events_per_game": 3.88
+      }
+    },
+    "BOS:8479661-8480355-8482511-8483017-8483505": {
+      "line_id": "BOS:8479661-8480355-8482511-8483017-8483505",
+      "team": "BOS",
+      "player_ids": [
+        8479661,
+        8480355,
+        8482511,
+        8483017,
+        8483505
+      ],
+      "events": 22,
+      "sc_for": 9,
+      "sc_against": 13,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.67,
+        "sc_for_per_game": 1.5,
+        "sc_against_per_game": 2.17,
+        "events_per_game": 3.67
+      }
+    },
+    "MTL:8480018-8480865-8481540-8483457-8483515": {
+      "line_id": "MTL:8480018-8480865-8481540-8483457-8483515",
+      "team": "MTL",
+      "player_ids": [
+        8480018,
+        8480865,
+        8481540,
+        8483457,
+        8483515
+      ],
+      "events": 130,
+      "sc_for": 84,
+      "sc_against": 46,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 17,
+      "rates": {
+        "sc_diff_per_game": 2.24,
+        "sc_for_per_game": 4.94,
+        "sc_against_per_game": 2.71,
+        "events_per_game": 7.65
+      }
+    },
+    "TOR:8477939-8478178-8479318-8480893-8486067": {
+      "line_id": "TOR:8477939-8478178-8479318-8480893-8486067",
+      "team": "TOR",
+      "player_ids": [
+        8477939,
+        8478178,
+        8479318,
+        8480893,
+        8486067
+      ],
+      "events": 27,
+      "sc_for": 26,
+      "sc_against": 1,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 5.0,
+        "sc_for_per_game": 5.2,
+        "sc_against_per_game": 0.2,
+        "events_per_game": 5.4
+      }
+    },
+    "NSH:8474564-8475158-8476869-8480246-8482145": {
+      "line_id": "NSH:8474564-8475158-8476869-8480246-8482145",
+      "team": "NSH",
+      "player_ids": [
+        8474564,
+        8475158,
+        8476869,
+        8480246,
+        8482145
+      ],
+      "events": 62,
+      "sc_for": 21,
+      "sc_against": 41,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 17,
+      "rates": {
+        "sc_diff_per_game": -1.18,
+        "sc_for_per_game": 1.24,
+        "sc_against_per_game": 2.41,
+        "events_per_game": 3.65
+      }
+    },
+    "DET:8477946-8478042-8479337-8481542-8482078": {
+      "line_id": "DET:8477946-8478042-8479337-8481542-8482078",
+      "team": "DET",
+      "player_ids": [
+        8477946,
+        8478042,
+        8479337,
+        8481542,
+        8482078
+      ],
+      "events": 55,
+      "sc_for": 50,
+      "sc_against": 5,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 4.5,
+        "sc_for_per_game": 5.0,
+        "sc_against_per_game": 0.5,
+        "events_per_game": 5.5
+      }
+    },
+    "DET:8475279-8477946-8478042-8481542-8482078": {
+      "line_id": "DET:8475279-8477946-8478042-8481542-8482078",
+      "team": "DET",
+      "player_ids": [
+        8475279,
+        8477946,
+        8478042,
+        8481542,
+        8482078
+      ],
+      "events": 35,
+      "sc_for": 25,
+      "sc_against": 10,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 1.88,
+        "sc_for_per_game": 3.12,
+        "sc_against_per_game": 1.25,
+        "events_per_game": 4.38
+      }
+    },
+    "NJD:8476462-8478399-8479407-8481559-8481721": {
+      "line_id": "NJD:8476462-8478399-8479407-8481559-8481721",
+      "team": "NJD",
+      "player_ids": [
+        8476462,
+        8478399,
+        8479407,
+        8481559,
+        8481721
+      ],
+      "events": 97,
+      "sc_for": 61,
+      "sc_against": 36,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 16,
+      "rates": {
+        "sc_diff_per_game": 1.56,
+        "sc_for_per_game": 3.81,
+        "sc_against_per_game": 2.25,
+        "events_per_game": 6.06
+      }
+    },
+    "NJD:8477488-8479996-8480003-8482684-8483695": {
+      "line_id": "NJD:8477488-8479996-8480003-8482684-8483695",
+      "team": "NJD",
+      "player_ids": [
+        8477488,
+        8479996,
+        8480003,
+        8482684,
+        8483695
+      ],
+      "events": 29,
+      "sc_for": 19,
+      "sc_against": 10,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 0.9,
+        "sc_for_per_game": 1.9,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 2.9
+      }
+    },
+    "NYR:8476459-8477969-8482073-8482109-8484210": {
+      "line_id": "NYR:8476459-8477969-8482073-8482109-8484210",
+      "team": "NYR",
+      "player_ids": [
+        8476459,
+        8477969,
+        8482073,
+        8482109,
+        8484210
+      ],
+      "events": 21,
+      "sc_for": 3,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -2.5,
+        "sc_for_per_game": 0.5,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 3.5
+      }
+    },
+    "ANA:8475798-8483445-8483482-8483490-8484762": {
+      "line_id": "ANA:8475798-8483445-8483482-8483490-8484762",
+      "team": "ANA",
+      "player_ids": [
+        8475798,
+        8483445,
+        8483482,
+        8483490,
+        8484762
+      ],
+      "events": 21,
+      "sc_for": 18,
+      "sc_against": 3,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 2.5,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 0.5,
+        "events_per_game": 3.5
+      }
+    },
+    "BUF:8479420-8480839-8482097-8483500-8484145": {
+      "line_id": "BUF:8479420-8480839-8482097-8483500-8484145",
+      "team": "BUF",
+      "player_ids": [
+        8479420,
+        8480839,
+        8482097,
+        8483500,
+        8484145
+      ],
+      "events": 70,
+      "sc_for": 62,
+      "sc_against": 8,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": 4.15,
+        "sc_for_per_game": 4.77,
+        "sc_against_per_game": 0.62,
+        "events_per_game": 5.38
+      }
+    },
+    "PIT:8471675-8474578-8475810-8476483-8483398": {
+      "line_id": "PIT:8471675-8474578-8475810-8476483-8483398",
+      "team": "PIT",
+      "player_ids": [
+        8471675,
+        8474578,
+        8475810,
+        8476483,
+        8483398
+      ],
+      "events": 28,
+      "sc_for": 13,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.33,
+        "sc_for_per_game": 2.17,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 4.67
+      }
+    },
+    "PIT:8471675-8475810-8476483-8479398-8481527": {
+      "line_id": "PIT:8471675-8475810-8476483-8479398-8481527",
+      "team": "PIT",
+      "player_ids": [
+        8471675,
+        8475810,
+        8476483,
+        8479398,
+        8481527
+      ],
+      "events": 32,
+      "sc_for": 15,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -0.4,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 3.4,
+        "events_per_game": 6.4
+      }
+    },
+    "MTL:8476479-8480074-8480865-8482737-8483457": {
+      "line_id": "MTL:8476479-8480074-8480865-8482737-8483457",
+      "team": "MTL",
+      "player_ids": [
+        8476479,
+        8480074,
+        8480865,
+        8482737,
+        8483457
+      ],
+      "events": 58,
+      "sc_for": 36,
+      "sc_against": 22,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 16,
+      "rates": {
+        "sc_diff_per_game": 0.88,
+        "sc_for_per_game": 2.25,
+        "sc_against_per_game": 1.38,
+        "events_per_game": 3.62
+      }
+    },
+    "MTL:8475184-8476981-8480865-8481618-8483457": {
+      "line_id": "MTL:8475184-8476981-8480865-8481618-8483457",
+      "team": "MTL",
+      "player_ids": [
+        8475184,
+        8476981,
+        8480865,
+        8481618,
+        8483457
+      ],
+      "events": 41,
+      "sc_for": 28,
+      "sc_against": 13,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 2.5,
+        "sc_for_per_game": 4.67,
+        "sc_against_per_game": 2.17,
+        "events_per_game": 6.83
+      }
+    },
+    "MTL:8476479-8480074-8482737-8482964-8483686": {
+      "line_id": "MTL:8476479-8480074-8482737-8482964-8483686",
+      "team": "MTL",
+      "player_ids": [
+        8476479,
+        8480074,
+        8482737,
+        8482964,
+        8483686
+      ],
+      "events": 45,
+      "sc_for": 30,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": 1.36,
+        "sc_for_per_game": 2.73,
+        "sc_against_per_game": 1.36,
+        "events_per_game": 4.09
+      }
+    },
+    "COL:8477476-8477492-8478038-8480039-8484258": {
+      "line_id": "COL:8477476-8477492-8478038-8480039-8484258",
+      "team": "COL",
+      "player_ids": [
+        8477476,
+        8477492,
+        8478038,
+        8480039,
+        8484258
+      ],
+      "events": 22,
+      "sc_for": 7,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -1.33,
+        "sc_for_per_game": 1.17,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 3.67
+      }
+    },
+    "COL:8475172-8477492-8480039-8480069-8486171": {
+      "line_id": "COL:8475172-8477492-8480039-8480069-8486171",
+      "team": "COL",
+      "player_ids": [
+        8475172,
+        8477492,
+        8480039,
+        8480069,
+        8486171
+      ],
+      "events": 65,
+      "sc_for": 53,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 4.1,
+        "sc_for_per_game": 5.3,
+        "sc_against_per_game": 1.2,
+        "events_per_game": 6.5
+      }
+    },
+    "WPG:8476331-8476460-8478398-8479983-8482149": {
+      "line_id": "WPG:8476331-8476460-8478398-8479983-8482149",
+      "team": "WPG",
+      "player_ids": [
+        8476331,
+        8476460,
+        8478398,
+        8479983,
+        8482149
+      ],
+      "events": 27,
+      "sc_for": 15,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.6,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 2.4,
+        "events_per_game": 5.4
+      }
+    },
+    "COL:8475172-8477476-8477492-8478038-8480069": {
+      "line_id": "COL:8475172-8477476-8477492-8478038-8480069",
+      "team": "COL",
+      "player_ids": [
+        8475172,
+        8477476,
+        8477492,
+        8478038,
+        8480069
+      ],
+      "events": 27,
+      "sc_for": 17,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.4,
+        "sc_for_per_game": 3.4,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 5.4
+      }
+    },
+    "WPG:8476460-8478398-8480014-8480145-8482149": {
+      "line_id": "WPG:8476460-8478398-8480014-8480145-8482149",
+      "team": "WPG",
+      "player_ids": [
+        8476460,
+        8478398,
+        8480014,
+        8480145,
+        8482149
+      ],
+      "events": 61,
+      "sc_for": 57,
+      "sc_against": 4,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 14,
+      "rates": {
+        "sc_diff_per_game": 3.79,
+        "sc_for_per_game": 4.07,
+        "sc_against_per_game": 0.29,
+        "events_per_game": 4.36
+      }
+    },
+    "BOS:8482175-8482177-8482511-8483017-8483489": {
+      "line_id": "BOS:8482175-8482177-8482511-8483017-8483489",
+      "team": "BOS",
+      "player_ids": [
+        8482175,
+        8482177,
+        8482511,
+        8483017,
+        8483489
+      ],
+      "events": 24,
+      "sc_for": 8,
+      "sc_against": 16,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -2.0,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 4.0,
+        "events_per_game": 6.0
+      }
+    },
+    "PHI:8477948-8477989-8478439-8481533-8482142": {
+      "line_id": "PHI:8477948-8477989-8478439-8481533-8482142",
+      "team": "PHI",
+      "player_ids": [
+        8477948,
+        8477989,
+        8478439,
+        8481533,
+        8482142
+      ],
+      "events": 30,
+      "sc_for": 17,
+      "sc_against": 13,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.8,
+        "sc_for_per_game": 3.4,
+        "sc_against_per_game": 2.6,
+        "events_per_game": 6.0
+      }
+    },
+    "BUF:8479420-8480807-8481522-8482659-8482803": {
+      "line_id": "BUF:8479420-8480807-8481522-8482659-8482803",
+      "team": "BUF",
+      "player_ids": [
+        8479420,
+        8480807,
+        8481522,
+        8482659,
+        8482803
+      ],
+      "events": 21,
+      "sc_for": 14,
+      "sc_against": 7,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 1.17,
+        "sc_for_per_game": 2.33,
+        "sc_against_per_game": 1.17,
+        "events_per_game": 3.5
+      }
+    },
+    "CGY:8474150-8480727-8480797-8480860-8481068": {
+      "line_id": "CGY:8474150-8480727-8480797-8480860-8481068",
+      "team": "CGY",
+      "player_ids": [
+        8474150,
+        8480727,
+        8480797,
+        8480860,
+        8481068
+      ],
+      "events": 23,
+      "sc_for": 12,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 0.25,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 2.75,
+        "events_per_game": 5.75
+      }
+    },
+    "SEA:8476457-8477919-8478407-8482751-8483570": {
+      "line_id": "SEA:8476457-8477919-8478407-8482751-8483570",
+      "team": "SEA",
+      "player_ids": [
+        8476457,
+        8477919,
+        8478407,
+        8482751,
+        8483570
+      ],
+      "events": 24,
+      "sc_for": 6,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": -1.33,
+        "sc_for_per_game": 0.67,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 2.67
+      }
+    },
+    "STL:8476892-8480023-8482077-8482111-8483516": {
+      "line_id": "STL:8476892-8480023-8482077-8482111-8483516",
+      "team": "STL",
+      "player_ids": [
+        8476892,
+        8480023,
+        8482077,
+        8482111,
+        8483516
+      ],
+      "events": 26,
+      "sc_for": 15,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": 0.44,
+        "sc_for_per_game": 1.67,
+        "sc_against_per_game": 1.22,
+        "events_per_game": 2.89
+      }
+    },
+    "STL:8475764-8478443-8481013-8481580-8482745": {
+      "line_id": "STL:8475764-8478443-8481013-8481580-8482745",
+      "team": "STL",
+      "player_ids": [
+        8475764,
+        8478443,
+        8481013,
+        8481580,
+        8482745
+      ],
+      "events": 29,
+      "sc_for": 10,
+      "sc_against": 19,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -2.25,
+        "sc_for_per_game": 2.5,
+        "sc_against_per_game": 4.75,
+        "events_per_game": 7.25
+      }
+    },
+    "SEA:8479372-8481554-8482866-8483524-8484800": {
+      "line_id": "SEA:8479372-8481554-8482866-8483524-8484800",
+      "team": "SEA",
+      "player_ids": [
+        8479372,
+        8481554,
+        8482866,
+        8483524,
+        8484800
+      ],
+      "events": 28,
+      "sc_for": 12,
+      "sc_against": 16,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -0.8,
+        "sc_for_per_game": 2.4,
+        "sc_against_per_game": 3.2,
+        "events_per_game": 5.6
+      }
+    },
+    "SEA:8477919-8479372-8482751-8482866-8483570": {
+      "line_id": "SEA:8477919-8479372-8482751-8482866-8483570",
+      "team": "SEA",
+      "player_ids": [
+        8477919,
+        8479372,
+        8482751,
+        8482866,
+        8483570
+      ],
+      "events": 25,
+      "sc_for": 8,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -1.5,
+        "sc_for_per_game": 1.33,
+        "sc_against_per_game": 2.83,
+        "events_per_game": 4.17
+      }
+    },
+    "CBJ:8475745-8476923-8478460-8479671-8482705": {
+      "line_id": "CBJ:8475745-8476923-8478460-8479671-8482705",
+      "team": "CBJ",
+      "player_ids": [
+        8475745,
+        8476923,
+        8478460,
+        8479671,
+        8482705
+      ],
+      "events": 92,
+      "sc_for": 53,
+      "sc_against": 39,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 15,
+      "rates": {
+        "sc_diff_per_game": 0.93,
+        "sc_for_per_game": 3.53,
+        "sc_against_per_game": 2.6,
+        "events_per_game": 6.13
+      }
+    },
+    "PIT:8471215-8471675-8474578-8476483-8485414": {
+      "line_id": "PIT:8471215-8471675-8474578-8476483-8485414",
+      "team": "PIT",
+      "player_ids": [
+        8471215,
+        8471675,
+        8474578,
+        8476483,
+        8485414
+      ],
+      "events": 22,
+      "sc_for": 17,
+      "sc_against": 5,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 2.4,
+        "sc_for_per_game": 3.4,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 4.4
+      }
+    },
+    "CBJ:8476923-8477497-8477501-8478460-8481716": {
+      "line_id": "CBJ:8476923-8477497-8477501-8478460-8481716",
+      "team": "CBJ",
+      "player_ids": [
+        8476923,
+        8477497,
+        8477501,
+        8478460,
+        8481716
+      ],
+      "events": 27,
+      "sc_for": 12,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -0.75,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 3.75,
+        "events_per_game": 6.75
+      }
+    },
+    "VGK:8475913-8476881-8478403-8478483-8484803": {
+      "line_id": "VGK:8475913-8476881-8478403-8478483-8484803",
+      "team": "VGK",
+      "player_ids": [
+        8475913,
+        8476881,
+        8478403,
+        8478483,
+        8484803
+      ],
+      "events": 68,
+      "sc_for": 53,
+      "sc_against": 15,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 3.8,
+        "sc_for_per_game": 5.3,
+        "sc_against_per_game": 1.5,
+        "events_per_game": 6.8
+      }
+    },
+    "VGK:8476448-8477447-8477964-8478397-8483890": {
+      "line_id": "VGK:8476448-8477447-8477964-8478397-8483890",
+      "team": "VGK",
+      "player_ids": [
+        8476448,
+        8477447,
+        8477964,
+        8478397,
+        8483890
+      ],
+      "events": 21,
+      "sc_for": 19,
+      "sc_against": 2,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 2.83,
+        "sc_for_per_game": 3.17,
+        "sc_against_per_game": 0.33,
+        "events_per_game": 3.5
+      }
+    },
+    "VGK:8475188-8475913-8477447-8478403-8484803": {
+      "line_id": "VGK:8475188-8475913-8477447-8478403-8484803",
+      "team": "VGK",
+      "player_ids": [
+        8475188,
+        8475913,
+        8477447,
+        8478403,
+        8484803
+      ],
+      "events": 25,
+      "sc_for": 12,
+      "sc_against": 13,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -0.2,
+        "sc_for_per_game": 2.4,
+        "sc_against_per_game": 2.6,
+        "events_per_game": 5.0
+      }
+    },
+    "MTL:8476479-8478851-8480074-8482087-8482737": {
+      "line_id": "MTL:8476479-8478851-8480074-8482087-8482737",
+      "team": "MTL",
+      "player_ids": [
+        8476479,
+        8478851,
+        8480074,
+        8482087,
+        8482737
+      ],
+      "events": 54,
+      "sc_for": 26,
+      "sc_against": 28,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": -0.15,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 2.15,
+        "events_per_game": 4.15
+      }
+    },
+    "EDM:8478472-8480029-8480834-8482166-8486161": {
+      "line_id": "EDM:8478472-8480029-8480834-8482166-8486161",
+      "team": "EDM",
+      "player_ids": [
+        8478472,
+        8480029,
+        8480834,
+        8482166,
+        8486161
+      ],
+      "events": 38,
+      "sc_for": 18,
+      "sc_against": 20,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": -0.2,
+        "sc_for_per_game": 1.8,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 3.8
+      }
+    },
+    "PIT:8471724-8480980-8481056-8481481-8481582": {
+      "line_id": "PIT:8471724-8480980-8481056-8481481-8481582",
+      "team": "PIT",
+      "player_ids": [
+        8471724,
+        8480980,
+        8481056,
+        8481481,
+        8481582
+      ],
+      "events": 24,
+      "sc_for": 14,
+      "sc_against": 10,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 1.33,
+        "sc_for_per_game": 4.67,
+        "sc_against_per_game": 3.33,
+        "events_per_game": 8.0
+      }
+    },
+    "PIT:8471675-8471724-8475810-8476483-8481056": {
+      "line_id": "PIT:8471675-8471724-8475810-8476483-8481056",
+      "team": "PIT",
+      "player_ids": [
+        8471675,
+        8471724,
+        8475810,
+        8476483,
+        8481056
+      ],
+      "events": 33,
+      "sc_for": 19,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.71,
+        "sc_for_per_game": 2.71,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 4.71
+      }
+    },
+    "MIN:8476463-8477451-8478864-8480800-8481557": {
+      "line_id": "MIN:8476463-8477451-8478864-8480800-8481557",
+      "team": "MIN",
+      "player_ids": [
+        8476463,
+        8477451,
+        8478864,
+        8480800,
+        8481557
+      ],
+      "events": 22,
+      "sc_for": 14,
+      "sc_against": 8,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 1.0,
+        "sc_for_per_game": 2.33,
+        "sc_against_per_game": 1.33,
+        "events_per_game": 3.67
+      }
+    },
+    "FLA:8474189-8477932-8477935-8480185-8482113": {
+      "line_id": "FLA:8474189-8477932-8477935-8480185-8482113",
+      "team": "FLA",
+      "player_ids": [
+        8474189,
+        8477932,
+        8477935,
+        8480185,
+        8482113
+      ],
+      "events": 24,
+      "sc_for": 24,
+      "sc_against": 0,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 4.0,
+        "sc_for_per_game": 4.0,
+        "sc_against_per_game": 0.0,
+        "events_per_game": 4.0
+      }
+    },
+    "MIN:8476463-8478493-8478864-8480800-8481557": {
+      "line_id": "MIN:8476463-8478493-8478864-8480800-8481557",
+      "team": "MIN",
+      "player_ids": [
+        8476463,
+        8478493,
+        8478864,
+        8480800,
+        8481557
+      ],
+      "events": 138,
+      "sc_for": 84,
+      "sc_against": 54,
+      "goals_for": 1,
+      "goals_against": 1,
+      "games": 14,
+      "rates": {
+        "sc_diff_per_game": 2.14,
+        "sc_for_per_game": 6.0,
+        "sc_against_per_game": 3.86,
+        "events_per_game": 9.86
+      }
+    },
+    "FLA:8477932-8478055-8480185-8482113-8483771": {
+      "line_id": "FLA:8477932-8478055-8480185-8482113-8483771",
+      "team": "FLA",
+      "player_ids": [
+        8477932,
+        8478055,
+        8480185,
+        8482113,
+        8483771
+      ],
+      "events": 33,
+      "sc_for": 14,
+      "sc_against": 19,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": -0.56,
+        "sc_for_per_game": 1.56,
+        "sc_against_per_game": 2.11,
+        "events_per_game": 3.67
+      }
+    },
+    "FLA:8477409-8477495-8477933-8479314-8480801": {
+      "line_id": "FLA:8477409-8477495-8477933-8479314-8480801",
+      "team": "FLA",
+      "player_ids": [
+        8477409,
+        8477495,
+        8477933,
+        8479314,
+        8480801
+      ],
+      "events": 104,
+      "sc_for": 102,
+      "sc_against": 2,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 18,
+      "rates": {
+        "sc_diff_per_game": 5.56,
+        "sc_for_per_game": 5.67,
+        "sc_against_per_game": 0.11,
+        "events_per_game": 5.78
+      }
+    },
+    "FLA:8477495-8477935-8478859-8479314-8480801": {
+      "line_id": "FLA:8477495-8477935-8478859-8479314-8480801",
+      "team": "FLA",
+      "player_ids": [
+        8477495,
+        8477935,
+        8478859,
+        8479314,
+        8480801
+      ],
+      "events": 62,
+      "sc_for": 37,
+      "sc_against": 25,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 17,
+      "rates": {
+        "sc_diff_per_game": 0.71,
+        "sc_for_per_game": 2.18,
+        "sc_against_per_game": 1.47,
+        "events_per_game": 3.65
+      }
+    },
+    "UTA:8476389-8477346-8479410-8482699-8483431": {
+      "line_id": "UTA:8476389-8477346-8479410-8482699-8483431",
+      "team": "UTA",
+      "player_ids": [
+        8476389,
+        8477346,
+        8479410,
+        8482699,
+        8483431
+      ],
+      "events": 34,
+      "sc_for": 19,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 0.67,
+        "sc_for_per_game": 3.17,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 5.67
+      }
+    },
+    "UTA:8475314-8477220-8478507-8479977-8480849": {
+      "line_id": "UTA:8475314-8477220-8478507-8479977-8480849",
+      "team": "UTA",
+      "player_ids": [
+        8475314,
+        8477220,
+        8478507,
+        8479977,
+        8480849
+      ],
+      "events": 29,
+      "sc_for": 24,
+      "sc_against": 5,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 3.8,
+        "sc_for_per_game": 4.8,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 5.8
+      }
+    },
+    "UTA:8477220-8478507-8478831-8480855-8484388": {
+      "line_id": "UTA:8477220-8478507-8478831-8480855-8484388",
+      "team": "UTA",
+      "player_ids": [
+        8477220,
+        8478507,
+        8478831,
+        8480855,
+        8484388
+      ],
+      "events": 22,
+      "sc_for": 15,
+      "sc_against": 7,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.6,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 1.4,
+        "events_per_game": 4.4
+      }
+    },
+    "UTA:8477346-8478831-8479410-8480855-8484388": {
+      "line_id": "UTA:8477346-8478831-8479410-8480855-8484388",
+      "team": "UTA",
+      "player_ids": [
+        8477346,
+        8478831,
+        8479410,
+        8480855,
+        8484388
+      ],
+      "events": 21,
+      "sc_for": 6,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -1.5,
+        "sc_for_per_game": 1.0,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 3.5
+      }
+    },
+    "UTA:8475314-8477346-8479410-8479977-8480849": {
+      "line_id": "UTA:8475314-8477346-8479410-8479977-8480849",
+      "team": "UTA",
+      "player_ids": [
+        8475314,
+        8477346,
+        8479410,
+        8479977,
+        8480849
+      ],
+      "events": 22,
+      "sc_for": 7,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -1.0,
+        "sc_for_per_game": 0.88,
+        "sc_against_per_game": 1.88,
+        "events_per_game": 2.75
+      }
+    },
+    "TOR:8476931-8477939-8478178-8478458-8479318": {
+      "line_id": "TOR:8476931-8477939-8478178-8478458-8479318",
+      "team": "TOR",
+      "player_ids": [
+        8476931,
+        8477939,
+        8478178,
+        8478458,
+        8479318
+      ],
+      "events": 28,
+      "sc_for": 14,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 4.0
+      }
+    },
+    "CBJ:8476923-8478460-8482660-8482720-8484166": {
+      "line_id": "CBJ:8476923-8478460-8482660-8482720-8484166",
+      "team": "CBJ",
+      "player_ids": [
+        8476923,
+        8478460,
+        8482660,
+        8482720,
+        8484166
+      ],
+      "events": 50,
+      "sc_for": 19,
+      "sc_against": 31,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 14,
+      "rates": {
+        "sc_diff_per_game": -0.86,
+        "sc_for_per_game": 1.36,
+        "sc_against_per_game": 2.21,
+        "events_per_game": 3.57
+      }
+    },
+    "WSH:8476880-8477949-8478440-8479345-8480043": {
+      "line_id": "WSH:8476880-8477949-8478440-8479345-8480043",
+      "team": "WSH",
+      "player_ids": [
+        8476880,
+        8477949,
+        8478440,
+        8479345,
+        8480043
+      ],
+      "events": 20,
+      "sc_for": 9,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -0.67,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 3.67,
+        "events_per_game": 6.67
+      }
+    },
+    "NYI:8476292-8476419-8477407-8479378-8485366": {
+      "line_id": "NYI:8476292-8476419-8477407-8479378-8485366",
+      "team": "NYI",
+      "player_ids": [
+        8476292,
+        8476419,
+        8477407,
+        8479378,
+        8485366
+      ],
+      "events": 29,
+      "sc_for": 12,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -0.71,
+        "sc_for_per_game": 1.71,
+        "sc_against_per_game": 2.43,
+        "events_per_game": 4.14
+      }
+    },
+    "CGY:8476458-8478136-8480727-8481028-8484860": {
+      "line_id": "CGY:8476458-8478136-8480727-8481028-8484860",
+      "team": "CGY",
+      "player_ids": [
+        8476458,
+        8478136,
+        8480727,
+        8481028,
+        8484860
+      ],
+      "events": 48,
+      "sc_for": 16,
+      "sc_against": 32,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": -1.23,
+        "sc_for_per_game": 1.23,
+        "sc_against_per_game": 2.46,
+        "events_per_game": 3.69
+      }
+    },
+    "CGY:8476458-8480860-8481028-8483495-8484860": {
+      "line_id": "CGY:8476458-8480860-8481028-8483495-8484860",
+      "team": "CGY",
+      "player_ids": [
+        8476458,
+        8480860,
+        8481028,
+        8483495,
+        8484860
+      ],
+      "events": 31,
+      "sc_for": 19,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 0.88,
+        "sc_for_per_game": 2.38,
+        "sc_against_per_game": 1.5,
+        "events_per_game": 3.88
+      }
+    },
+    "CGY:8474150-8480797-8480860-8482679-8483495": {
+      "line_id": "CGY:8474150-8480797-8480860-8482679-8483495",
+      "team": "CGY",
+      "player_ids": [
+        8474150,
+        8480797,
+        8480860,
+        8482679,
+        8483495
+      ],
+      "events": 43,
+      "sc_for": 13,
+      "sc_against": 30,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -2.43,
+        "sc_for_per_game": 1.86,
+        "sc_against_per_game": 4.29,
+        "events_per_game": 6.14
+      }
+    },
+    "FLA:8477932-8477935-8478055-8479314-8480801": {
+      "line_id": "FLA:8477932-8477935-8478055-8479314-8480801",
+      "team": "FLA",
+      "player_ids": [
+        8477932,
+        8477935,
+        8478055,
+        8479314,
+        8480801
+      ],
+      "events": 81,
+      "sc_for": 47,
+      "sc_against": 34,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 16,
+      "rates": {
+        "sc_diff_per_game": 0.81,
+        "sc_for_per_game": 2.94,
+        "sc_against_per_game": 2.12,
+        "events_per_game": 5.06
+      }
+    },
+    "CBJ:8477497-8477501-8478856-8481161-8483485": {
+      "line_id": "CBJ:8477497-8477501-8478856-8481161-8483485",
+      "team": "CBJ",
+      "player_ids": [
+        8477497,
+        8477501,
+        8478856,
+        8481161,
+        8483485
+      ],
+      "events": 21,
+      "sc_for": 6,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -3.0,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 5.0,
+        "events_per_game": 7.0
+      }
+    },
+    "FLA:8474189-8477409-8477495-8477933-8478859": {
+      "line_id": "FLA:8474189-8477409-8477495-8477933-8478859",
+      "team": "FLA",
+      "player_ids": [
+        8474189,
+        8477409,
+        8477495,
+        8477933,
+        8478859
+      ],
+      "events": 51,
+      "sc_for": 28,
+      "sc_against": 23,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 0.62,
+        "sc_for_per_game": 3.5,
+        "sc_against_per_game": 2.88,
+        "events_per_game": 6.38
+      }
+    },
+    "FLA:8474189-8477409-8477932-8477933-8478055": {
+      "line_id": "FLA:8474189-8477409-8477932-8477933-8478055",
+      "team": "FLA",
+      "player_ids": [
+        8474189,
+        8477409,
+        8477932,
+        8477933,
+        8478055
+      ],
+      "events": 64,
+      "sc_for": 36,
+      "sc_against": 28,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": 0.73,
+        "sc_for_per_game": 3.27,
+        "sc_against_per_game": 2.55,
+        "events_per_game": 5.82
+      }
+    },
+    "MTL:8478851-8480018-8481540-8482087-8483515": {
+      "line_id": "MTL:8478851-8480018-8481540-8482087-8483515",
+      "team": "MTL",
+      "player_ids": [
+        8478851,
+        8480018,
+        8481540,
+        8482087,
+        8483515
+      ],
+      "events": 51,
+      "sc_for": 22,
+      "sc_against": 29,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": -0.7,
+        "sc_for_per_game": 2.2,
+        "sc_against_per_game": 2.9,
+        "events_per_game": 5.1
+      }
+    },
+    "BUF:8479420-8482097-8482671-8483500-8484145": {
+      "line_id": "BUF:8479420-8482097-8482671-8483500-8484145",
+      "team": "BUF",
+      "player_ids": [
+        8479420,
+        8482097,
+        8482671,
+        8483500,
+        8484145
+      ],
+      "events": 24,
+      "sc_for": 18,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 2.0,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 4.0
+      }
+    },
+    "MTL:8475184-8476981-8478133-8478851-8482087": {
+      "line_id": "MTL:8475184-8476981-8478133-8478851-8482087",
+      "team": "MTL",
+      "player_ids": [
+        8475184,
+        8476981,
+        8478133,
+        8478851,
+        8482087
+      ],
+      "events": 26,
+      "sc_for": 10,
+      "sc_against": 16,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -0.75,
+        "sc_for_per_game": 1.25,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 3.25
+      }
+    },
+    "FLA:8475179-8475462-8477935-8479314-8480801": {
+      "line_id": "FLA:8475179-8475462-8477935-8479314-8480801",
+      "team": "FLA",
+      "player_ids": [
+        8475179,
+        8475462,
+        8477935,
+        8479314,
+        8480801
+      ],
+      "events": 35,
+      "sc_for": 21,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": 0.78,
+        "sc_for_per_game": 2.33,
+        "sc_against_per_game": 1.56,
+        "events_per_game": 3.89
+      }
+    },
+    "CAR:8476873-8476921-8477940-8480336-8480817": {
+      "line_id": "CAR:8476873-8476921-8477940-8480336-8480817",
+      "team": "CAR",
+      "player_ids": [
+        8476873,
+        8476921,
+        8477940,
+        8480336,
+        8480817
+      ],
+      "events": 23,
+      "sc_for": 9,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -1.67,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 4.67,
+        "events_per_game": 7.67
+      }
+    },
+    "CAR:8475235-8480336-8480762-8480817-8480829": {
+      "line_id": "CAR:8475235-8480336-8480762-8480817-8480829",
+      "team": "CAR",
+      "player_ids": [
+        8475235,
+        8480336,
+        8480762,
+        8480817,
+        8480829
+      ],
+      "events": 28,
+      "sc_for": 12,
+      "sc_against": 16,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -0.57,
+        "sc_for_per_game": 1.71,
+        "sc_against_per_game": 2.29,
+        "events_per_game": 4.0
+      }
+    },
+    "CAR:8476873-8476921-8476958-8477940-8478970": {
+      "line_id": "CAR:8476873-8476921-8476958-8477940-8478970",
+      "team": "CAR",
+      "player_ids": [
+        8476873,
+        8476921,
+        8476958,
+        8477940,
+        8478970
+      ],
+      "events": 29,
+      "sc_for": 19,
+      "sc_against": 10,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 3.0,
+        "sc_for_per_game": 6.33,
+        "sc_against_per_game": 3.33,
+        "events_per_game": 9.67
+      }
+    },
+    "VGK:8476448-8478396-8478483-8479353-8479639": {
+      "line_id": "VGK:8476448-8478396-8478483-8479353-8479639",
+      "team": "VGK",
+      "player_ids": [
+        8476448,
+        8478396,
+        8478483,
+        8479353,
+        8479639
+      ],
+      "events": 29,
+      "sc_for": 16,
+      "sc_against": 13,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 0.38,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 1.62,
+        "events_per_game": 3.62
+      }
+    },
+    "DET:8475279-8479337-8481542-8484471-8484794": {
+      "line_id": "DET:8475279-8479337-8481542-8484471-8484794",
+      "team": "DET",
+      "player_ids": [
+        8475279,
+        8479337,
+        8481542,
+        8484471,
+        8484794
+      ],
+      "events": 20,
+      "sc_for": 10,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 3.33,
+        "sc_against_per_game": 3.33,
+        "events_per_game": 6.67
+      }
+    },
+    "NJD:8477488-8478414-8480002-8482110-8482684": {
+      "line_id": "NJD:8477488-8478414-8480002-8482110-8482684",
+      "team": "NJD",
+      "player_ids": [
+        8477488,
+        8478414,
+        8480002,
+        8482110,
+        8482684
+      ],
+      "events": 24,
+      "sc_for": 20,
+      "sc_against": 4,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 5.33,
+        "sc_for_per_game": 6.67,
+        "sc_against_per_game": 1.33,
+        "events_per_game": 8.0
+      }
+    },
+    "NJD:8479407-8480192-8480990-8481559-8481721": {
+      "line_id": "NJD:8479407-8480192-8480990-8481559-8481721",
+      "team": "NJD",
+      "player_ids": [
+        8479407,
+        8480192,
+        8480990,
+        8481559,
+        8481721
+      ],
+      "events": 35,
+      "sc_for": 21,
+      "sc_against": 14,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": 0.78,
+        "sc_for_per_game": 2.33,
+        "sc_against_per_game": 1.56,
+        "events_per_game": 3.89
+      }
+    },
+    "CAR:8476958-8477940-8478970-8482702-8482809": {
+      "line_id": "CAR:8476958-8477940-8478970-8482702-8482809",
+      "team": "CAR",
+      "player_ids": [
+        8476958,
+        8477940,
+        8478970,
+        8482702,
+        8482809
+      ],
+      "events": 32,
+      "sc_for": 22,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 1.2,
+        "sc_for_per_game": 2.2,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 3.2
+      }
+    },
+    "VAN:8478444-8478498-8479425-8480012-8483476": {
+      "line_id": "VAN:8478444-8478498-8479425-8480012-8483476",
+      "team": "VAN",
+      "player_ids": [
+        8478444,
+        8478498,
+        8479425,
+        8480012,
+        8483476
+      ],
+      "events": 60,
+      "sc_for": 51,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 16,
+      "rates": {
+        "sc_diff_per_game": 2.62,
+        "sc_for_per_game": 3.19,
+        "sc_against_per_game": 0.56,
+        "events_per_game": 3.75
+      }
+    },
+    "WPG:8476331-8476392-8479983-8480113-8482765": {
+      "line_id": "WPG:8476331-8476392-8479983-8480113-8482765",
+      "team": "WPG",
+      "player_ids": [
+        8476331,
+        8476392,
+        8479983,
+        8480113,
+        8482765
+      ],
+      "events": 20,
+      "sc_for": 10,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 4.0
+      }
+    },
+    "VGK:8476448-8478397-8478468-8478483-8479353": {
+      "line_id": "VGK:8476448-8478397-8478468-8478483-8479353",
+      "team": "VGK",
+      "player_ids": [
+        8476448,
+        8478397,
+        8478468,
+        8478483,
+        8479353
+      ],
+      "events": 30,
+      "sc_for": 19,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 1.0,
+        "sc_for_per_game": 2.38,
+        "sc_against_per_game": 1.38,
+        "events_per_game": 3.75
+      }
+    },
+    "VGK:8475343-8478397-8478468-8483553-8483890": {
+      "line_id": "VGK:8475343-8478397-8478468-8483553-8483890",
+      "team": "VGK",
+      "player_ids": [
+        8475343,
+        8478397,
+        8478468,
+        8483553,
+        8483890
+      ],
+      "events": 27,
+      "sc_for": 10,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": -0.7,
+        "sc_for_per_game": 1.0,
+        "sc_against_per_game": 1.7,
+        "events_per_game": 2.7
+      }
+    },
+    "VGK:8475913-8477964-8478396-8478403-8479639": {
+      "line_id": "VGK:8475913-8477964-8478396-8478403-8479639",
+      "team": "VGK",
+      "player_ids": [
+        8475913,
+        8477964,
+        8478396,
+        8478403,
+        8479639
+      ],
+      "events": 24,
+      "sc_for": 16,
+      "sc_against": 8,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 1.33,
+        "sc_for_per_game": 2.67,
+        "sc_against_per_game": 1.33,
+        "events_per_game": 4.0
+      }
+    },
+    "WSH:8477949-8478440-8479345-8479385-8480043": {
+      "line_id": "WSH:8477949-8478440-8479345-8479385-8480043",
+      "team": "WSH",
+      "player_ids": [
+        8477949,
+        8478440,
+        8479345,
+        8479385,
+        8480043
+      ],
+      "events": 29,
+      "sc_for": 15,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 0.17,
+        "sc_for_per_game": 2.5,
+        "sc_against_per_game": 2.33,
+        "events_per_game": 4.83
+      }
+    },
+    "BOS:8476854-8477496-8479325-8479999-8485395": {
+      "line_id": "BOS:8476854-8477496-8479325-8479999-8485395",
+      "team": "BOS",
+      "player_ids": [
+        8476854,
+        8477496,
+        8479325,
+        8479999,
+        8485395
+      ],
+      "events": 24,
+      "sc_for": 15,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.86,
+        "sc_for_per_game": 2.14,
+        "sc_against_per_game": 1.29,
+        "events_per_game": 3.43
+      }
+    },
+    "SJS:8477498-8480891-8484227-8484801-8484994": {
+      "line_id": "SJS:8477498-8480891-8484227-8484801-8484994",
+      "team": "SJS",
+      "player_ids": [
+        8477498,
+        8480891,
+        8484227,
+        8484801,
+        8484994
+      ],
+      "events": 34,
+      "sc_for": 22,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 2.5,
+        "sc_for_per_game": 5.5,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 8.5
+      }
+    },
+    "BOS:8476854-8477956-8478401-8479325-8479987": {
+      "line_id": "BOS:8476854-8477956-8478401-8479325-8479987",
+      "team": "BOS",
+      "player_ids": [
+        8476854,
+        8477956,
+        8478401,
+        8479325,
+        8479987
+      ],
+      "events": 32,
+      "sc_for": 18,
+      "sc_against": 14,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 0.67,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 2.33,
+        "events_per_game": 5.33
+      }
+    },
+    "SJS:8476885-8480748-8484806-8485402-8486103": {
+      "line_id": "SJS:8476885-8480748-8484806-8485402-8486103",
+      "team": "SJS",
+      "player_ids": [
+        8476885,
+        8480748,
+        8484806,
+        8485402,
+        8486103
+      ],
+      "events": 29,
+      "sc_for": 14,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -0.2,
+        "sc_for_per_game": 2.8,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 5.8
+      }
+    },
+    "BOS:8477496-8477507-8478840-8479999-8485395": {
+      "line_id": "BOS:8477496-8477507-8478840-8479999-8485395",
+      "team": "BOS",
+      "player_ids": [
+        8477496,
+        8477507,
+        8478840,
+        8479999,
+        8485395
+      ],
+      "events": 37,
+      "sc_for": 17,
+      "sc_against": 20,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -0.38,
+        "sc_for_per_game": 2.12,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 4.62
+      }
+    },
+    "BOS:8477507-8478840-8479661-8480355-8483505": {
+      "line_id": "BOS:8477507-8478840-8479661-8480355-8483505",
+      "team": "BOS",
+      "player_ids": [
+        8477507,
+        8478840,
+        8479661,
+        8480355,
+        8483505
+      ],
+      "events": 26,
+      "sc_for": 14,
+      "sc_against": 12,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.29,
+        "sc_for_per_game": 2.0,
+        "sc_against_per_game": 1.71,
+        "events_per_game": 3.71
+      }
+    },
+    "SJS:8475200-8477505-8484227-8484801-8486103": {
+      "line_id": "SJS:8475200-8477505-8484227-8484801-8486103",
+      "team": "SJS",
+      "player_ids": [
+        8475200,
+        8477505,
+        8484227,
+        8484801,
+        8486103
+      ],
+      "events": 38,
+      "sc_for": 34,
+      "sc_against": 4,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": 3.33,
+        "sc_for_per_game": 3.78,
+        "sc_against_per_game": 0.44,
+        "events_per_game": 4.22
+      }
+    },
+    "BOS:8477496-8477956-8478401-8479325-8479987": {
+      "line_id": "BOS:8477496-8477956-8478401-8479325-8479987",
+      "team": "BOS",
+      "player_ids": [
+        8477496,
+        8477956,
+        8478401,
+        8479325,
+        8479987
+      ],
+      "events": 79,
+      "sc_for": 68,
+      "sc_against": 11,
+      "goals_for": 3,
+      "goals_against": 1,
+      "games": 20,
+      "rates": {
+        "sc_diff_per_game": 2.85,
+        "sc_for_per_game": 3.4,
+        "sc_against_per_game": 0.55,
+        "events_per_game": 3.95
+      }
+    },
+    "SJS:8476885-8484227-8484801-8484806-8484994": {
+      "line_id": "SJS:8476885-8484227-8484801-8484806-8484994",
+      "team": "SJS",
+      "player_ids": [
+        8476885,
+        8484227,
+        8484801,
+        8484806,
+        8484994
+      ],
+      "events": 22,
+      "sc_for": 11,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 2.2,
+        "sc_against_per_game": 2.2,
+        "events_per_game": 4.4
+      }
+    },
+    "NYI:8475170-8479378-8482476-8485366-8485388": {
+      "line_id": "NYI:8475170-8479378-8482476-8485366-8485388",
+      "team": "NYI",
+      "player_ids": [
+        8475170,
+        8479378,
+        8482476,
+        8485366,
+        8485388
+      ],
+      "events": 33,
+      "sc_for": 13,
+      "sc_against": 20,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": -0.78,
+        "sc_for_per_game": 1.44,
+        "sc_against_per_game": 2.22,
+        "events_per_game": 3.67
+      }
+    },
+    "VAN:8478444-8479425-8480078-8481032-8483678": {
+      "line_id": "VAN:8478444-8479425-8480078-8481032-8483678",
+      "team": "VAN",
+      "player_ids": [
+        8478444,
+        8479425,
+        8480078,
+        8481032,
+        8483678
+      ],
+      "events": 21,
+      "sc_for": 4,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -4.33,
+        "sc_for_per_game": 1.33,
+        "sc_against_per_game": 5.67,
+        "events_per_game": 7.0
+      }
+    },
+    "SJS:8476885-8484227-8484801-8484806-8485402": {
+      "line_id": "SJS:8476885-8484227-8484801-8484806-8485402",
+      "team": "SJS",
+      "player_ids": [
+        8476885,
+        8484227,
+        8484801,
+        8484806,
+        8485402
+      ],
+      "events": 25,
+      "sc_for": 10,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -0.71,
+        "sc_for_per_game": 1.43,
+        "sc_against_per_game": 2.14,
+        "events_per_game": 3.57
+      }
+    },
+    "COL:8475172-8475768-8477492-8480069-8486171": {
+      "line_id": "COL:8475172-8475768-8477492-8480069-8486171",
+      "team": "COL",
+      "player_ids": [
+        8475172,
+        8475768,
+        8477492,
+        8480069,
+        8486171
+      ],
+      "events": 20,
+      "sc_for": 17,
+      "sc_against": 3,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 3.5,
+        "sc_for_per_game": 4.25,
+        "sc_against_per_game": 0.75,
+        "events_per_game": 5.0
+      }
+    },
+    "FLA:8477409-8477932-8477933-8478055-8483771": {
+      "line_id": "FLA:8477409-8477932-8477933-8478055-8483771",
+      "team": "FLA",
+      "player_ids": [
+        8477409,
+        8477932,
+        8477933,
+        8478055,
+        8483771
+      ],
+      "events": 25,
+      "sc_for": 10,
+      "sc_against": 15,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.83,
+        "sc_for_per_game": 1.67,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 4.17
+      }
+    },
+    "MTL:8480018-8481540-8482737-8483457-8483515": {
+      "line_id": "MTL:8480018-8481540-8482737-8483457-8483515",
+      "team": "MTL",
+      "player_ids": [
+        8480018,
+        8481540,
+        8482737,
+        8483457,
+        8483515
+      ],
+      "events": 43,
+      "sc_for": 39,
+      "sc_against": 4,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 4.38,
+        "sc_for_per_game": 4.88,
+        "sc_against_per_game": 0.5,
+        "events_per_game": 5.38
+      }
+    },
+    "TOR:8476927-8476931-8478178-8479520-8479772": {
+      "line_id": "TOR:8476927-8476931-8478178-8479520-8479772",
+      "team": "TOR",
+      "player_ids": [
+        8476927,
+        8476931,
+        8478178,
+        8479520,
+        8479772
+      ],
+      "events": 53,
+      "sc_for": 28,
+      "sc_against": 25,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": 0.27,
+        "sc_for_per_game": 2.55,
+        "sc_against_per_game": 2.27,
+        "events_per_game": 4.82
+      }
+    },
+    "NYI:8475151-8475170-8477500-8481601-8485366": {
+      "line_id": "NYI:8475151-8475170-8477500-8481601-8485366",
+      "team": "NYI",
+      "player_ids": [
+        8475151,
+        8475170,
+        8477500,
+        8481601,
+        8485366
+      ],
+      "events": 26,
+      "sc_for": 22,
+      "sc_against": 4,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 3.0,
+        "sc_for_per_game": 3.67,
+        "sc_against_per_game": 0.67,
+        "events_per_game": 4.33
+      }
+    },
+    "NYI:8475151-8477500-8479378-8481601-8485366": {
+      "line_id": "NYI:8475151-8477500-8479378-8481601-8485366",
+      "team": "NYI",
+      "player_ids": [
+        8475151,
+        8477500,
+        8479378,
+        8481601,
+        8485366
+      ],
+      "events": 45,
+      "sc_for": 26,
+      "sc_against": 19,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 9,
+      "rates": {
+        "sc_diff_per_game": 0.78,
+        "sc_for_per_game": 2.89,
+        "sc_against_per_game": 2.11,
+        "events_per_game": 5.0
+      }
+    },
+    "NYI:8475151-8476917-8477500-8477506-8481601": {
+      "line_id": "NYI:8475151-8476917-8477500-8477506-8481601",
+      "team": "NYI",
+      "player_ids": [
+        8475151,
+        8476917,
+        8477500,
+        8477506,
+        8481601
+      ],
+      "events": 29,
+      "sc_for": 16,
+      "sc_against": 13,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 0.5,
+        "sc_for_per_game": 2.67,
+        "sc_against_per_game": 2.17,
+        "events_per_game": 4.83
+      }
+    },
+    "CBJ:8475745-8479671-8481161-8482705-8483485": {
+      "line_id": "CBJ:8475745-8479671-8481161-8482705-8483485",
+      "team": "CBJ",
+      "player_ids": [
+        8475745,
+        8479671,
+        8481161,
+        8482705,
+        8483485
+      ],
+      "events": 25,
+      "sc_for": 18,
+      "sc_against": 7,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 2.2,
+        "sc_for_per_game": 3.6,
+        "sc_against_per_game": 1.4,
+        "events_per_game": 5.0
+      }
+    },
+    "LAK:8476979-8477960-8478550-8482155-8482730": {
+      "line_id": "LAK:8476979-8477960-8478550-8482155-8482730",
+      "team": "LAK",
+      "player_ids": [
+        8476979,
+        8477960,
+        8478550,
+        8482155,
+        8482730
+      ],
+      "events": 37,
+      "sc_for": 21,
+      "sc_against": 16,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.0,
+        "sc_for_per_game": 4.2,
+        "sc_against_per_game": 3.2,
+        "events_per_game": 7.4
+      }
+    },
+    "LAK:8474563-8476441-8477960-8478550-8482155": {
+      "line_id": "LAK:8474563-8476441-8477960-8478550-8482155",
+      "team": "LAK",
+      "player_ids": [
+        8474563,
+        8476441,
+        8477960,
+        8478550,
+        8482155
+      ],
+      "events": 25,
+      "sc_for": 12,
+      "sc_against": 13,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -0.25,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 3.25,
+        "events_per_game": 6.25
+      }
+    },
+    "LAK:8476979-8477960-8478550-8482124-8482155": {
+      "line_id": "LAK:8476979-8477960-8478550-8482124-8482155",
+      "team": "LAK",
+      "player_ids": [
+        8476979,
+        8477960,
+        8478550,
+        8482124,
+        8482155
+      ],
+      "events": 28,
+      "sc_for": 27,
+      "sc_against": 1,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 6.5,
+        "sc_for_per_game": 6.75,
+        "sc_against_per_game": 0.25,
+        "events_per_game": 7.0
+      }
+    },
+    "PHI:8481533-8482142-8484142-8484387-8485406": {
+      "line_id": "PHI:8481533-8482142-8484142-8484387-8485406",
+      "team": "PHI",
+      "player_ids": [
+        8481533,
+        8482142,
+        8484142,
+        8484387,
+        8485406
+      ],
+      "events": 52,
+      "sc_for": 44,
+      "sc_against": 8,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": 2.77,
+        "sc_for_per_game": 3.38,
+        "sc_against_per_game": 0.62,
+        "events_per_game": 4.0
+      }
+    },
+    "TOR:8476931-8478178-8478458-8479318-8484158": {
+      "line_id": "TOR:8476931-8478178-8478458-8479318-8484158",
+      "team": "TOR",
+      "player_ids": [
+        8476931,
+        8478178,
+        8478458,
+        8479318,
+        8484158
+      ],
+      "events": 88,
+      "sc_for": 42,
+      "sc_against": 46,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": -0.36,
+        "sc_for_per_game": 3.82,
+        "sc_against_per_game": 4.18,
+        "events_per_game": 8.0
+      }
+    },
+    "NJD:8478414-8480002-8480192-8480990-8482146": {
+      "line_id": "NJD:8478414-8480002-8480192-8480990-8482146",
+      "team": "NJD",
+      "player_ids": [
+        8478414,
+        8480002,
+        8480192,
+        8480990,
+        8482146
+      ],
+      "events": 29,
+      "sc_for": 26,
+      "sc_against": 3,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 3.83,
+        "sc_for_per_game": 4.33,
+        "sc_against_per_game": 0.5,
+        "events_per_game": 4.83
+      }
+    },
+    "CGY:8480028-8481068-8482165-8484234-8484768": {
+      "line_id": "CGY:8480028-8481068-8482165-8484234-8484768",
+      "team": "CGY",
+      "player_ids": [
+        8480028,
+        8481068,
+        8482165,
+        8484234,
+        8484768
+      ],
+      "events": 35,
+      "sc_for": 14,
+      "sc_against": 21,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -0.88,
+        "sc_for_per_game": 1.75,
+        "sc_against_per_game": 2.62,
+        "events_per_game": 4.38
+      }
+    },
+    "CGY:8474150-8478136-8480727-8480797-8482679": {
+      "line_id": "CGY:8474150-8478136-8480727-8480797-8482679",
+      "team": "CGY",
+      "player_ids": [
+        8474150,
+        8478136,
+        8480727,
+        8480797,
+        8482679
+      ],
+      "events": 127,
+      "sc_for": 66,
+      "sc_against": 61,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 18,
+      "rates": {
+        "sc_diff_per_game": 0.28,
+        "sc_for_per_game": 3.67,
+        "sc_against_per_game": 3.39,
+        "events_per_game": 7.06
+      }
+    },
+    "CGY:8480028-8480860-8481068-8483495-8484234": {
+      "line_id": "CGY:8480028-8480860-8481068-8483495-8484234",
+      "team": "CGY",
+      "player_ids": [
+        8480028,
+        8480860,
+        8481068,
+        8483495,
+        8484234
+      ],
+      "events": 22,
+      "sc_for": 13,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.8,
+        "sc_for_per_game": 2.6,
+        "sc_against_per_game": 1.8,
+        "events_per_game": 4.4
+      }
+    },
+    "CGY:8478136-8480028-8480727-8481068-8484234": {
+      "line_id": "CGY:8478136-8480028-8480727-8481068-8484234",
+      "team": "CGY",
+      "player_ids": [
+        8478136,
+        8480028,
+        8480727,
+        8481068,
+        8484234
+      ],
+      "events": 23,
+      "sc_for": 7,
+      "sc_against": 16,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -1.29,
+        "sc_for_per_game": 1.0,
+        "sc_against_per_game": 2.29,
+        "events_per_game": 3.29
+      }
+    },
+    "PIT:8471215-8471675-8474578-8476483-8481056": {
+      "line_id": "PIT:8471215-8471675-8474578-8476483-8481056",
+      "team": "PIT",
+      "player_ids": [
+        8471215,
+        8471675,
+        8474578,
+        8476483,
+        8481056
+      ],
+      "events": 49,
+      "sc_for": 28,
+      "sc_against": 21,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 1.0,
+        "sc_for_per_game": 4.0,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 7.0
+      }
+    },
+    "BOS:8476854-8477956-8478401-8479325-8482175": {
+      "line_id": "BOS:8476854-8477956-8478401-8479325-8482175",
+      "team": "BOS",
+      "player_ids": [
+        8476854,
+        8477956,
+        8478401,
+        8479325,
+        8482175
+      ],
+      "events": 69,
+      "sc_for": 39,
+      "sc_against": 30,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": 0.82,
+        "sc_for_per_game": 3.55,
+        "sc_against_per_game": 2.73,
+        "events_per_game": 6.27
+      }
+    },
+    "CAR:8477940-8480336-8480817-8482702-8482809": {
+      "line_id": "CAR:8477940-8480336-8480817-8482702-8482809",
+      "team": "CAR",
+      "player_ids": [
+        8477940,
+        8480336,
+        8480817,
+        8482702,
+        8482809
+      ],
+      "events": 51,
+      "sc_for": 30,
+      "sc_against": 21,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 0.9,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 2.1,
+        "events_per_game": 5.1
+      }
+    },
+    "CAR:8476906-8477940-8479976-8482702-8482809": {
+      "line_id": "CAR:8476906-8477940-8479976-8482702-8482809",
+      "team": "CAR",
+      "player_ids": [
+        8476906,
+        8477940,
+        8479976,
+        8482702,
+        8482809
+      ],
+      "events": 22,
+      "sc_for": 20,
+      "sc_against": 2,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 3.6,
+        "sc_for_per_game": 4.0,
+        "sc_against_per_game": 0.4,
+        "events_per_game": 4.4
+      }
+    },
+    "WSH:8477949-8478440-8478911-8479345-8479385": {
+      "line_id": "WSH:8477949-8478440-8478911-8479345-8479385",
+      "team": "WSH",
+      "player_ids": [
+        8477949,
+        8478440,
+        8478911,
+        8479345,
+        8479385
+      ],
+      "events": 26,
+      "sc_for": 19,
+      "sc_against": 7,
+      "goals_for": 2,
+      "goals_against": 1,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": 1.5,
+        "sc_for_per_game": 2.38,
+        "sc_against_per_game": 0.88,
+        "events_per_game": 3.25
+      }
+    },
+    "LAK:8475208-8477960-8478550-8479998-8482155": {
+      "line_id": "LAK:8475208-8477960-8478550-8479998-8482155",
+      "team": "LAK",
+      "player_ids": [
+        8475208,
+        8477960,
+        8478550,
+        8479998,
+        8482155
+      ],
+      "events": 23,
+      "sc_for": 9,
+      "sc_against": 14,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -1.0,
+        "sc_for_per_game": 1.8,
+        "sc_against_per_game": 2.8,
+        "events_per_game": 4.6
+      }
+    },
+    "MIN:8476463-8478508-8480800-8483525-8485702": {
+      "line_id": "MIN:8476463-8478508-8480800-8483525-8485702",
+      "team": "MIN",
+      "player_ids": [
+        8476463,
+        8478508,
+        8480800,
+        8483525,
+        8485702
+      ],
+      "events": 28,
+      "sc_for": 10,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -1.14,
+        "sc_for_per_game": 1.43,
+        "sc_against_per_game": 2.57,
+        "events_per_game": 4.0
+      }
+    },
+    "OTT:8480208-8481528-8482105-8482116-8483676": {
+      "line_id": "OTT:8480208-8481528-8482105-8482116-8483676",
+      "team": "OTT",
+      "player_ids": [
+        8480208,
+        8481528,
+        8482105,
+        8482116,
+        8483676
+      ],
+      "events": 26,
+      "sc_for": 25,
+      "sc_against": 1,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 6.0,
+        "sc_for_per_game": 6.25,
+        "sc_against_per_game": 0.25,
+        "events_per_game": 6.5
+      }
+    },
+    "FLA:8474189-8477932-8478055-8480185-8482113": {
+      "line_id": "FLA:8474189-8477932-8478055-8480185-8482113",
+      "team": "FLA",
+      "player_ids": [
+        8474189,
+        8477932,
+        8478055,
+        8480185,
+        8482113
+      ],
+      "events": 21,
+      "sc_for": 12,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.6,
+        "sc_for_per_game": 2.4,
+        "sc_against_per_game": 1.8,
+        "events_per_game": 4.2
+      }
+    },
+    "TBL:8474590-8476453-8477404-8478010-8480426": {
+      "line_id": "TBL:8474590-8476453-8477404-8478010-8480426",
+      "team": "TBL",
+      "player_ids": [
+        8474590,
+        8476453,
+        8477404,
+        8478010,
+        8480426
+      ],
+      "events": 124,
+      "sc_for": 74,
+      "sc_against": 50,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": 1.85,
+        "sc_for_per_game": 5.69,
+        "sc_against_per_game": 3.85,
+        "events_per_game": 9.54
+      }
+    },
+    "CAR:8476873-8476921-8480336-8480817-8482093": {
+      "line_id": "CAR:8476873-8476921-8480336-8480817-8482093",
+      "team": "CAR",
+      "player_ids": [
+        8476873,
+        8476921,
+        8480336,
+        8480817,
+        8482093
+      ],
+      "events": 22,
+      "sc_for": 14,
+      "sc_against": 8,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 2.0,
+        "sc_for_per_game": 4.67,
+        "sc_against_per_game": 2.67,
+        "events_per_game": 7.33
+      }
+    },
+    "CAR:8475235-8476906-8479976-8480762-8480829": {
+      "line_id": "CAR:8475235-8476906-8479976-8480762-8480829",
+      "team": "CAR",
+      "player_ids": [
+        8475235,
+        8476906,
+        8479976,
+        8480762,
+        8480829
+      ],
+      "events": 21,
+      "sc_for": 12,
+      "sc_against": 9,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 0.75,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 2.25,
+        "events_per_game": 5.25
+      }
+    },
+    "MTL:8480865-8481540-8481618-8483457-8483515": {
+      "line_id": "MTL:8480865-8481540-8481618-8483457-8483515",
+      "team": "MTL",
+      "player_ids": [
+        8480865,
+        8481540,
+        8481618,
+        8483457,
+        8483515
+      ],
+      "events": 22,
+      "sc_for": 7,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -2.67,
+        "sc_for_per_game": 2.33,
+        "sc_against_per_game": 5.0,
+        "events_per_game": 7.33
+      }
+    },
+    "MTL:8475184-8480074-8480865-8481618-8482775": {
+      "line_id": "MTL:8475184-8480074-8480865-8481618-8482775",
+      "team": "MTL",
+      "player_ids": [
+        8475184,
+        8480074,
+        8480865,
+        8481618,
+        8482775
+      ],
+      "events": 24,
+      "sc_for": 19,
+      "sc_against": 5,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 2.8,
+        "sc_for_per_game": 3.8,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 4.8
+      }
+    },
+    "STL:8480023-8481598-8482089-8482745-8483516": {
+      "line_id": "STL:8480023-8481598-8482089-8482745-8483516",
+      "team": "STL",
+      "player_ids": [
+        8480023,
+        8481598,
+        8482089,
+        8482745,
+        8483516
+      ],
+      "events": 34,
+      "sc_for": 31,
+      "sc_against": 3,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 12,
+      "rates": {
+        "sc_diff_per_game": 2.33,
+        "sc_for_per_game": 2.58,
+        "sc_against_per_game": 0.25,
+        "events_per_game": 2.83
+      }
+    },
+    "UTA:8476389-8477346-8478474-8479410-8483431": {
+      "line_id": "UTA:8476389-8477346-8478474-8479410-8483431",
+      "team": "UTA",
+      "player_ids": [
+        8476389,
+        8477346,
+        8478474,
+        8479410,
+        8483431
+      ],
+      "events": 33,
+      "sc_for": 17,
+      "sc_against": 16,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 0.17,
+        "sc_for_per_game": 2.83,
+        "sc_against_per_game": 2.67,
+        "events_per_game": 5.5
+      }
+    },
+    "MIN:8474567-8476399-8476874-8477446-8481553": {
+      "line_id": "MIN:8474567-8476399-8476874-8477446-8481553",
+      "team": "MIN",
+      "player_ids": [
+        8474567,
+        8476399,
+        8476874,
+        8477446,
+        8481553
+      ],
+      "events": 32,
+      "sc_for": 17,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.4,
+        "sc_for_per_game": 3.4,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 6.4
+      }
+    },
+    "MIN:8474567-8476874-8478508-8483525-8485702": {
+      "line_id": "MIN:8474567-8476874-8478508-8483525-8485702",
+      "team": "MIN",
+      "player_ids": [
+        8474567,
+        8476874,
+        8478508,
+        8483525,
+        8485702
+      ],
+      "events": 32,
+      "sc_for": 12,
+      "sc_against": 20,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -1.0,
+        "sc_for_per_game": 1.5,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 4.0
+      }
+    },
+    "VAN:8478444-8478498-8479425-8480012-8483678": {
+      "line_id": "VAN:8478444-8478498-8479425-8480012-8483678",
+      "team": "VAN",
+      "player_ids": [
+        8478444,
+        8478498,
+        8479425,
+        8480012,
+        8483678
+      ],
+      "events": 20,
+      "sc_for": 14,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.6,
+        "sc_for_per_game": 2.8,
+        "sc_against_per_game": 1.2,
+        "events_per_game": 4.0
+      }
+    },
+    "WSH:8476880-8478911-8479345-8479400-8481656": {
+      "line_id": "WSH:8476880-8478911-8479345-8479400-8481656",
+      "team": "WSH",
+      "player_ids": [
+        8476880,
+        8478911,
+        8479345,
+        8479400,
+        8481656
+      ],
+      "events": 37,
+      "sc_for": 15,
+      "sc_against": 22,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -1.17,
+        "sc_for_per_game": 2.5,
+        "sc_against_per_game": 3.67,
+        "events_per_game": 6.17
+      }
+    },
+    "NSH:8474564-8474600-8475158-8482145-8482482": {
+      "line_id": "NSH:8474564-8474600-8475158-8482145-8482482",
+      "team": "NSH",
+      "player_ids": [
+        8474564,
+        8474600,
+        8475158,
+        8482145,
+        8482482
+      ],
+      "events": 102,
+      "sc_for": 52,
+      "sc_against": 50,
+      "goals_for": 1,
+      "goals_against": 2,
+      "games": 16,
+      "rates": {
+        "sc_diff_per_game": 0.12,
+        "sc_for_per_game": 3.25,
+        "sc_against_per_game": 3.12,
+        "events_per_game": 6.38
+      }
+    },
+    "NSH:8474600-8479525-8480835-8481726-8482482": {
+      "line_id": "NSH:8474600-8479525-8480835-8481726-8482482",
+      "team": "NSH",
+      "player_ids": [
+        8474600,
+        8479525,
+        8480835,
+        8481726,
+        8482482
+      ],
+      "events": 83,
+      "sc_for": 53,
+      "sc_against": 30,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 16,
+      "rates": {
+        "sc_diff_per_game": 1.44,
+        "sc_for_per_game": 3.31,
+        "sc_against_per_game": 1.88,
+        "events_per_game": 5.19
+      }
+    },
+    "NSH:8474564-8474600-8475158-8476887-8482145": {
+      "line_id": "NSH:8474564-8474600-8475158-8476887-8482145",
+      "team": "NSH",
+      "player_ids": [
+        8474564,
+        8474600,
+        8475158,
+        8476887,
+        8482145
+      ],
+      "events": 39,
+      "sc_for": 33,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 3.86,
+        "sc_for_per_game": 4.71,
+        "sc_against_per_game": 0.86,
+        "events_per_game": 5.57
+      }
+    },
+    "DET:8475279-8477429-8481542-8482078-8484794": {
+      "line_id": "DET:8475279-8477429-8481542-8482078-8484794",
+      "team": "DET",
+      "player_ids": [
+        8475279,
+        8477429,
+        8481542,
+        8482078,
+        8484794
+      ],
+      "events": 32,
+      "sc_for": 12,
+      "sc_against": 20,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -1.6,
+        "sc_for_per_game": 2.4,
+        "sc_against_per_game": 4.0,
+        "events_per_game": 6.4
+      }
+    },
+    "DET:8475753-8478042-8479337-8482171-8484471": {
+      "line_id": "DET:8475753-8478042-8479337-8482171-8484471",
+      "team": "DET",
+      "player_ids": [
+        8475753,
+        8478042,
+        8479337,
+        8482171,
+        8484471
+      ],
+      "events": 31,
+      "sc_for": 13,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -0.62,
+        "sc_for_per_game": 1.62,
+        "sc_against_per_game": 2.25,
+        "events_per_game": 3.88
+      }
+    },
+    "DET:8475753-8477429-8482078-8482171-8484794": {
+      "line_id": "DET:8475753-8477429-8482078-8482171-8484794",
+      "team": "DET",
+      "player_ids": [
+        8475753,
+        8477429,
+        8482078,
+        8482171,
+        8484794
+      ],
+      "events": 28,
+      "sc_for": 13,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -0.4,
+        "sc_for_per_game": 2.6,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 5.6
+      }
+    },
+    "DET:8475279-8478042-8479337-8481542-8484471": {
+      "line_id": "DET:8475279-8478042-8479337-8481542-8484471",
+      "team": "DET",
+      "player_ids": [
+        8475279,
+        8478042,
+        8479337,
+        8481542,
+        8484471
+      ],
+      "events": 25,
+      "sc_for": 15,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 0.83,
+        "sc_for_per_game": 2.5,
+        "sc_against_per_game": 1.67,
+        "events_per_game": 4.17
+      }
+    },
+    "DET:8478042-8479337-8481542-8482078-8484471": {
+      "line_id": "DET:8478042-8479337-8481542-8482078-8484471",
+      "team": "DET",
+      "player_ids": [
+        8478042,
+        8479337,
+        8481542,
+        8482078,
+        8484471
+      ],
+      "events": 47,
+      "sc_for": 43,
+      "sc_against": 4,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": 3.55,
+        "sc_for_per_game": 3.91,
+        "sc_against_per_game": 0.36,
+        "events_per_game": 4.27
+      }
+    },
+    "BUF:8480807-8480839-8482097-8482659-8483500": {
+      "line_id": "BUF:8480807-8480839-8482097-8482659-8483500",
+      "team": "BUF",
+      "player_ids": [
+        8480807,
+        8480839,
+        8482097,
+        8482659,
+        8483500
+      ],
+      "events": 31,
+      "sc_for": 16,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.2,
+        "sc_for_per_game": 3.2,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 6.2
+      }
+    },
+    "BUF:8479420-8480807-8480839-8481522-8484145": {
+      "line_id": "BUF:8479420-8480807-8480839-8481522-8484145",
+      "team": "BUF",
+      "player_ids": [
+        8479420,
+        8480807,
+        8480839,
+        8481522,
+        8484145
+      ],
+      "events": 58,
+      "sc_for": 32,
+      "sc_against": 26,
+      "goals_for": 3,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.86,
+        "sc_for_per_game": 4.57,
+        "sc_against_per_game": 3.71,
+        "events_per_game": 8.29
+      }
+    },
+    "BUF:8482097-8482659-8482671-8482803-8483500": {
+      "line_id": "BUF:8482097-8482659-8482671-8482803-8483500",
+      "team": "BUF",
+      "player_ids": [
+        8482097,
+        8482659,
+        8482671,
+        8482803,
+        8483500
+      ],
+      "events": 24,
+      "sc_for": 10,
+      "sc_against": 14,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -1.0,
+        "sc_for_per_game": 2.5,
+        "sc_against_per_game": 3.5,
+        "events_per_game": 6.0
+      }
+    },
+    "SEA:8476905-8477919-8477986-8482713-8482858": {
+      "line_id": "SEA:8476905-8477919-8477986-8482713-8482858",
+      "team": "SEA",
+      "player_ids": [
+        8476905,
+        8477919,
+        8477986,
+        8482713,
+        8482858
+      ],
+      "events": 23,
+      "sc_for": 11,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": -0.33,
+        "sc_for_per_game": 3.67,
+        "sc_against_per_game": 4.0,
+        "events_per_game": 7.67
+      }
+    },
+    "SEA:8474586-8476457-8478407-8482259-8482665": {
+      "line_id": "SEA:8474586-8476457-8478407-8482259-8482665",
+      "team": "SEA",
+      "player_ids": [
+        8474586,
+        8476457,
+        8478407,
+        8482259,
+        8482665
+      ],
+      "events": 49,
+      "sc_for": 22,
+      "sc_against": 27,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.83,
+        "sc_for_per_game": 3.67,
+        "sc_against_per_game": 4.5,
+        "events_per_game": 8.17
+      }
+    },
+    "SEA:8474586-8477986-8482259-8482665-8482858": {
+      "line_id": "SEA:8474586-8477986-8482259-8482665-8482858",
+      "team": "SEA",
+      "player_ids": [
+        8474586,
+        8477986,
+        8482259,
+        8482665,
+        8482858
+      ],
+      "events": 37,
+      "sc_for": 16,
+      "sc_against": 21,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -0.71,
+        "sc_for_per_game": 2.29,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 5.29
+      }
+    },
+    "LAK:8470621-8474563-8476441-8479675-8482124": {
+      "line_id": "LAK:8470621-8474563-8476441-8479675-8482124",
+      "team": "LAK",
+      "player_ids": [
+        8470621,
+        8474563,
+        8476441,
+        8479675,
+        8482124
+      ],
+      "events": 24,
+      "sc_for": 9,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -1.5,
+        "sc_for_per_game": 2.25,
+        "sc_against_per_game": 3.75,
+        "events_per_game": 6.0
+      }
+    },
+    "NJD:8477015-8477488-8479996-8482684-8483695": {
+      "line_id": "NJD:8477015-8477488-8479996-8482684-8483695",
+      "team": "NJD",
+      "player_ids": [
+        8477015,
+        8477488,
+        8479996,
+        8482684,
+        8483695
+      ],
+      "events": 20,
+      "sc_for": 9,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -0.4,
+        "sc_for_per_game": 1.8,
+        "sc_against_per_game": 2.2,
+        "events_per_game": 4.0
+      }
+    },
+    "NJD:8477511-8478542-8480003-8480192-8480990": {
+      "line_id": "NJD:8477511-8478542-8480003-8480192-8480990",
+      "team": "NJD",
+      "player_ids": [
+        8477511,
+        8478542,
+        8480003,
+        8480192,
+        8480990
+      ],
+      "events": 21,
+      "sc_for": 13,
+      "sc_against": 8,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 1.25,
+        "sc_for_per_game": 3.25,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 5.25
+      }
+    },
+    "EDM:8476454-8477934-8477953-8478402-8480803": {
+      "line_id": "EDM:8476454-8477934-8477953-8478402-8480803",
+      "team": "EDM",
+      "player_ids": [
+        8476454,
+        8477934,
+        8477953,
+        8478402,
+        8480803
+      ],
+      "events": 70,
+      "sc_for": 61,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 5.2,
+        "sc_for_per_game": 6.1,
+        "sc_against_per_game": 0.9,
+        "events_per_game": 7.0
+      }
+    },
+    "EDM:8476454-8476473-8477953-8478854-8482703": {
+      "line_id": "EDM:8476454-8476473-8477953-8478854-8482703",
+      "team": "EDM",
+      "player_ids": [
+        8476454,
+        8476473,
+        8477953,
+        8478854,
+        8482703
+      ],
+      "events": 53,
+      "sc_for": 28,
+      "sc_against": 25,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 0.43,
+        "sc_for_per_game": 4.0,
+        "sc_against_per_game": 3.57,
+        "events_per_game": 7.57
+      }
+    },
+    "SJS:8477498-8480891-8484227-8484801-8485402": {
+      "line_id": "SJS:8477498-8480891-8484227-8484801-8485402",
+      "team": "SJS",
+      "player_ids": [
+        8477498,
+        8480891,
+        8484227,
+        8484801,
+        8485402
+      ],
+      "events": 26,
+      "sc_for": 16,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.2,
+        "sc_for_per_game": 3.2,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 5.2
+      }
+    },
+    "OTT:8478469-8480208-8481577-8481596-8481606": {
+      "line_id": "OTT:8478469-8480208-8481577-8481596-8481606",
+      "team": "OTT",
+      "player_ids": [
+        8478469,
+        8480208,
+        8481577,
+        8481596,
+        8481606
+      ],
+      "events": 48,
+      "sc_for": 27,
+      "sc_against": 21,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": 0.55,
+        "sc_for_per_game": 2.45,
+        "sc_against_per_game": 1.91,
+        "events_per_game": 4.36
+      }
+    },
+    "OTT:8480188-8481528-8482105-8482116-8482245": {
+      "line_id": "OTT:8480188-8481528-8482105-8482116-8482245",
+      "team": "OTT",
+      "player_ids": [
+        8480188,
+        8481528,
+        8482105,
+        8482116,
+        8482245
+      ],
+      "events": 63,
+      "sc_for": 35,
+      "sc_against": 28,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 13,
+      "rates": {
+        "sc_diff_per_game": 0.54,
+        "sc_for_per_game": 2.69,
+        "sc_against_per_game": 2.15,
+        "events_per_game": 4.85
+      }
+    },
+    "OTT:8473512-8478020-8482092-8482105-8482245": {
+      "line_id": "OTT:8473512-8478020-8482092-8482105-8482245",
+      "team": "OTT",
+      "player_ids": [
+        8473512,
+        8478020,
+        8482092,
+        8482105,
+        8482245
+      ],
+      "events": 72,
+      "sc_for": 42,
+      "sc_against": 30,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 15,
+      "rates": {
+        "sc_diff_per_game": 0.8,
+        "sc_for_per_game": 2.8,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 4.8
+      }
+    },
+    "OTT:8473512-8480208-8481528-8482105-8482116": {
+      "line_id": "OTT:8473512-8480208-8481528-8482105-8482116",
+      "team": "OTT",
+      "player_ids": [
+        8473512,
+        8480208,
+        8481528,
+        8482105,
+        8482116
+      ],
+      "events": 23,
+      "sc_for": 22,
+      "sc_against": 1,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 3.5,
+        "sc_for_per_game": 3.67,
+        "sc_against_per_game": 0.17,
+        "events_per_game": 3.83
+      }
+    },
+    "NYR:8476468-8477969-8481789-8482073-8484210": {
+      "line_id": "NYR:8476468-8477969-8481789-8482073-8484210",
+      "team": "NYR",
+      "player_ids": [
+        8476468,
+        8477969,
+        8481789,
+        8482073,
+        8484210
+      ],
+      "events": 24,
+      "sc_for": 15,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 2.0,
+        "sc_for_per_game": 5.0,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 8.0
+      }
+    },
+    "NYR:8476468-8478882-8479323-8481789-8484210": {
+      "line_id": "NYR:8476468-8478882-8479323-8481789-8484210",
+      "team": "NYR",
+      "player_ids": [
+        8476468,
+        8478882,
+        8479323,
+        8481789,
+        8484210
+      ],
+      "events": 45,
+      "sc_for": 14,
+      "sc_against": 31,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -4.25,
+        "sc_for_per_game": 3.5,
+        "sc_against_per_game": 7.75,
+        "events_per_game": 11.25
+      }
+    },
+    "ANA:8473986-8481538-8481563-8481605-8484153": {
+      "line_id": "ANA:8473986-8481538-8481563-8481605-8484153",
+      "team": "ANA",
+      "player_ids": [
+        8473986,
+        8481538,
+        8481563,
+        8481605,
+        8484153
+      ],
+      "events": 31,
+      "sc_for": 14,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.5,
+        "sc_for_per_game": 2.33,
+        "sc_against_per_game": 2.83,
+        "events_per_game": 5.17
+      }
+    },
+    "ANA:8473986-8481538-8483490-8483521-8484153": {
+      "line_id": "ANA:8473986-8481538-8483490-8483521-8484153",
+      "team": "ANA",
+      "player_ids": [
+        8473986,
+        8481538,
+        8483490,
+        8483521,
+        8484153
+      ],
+      "events": 22,
+      "sc_for": 17,
+      "sc_against": 5,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 1.71,
+        "sc_for_per_game": 2.43,
+        "sc_against_per_game": 0.71,
+        "events_per_game": 3.14
+      }
+    },
+    "ANA:8475798-8481563-8481605-8483445-8484762": {
+      "line_id": "ANA:8475798-8481563-8481605-8483445-8484762",
+      "team": "ANA",
+      "player_ids": [
+        8475798,
+        8481563,
+        8481605,
+        8483445,
+        8484762
+      ],
+      "events": 36,
+      "sc_for": 12,
+      "sc_against": 24,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 8,
+      "rates": {
+        "sc_diff_per_game": -1.5,
+        "sc_for_per_game": 1.5,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 4.5
+      }
+    },
+    "ANA:8475798-8483445-8483482-8484262-8484762": {
+      "line_id": "ANA:8475798-8483445-8483482-8484262-8484762",
+      "team": "ANA",
+      "player_ids": [
+        8475798,
+        8483445,
+        8483482,
+        8484262,
+        8484762
+      ],
+      "events": 23,
+      "sc_for": 9,
+      "sc_against": 14,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.83,
+        "sc_for_per_game": 1.5,
+        "sc_against_per_game": 2.33,
+        "events_per_game": 3.83
+      }
+    },
+    "SJS:8475726-8478975-8484227-8484801-8486103": {
+      "line_id": "SJS:8475726-8478975-8484227-8484801-8486103",
+      "team": "SJS",
+      "player_ids": [
+        8475726,
+        8478975,
+        8484227,
+        8484801,
+        8486103
+      ],
+      "events": 25,
+      "sc_for": 24,
+      "sc_against": 1,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 5.75,
+        "sc_for_per_game": 6.0,
+        "sc_against_per_game": 0.25,
+        "events_per_game": 6.25
+      }
+    },
+    "UTA:8475314-8477346-8479343-8479410-8480849": {
+      "line_id": "UTA:8475314-8477346-8479343-8479410-8480849",
+      "team": "UTA",
+      "player_ids": [
+        8475314,
+        8477346,
+        8479343,
+        8479410,
+        8480849
+      ],
+      "events": 32,
+      "sc_for": 17,
+      "sc_against": 15,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 0.67,
+        "sc_for_per_game": 5.67,
+        "sc_against_per_game": 5.0,
+        "events_per_game": 10.67
+      }
+    },
+    "NSH:8476887-8481535-8481593-8482094-8483524": {
+      "line_id": "NSH:8476887-8481535-8481593-8482094-8483524",
+      "team": "NSH",
+      "player_ids": [
+        8476887,
+        8481535,
+        8481593,
+        8482094,
+        8483524
+      ],
+      "events": 44,
+      "sc_for": 20,
+      "sc_against": 24,
+      "goals_for": 2,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -0.57,
+        "sc_for_per_game": 2.86,
+        "sc_against_per_game": 3.43,
+        "events_per_game": 6.29
+      }
+    },
+    "NSH:8474600-8476887-8481535-8482482-8483524": {
+      "line_id": "NSH:8474600-8476887-8481535-8482482-8483524",
+      "team": "NSH",
+      "player_ids": [
+        8474600,
+        8476887,
+        8481535,
+        8482482,
+        8483524
+      ],
+      "events": 52,
+      "sc_for": 29,
+      "sc_against": 23,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 15,
+      "rates": {
+        "sc_diff_per_game": 0.4,
+        "sc_for_per_game": 1.93,
+        "sc_against_per_game": 1.53,
+        "events_per_game": 3.47
+      }
+    },
+    "NSH:8477021-8481593-8482094-8483513-8486189": {
+      "line_id": "NSH:8477021-8481593-8482094-8483513-8486189",
+      "team": "NSH",
+      "player_ids": [
+        8477021,
+        8481593,
+        8482094,
+        8483513,
+        8486189
+      ],
+      "events": 24,
+      "sc_for": 6,
+      "sc_against": 18,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": -1.71,
+        "sc_for_per_game": 0.86,
+        "sc_against_per_game": 2.57,
+        "events_per_game": 3.43
+      }
+    },
+    "NYR:8476468-8477416-8479323-8481789-8482157": {
+      "line_id": "NYR:8476468-8477416-8479323-8481789-8482157",
+      "team": "NYR",
+      "player_ids": [
+        8476468,
+        8477416,
+        8479323,
+        8481789,
+        8482157
+      ],
+      "events": 34,
+      "sc_for": 33,
+      "sc_against": 1,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 6.4,
+        "sc_for_per_game": 6.6,
+        "sc_against_per_game": 0.2,
+        "events_per_game": 6.8
+      }
+    },
+    "DAL:8478449-8480027-8480878-8481581-8484938": {
+      "line_id": "DAL:8478449-8480027-8480878-8481581-8484938",
+      "team": "DAL",
+      "player_ids": [
+        8478449,
+        8480027,
+        8480878,
+        8481581,
+        8484938
+      ],
+      "events": 40,
+      "sc_for": 21,
+      "sc_against": 19,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 11,
+      "rates": {
+        "sc_diff_per_game": 0.18,
+        "sc_for_per_game": 1.91,
+        "sc_against_per_game": 1.73,
+        "events_per_game": 3.64
+      }
+    },
+    "ANA:8475798-8483445-8483490-8483521-8484762": {
+      "line_id": "ANA:8475798-8483445-8483490-8483521-8484762",
+      "team": "ANA",
+      "player_ids": [
+        8475798,
+        8483445,
+        8483490,
+        8483521,
+        8484762
+      ],
+      "events": 23,
+      "sc_for": 7,
+      "sc_against": 16,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": -1.8,
+        "sc_for_per_game": 1.4,
+        "sc_against_per_game": 3.2,
+        "events_per_game": 4.6
+      }
+    },
+    "CHI:8477479-8482176-8484144-8484390-8484783": {
+      "line_id": "CHI:8477479-8482176-8484144-8484390-8484783",
+      "team": "CHI",
+      "player_ids": [
+        8477479,
+        8482176,
+        8484144,
+        8484390,
+        8484783
+      ],
+      "events": 22,
+      "sc_for": 12,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 0.5,
+        "sc_for_per_game": 3.0,
+        "sc_against_per_game": 2.5,
+        "events_per_game": 5.5
+      }
+    },
+    "SJS:8475200-8484227-8484421-8484801-8485402": {
+      "line_id": "SJS:8475200-8484227-8484421-8484801-8485402",
+      "team": "SJS",
+      "player_ids": [
+        8475200,
+        8484227,
+        8484421,
+        8484801,
+        8485402
+      ],
+      "events": 21,
+      "sc_for": 10,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -0.17,
+        "sc_for_per_game": 1.67,
+        "sc_against_per_game": 1.83,
+        "events_per_game": 3.5
+      }
+    },
+    "SEA:8476905-8477919-8477986-8482858-8484241": {
+      "line_id": "SEA:8476905-8477919-8477986-8482858-8484241",
+      "team": "SEA",
+      "player_ids": [
+        8476905,
+        8477919,
+        8477986,
+        8482858,
+        8484241
+      ],
+      "events": 26,
+      "sc_for": 9,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -2.0,
+        "sc_for_per_game": 2.25,
+        "sc_against_per_game": 4.25,
+        "events_per_game": 6.5
+      }
+    },
+    "VGK:8475913-8478397-8478403-8478468-8484803": {
+      "line_id": "VGK:8475913-8478397-8478403-8478468-8484803",
+      "team": "VGK",
+      "player_ids": [
+        8475913,
+        8478397,
+        8478403,
+        8478468,
+        8484803
+      ],
+      "events": 30,
+      "sc_for": 18,
+      "sc_against": 12,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 1.2,
+        "sc_for_per_game": 3.6,
+        "sc_against_per_game": 2.4,
+        "events_per_game": 6.0
+      }
+    },
+    "CHI:8477479-8482176-8483506-8484144-8484390": {
+      "line_id": "CHI:8477479-8482176-8483506-8484144-8484390",
+      "team": "CHI",
+      "player_ids": [
+        8477479,
+        8482176,
+        8483506,
+        8484144,
+        8484390
+      ],
+      "events": 21,
+      "sc_for": 4,
+      "sc_against": 17,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": -3.25,
+        "sc_for_per_game": 1.0,
+        "sc_against_per_game": 4.25,
+        "events_per_game": 5.25
+      }
+    },
+    "CAR:8476921-8480336-8480762-8480817-8480829": {
+      "line_id": "CAR:8476921-8480336-8480762-8480817-8480829",
+      "team": "CAR",
+      "player_ids": [
+        8476921,
+        8480336,
+        8480762,
+        8480817,
+        8480829
+      ],
+      "events": 20,
+      "sc_for": 17,
+      "sc_against": 3,
+      "goals_for": 3,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 4.67,
+        "sc_for_per_game": 5.67,
+        "sc_against_per_game": 1.0,
+        "events_per_game": 6.67
+      }
+    },
+    "COL:8470613-8475172-8476455-8478454-8478462": {
+      "line_id": "COL:8470613-8475172-8476455-8478454-8478462",
+      "team": "COL",
+      "player_ids": [
+        8470613,
+        8475172,
+        8476455,
+        8478454,
+        8478462
+      ],
+      "events": 28,
+      "sc_for": 7,
+      "sc_against": 21,
+      "goals_for": 1,
+      "goals_against": 1,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -2.33,
+        "sc_for_per_game": 1.17,
+        "sc_against_per_game": 3.5,
+        "events_per_game": 4.67
+      }
+    },
+    "NYR:8476468-8477969-8481604-8481789-8482073": {
+      "line_id": "NYR:8476468-8477969-8481604-8481789-8482073",
+      "team": "NYR",
+      "player_ids": [
+        8476468,
+        8477969,
+        8481604,
+        8481789,
+        8482073
+      ],
+      "events": 22,
+      "sc_for": 11,
+      "sc_against": 11,
+      "goals_for": 0,
+      "goals_against": 2,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 2.2,
+        "sc_against_per_game": 2.2,
+        "events_per_game": 4.4
+      }
+    },
+    "TOR:8475166-8477939-8478178-8478458-8479318": {
+      "line_id": "TOR:8475166-8477939-8478178-8478458-8479318",
+      "team": "TOR",
+      "player_ids": [
+        8475166,
+        8477939,
+        8478178,
+        8478458,
+        8479318
+      ],
+      "events": 36,
+      "sc_for": 27,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 7,
+      "rates": {
+        "sc_diff_per_game": 2.57,
+        "sc_for_per_game": 3.86,
+        "sc_against_per_game": 1.29,
+        "events_per_game": 5.14
+      }
+    },
+    "TBL:8475167-8477149-8479705-8482655-8483447": {
+      "line_id": "TBL:8475167-8477149-8479705-8482655-8483447",
+      "team": "TBL",
+      "player_ids": [
+        8475167,
+        8477149,
+        8479705,
+        8482655,
+        8483447
+      ],
+      "events": 23,
+      "sc_for": 14,
+      "sc_against": 9,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 1.67,
+        "sc_for_per_game": 4.67,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 7.67
+      }
+    },
+    "BOS:8477496-8477507-8478840-8479999-8482177": {
+      "line_id": "BOS:8477496-8477507-8478840-8479999-8482177",
+      "team": "BOS",
+      "player_ids": [
+        8477496,
+        8477507,
+        8478840,
+        8479999,
+        8482177
+      ],
+      "events": 46,
+      "sc_for": 25,
+      "sc_against": 21,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": 0.67,
+        "sc_for_per_game": 4.17,
+        "sc_against_per_game": 3.5,
+        "events_per_game": 7.67
+      }
+    },
+    "EDM:8475786-8476454-8476473-8477953-8478854": {
+      "line_id": "EDM:8475786-8476454-8476473-8477953-8478854",
+      "team": "EDM",
+      "player_ids": [
+        8475786,
+        8476454,
+        8476473,
+        8477953,
+        8478854
+      ],
+      "events": 21,
+      "sc_for": 11,
+      "sc_against": 10,
+      "goals_for": 0,
+      "goals_against": 1,
+      "games": 5,
+      "rates": {
+        "sc_diff_per_game": 0.2,
+        "sc_for_per_game": 2.2,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 4.2
+      }
+    },
+    "VGK:8476881-8477964-8478109-8478397-8478468": {
+      "line_id": "VGK:8476881-8477964-8478109-8478397-8478468",
+      "team": "VGK",
+      "player_ids": [
+        8476881,
+        8477964,
+        8478109,
+        8478397,
+        8478468
+      ],
+      "events": 42,
+      "sc_for": 21,
+      "sc_against": 21,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 10,
+      "rates": {
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 2.1,
+        "sc_against_per_game": 2.1,
+        "events_per_game": 4.2
+      }
+    },
+    "NYR:8477416-8481525-8482157-8482666-8483690": {
+      "line_id": "NYR:8477416-8481525-8482157-8482666-8483690",
+      "team": "NYR",
+      "player_ids": [
+        8477416,
+        8481525,
+        8482157,
+        8482666,
+        8483690
+      ],
+      "events": 21,
+      "sc_for": 15,
+      "sc_against": 6,
+      "goals_for": 0,
+      "goals_against": 0,
+      "games": 3,
+      "rates": {
+        "sc_diff_per_game": 3.0,
+        "sc_for_per_game": 5.0,
+        "sc_against_per_game": 2.0,
+        "events_per_game": 7.0
+      }
+    },
+    "UTA:8476389-8477346-8478474-8479343-8479410": {
+      "line_id": "UTA:8476389-8477346-8478474-8479343-8479410",
+      "team": "UTA",
+      "player_ids": [
+        8476389,
+        8477346,
+        8478474,
+        8479343,
+        8479410
+      ],
+      "events": 23,
+      "sc_for": 5,
+      "sc_against": 18,
+      "goals_for": 1,
+      "goals_against": 0,
+      "games": 6,
+      "rates": {
+        "sc_diff_per_game": -2.17,
+        "sc_for_per_game": 0.83,
+        "sc_against_per_game": 3.0,
+        "events_per_game": 3.83
+      }
+    },
+    "PIT:8471215-8471675-8474578-8476483-8478438": {
+      "line_id": "PIT:8471215-8471675-8474578-8476483-8478438",
+      "team": "PIT",
+      "player_ids": [
+        8471215,
+        8471675,
+        8474578,
+        8476483,
+        8478438
+      ],
+      "events": 21,
+      "sc_for": 20,
+      "sc_against": 1,
+      "goals_for": 2,
+      "goals_against": 1,
+      "games": 4,
+      "rates": {
+        "sc_diff_per_game": 4.75,
+        "sc_for_per_game": 5.0,
+        "sc_against_per_game": 0.25,
+        "events_per_game": 5.25
+      }
+    }
+  },
+  "note": "5-man on-ice units (not pure FFF lines); rush chain = events in \u22648s after poss change to rush SC"
+}

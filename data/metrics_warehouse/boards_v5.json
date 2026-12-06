@@ -1,0 +1,1070 @@
+{
+  "updated_at": "2026-12-06T21:52:39",
+  "real_data_only": true,
+  "skater_count": 880,
+  "team_count": 32,
+  "position_model": {
+    "F": {
+      "intercept": 0.8065516469583611,
+      "team_dump_share_coef": -0.6,
+      "pos_mean_ctrl_pct": 59.0,
+      "pos_mean_entries_per_60": 5.56,
+      "n": 397
+    },
+    "D": {
+      "intercept": 0.8499303638712321,
+      "team_dump_share_coef": -0.3190369780265748,
+      "pos_mean_ctrl_pct": 73.3,
+      "pos_mean_entries_per_60": 2.62,
+      "n": 158
+    },
+    "formula": "E[ctrl_pct] = a_pos + b_pos * team_dump_share  (not player dump_share)"
+  },
+  "boards": {
+    "entries_per_60": {
+      "label": "Entries / 60 (all)",
+      "top": [
+        {
+          "rank": 1,
+          "value": 12.33,
+          "label": "Jacob Melanson",
+          "team": "SEA",
+          "pos": "F",
+          "n": 18,
+          "gp": 10
+        },
+        {
+          "rank": 2,
+          "value": 11.53,
+          "label": "Samuel Helenius",
+          "team": "LAK",
+          "pos": "F",
+          "n": 21,
+          "gp": 13
+        },
+        {
+          "rank": 3,
+          "value": 10.55,
+          "label": "Martin Pospisil",
+          "team": "CGY",
+          "pos": "F",
+          "n": 65,
+          "gp": 28
+        },
+        {
+          "rank": 4,
+          "value": 10.5,
+          "label": "Marcus Foligno",
+          "team": "MIN",
+          "pos": "F",
+          "n": 33,
+          "gp": 18
+        },
+        {
+          "rank": 5,
+          "value": 10.18,
+          "label": "Jeff Malott",
+          "team": "ANA",
+          "pos": "F",
+          "n": 53,
+          "gp": 29
+        }
+      ]
+    },
+    "dump_ins_per_60": {
+      "label": "Dump-ins / 60 (all)",
+      "top": [
+        {
+          "rank": 1,
+          "value": 9.88,
+          "label": "Samuel Helenius",
+          "team": "LAK",
+          "pos": "F",
+          "n": 21,
+          "gp": 13
+        },
+        {
+          "rank": 2,
+          "value": 7.53,
+          "label": "Jacob Melanson",
+          "team": "SEA",
+          "pos": "F",
+          "n": 18,
+          "gp": 10
+        },
+        {
+          "rank": 3,
+          "value": 7.32,
+          "label": "Marcus Foligno",
+          "team": "MIN",
+          "pos": "F",
+          "n": 33,
+          "gp": 18
+        },
+        {
+          "rank": 4,
+          "value": 7.1,
+          "label": "Scott Sabourin",
+          "team": "TBL",
+          "pos": "F",
+          "n": 18,
+          "gp": 12
+        },
+        {
+          "rank": 5,
+          "value": 6.07,
+          "label": "Paul Cotter",
+          "team": "VAN",
+          "pos": "F",
+          "n": 59,
+          "gp": 31
+        }
+      ]
+    },
+    "controlled_entries_per_60": {
+      "label": "Controlled entries / 60 (all)",
+      "top": [
+        {
+          "rank": 1,
+          "value": 7.03,
+          "label": "Avery Hayes",
+          "team": "PIT",
+          "pos": "F",
+          "n": 14,
+          "gp": 6
+        },
+        {
+          "rank": 2,
+          "value": 6.0,
+          "label": "Brandon Hagel",
+          "team": "TBL",
+          "pos": "F",
+          "n": 52,
+          "gp": 22
+        },
+        {
+          "rank": 3,
+          "value": 5.61,
+          "label": "Anton Silaev",
+          "team": "NJD",
+          "pos": "D",
+          "n": 11,
+          "gp": 6
+        },
+        {
+          "rank": 4,
+          "value": 5.54,
+          "label": "Ryan Leonard",
+          "team": "WSH",
+          "pos": "F",
+          "n": 52,
+          "gp": 27
+        },
+        {
+          "rank": 5,
+          "value": 5.5,
+          "label": "Jiri Kulich",
+          "team": "BUF",
+          "pos": "F",
+          "n": 37,
+          "gp": 21
+        }
+      ]
+    },
+    "f_entries_per_60": {
+      "label": "F \u00b7 Entries / 60",
+      "top": [
+        {
+          "rank": 1,
+          "value": 12.33,
+          "label": "Jacob Melanson",
+          "team": "SEA",
+          "pos": "F",
+          "n": 18,
+          "gp": 10
+        },
+        {
+          "rank": 2,
+          "value": 11.53,
+          "label": "Samuel Helenius",
+          "team": "LAK",
+          "pos": "F",
+          "n": 21,
+          "gp": 13
+        },
+        {
+          "rank": 3,
+          "value": 10.55,
+          "label": "Martin Pospisil",
+          "team": "CGY",
+          "pos": "F",
+          "n": 65,
+          "gp": 28
+        },
+        {
+          "rank": 4,
+          "value": 10.5,
+          "label": "Marcus Foligno",
+          "team": "MIN",
+          "pos": "F",
+          "n": 33,
+          "gp": 18
+        },
+        {
+          "rank": 5,
+          "value": 10.18,
+          "label": "Jeff Malott",
+          "team": "ANA",
+          "pos": "F",
+          "n": 53,
+          "gp": 29
+        }
+      ]
+    },
+    "f_dump_ins_per_60": {
+      "label": "F \u00b7 Dump-ins / 60",
+      "top": [
+        {
+          "rank": 1,
+          "value": 9.88,
+          "label": "Samuel Helenius",
+          "team": "LAK",
+          "pos": "F",
+          "n": 21,
+          "gp": 13
+        },
+        {
+          "rank": 2,
+          "value": 7.53,
+          "label": "Jacob Melanson",
+          "team": "SEA",
+          "pos": "F",
+          "n": 18,
+          "gp": 10
+        },
+        {
+          "rank": 3,
+          "value": 7.32,
+          "label": "Marcus Foligno",
+          "team": "MIN",
+          "pos": "F",
+          "n": 33,
+          "gp": 18
+        },
+        {
+          "rank": 4,
+          "value": 7.1,
+          "label": "Scott Sabourin",
+          "team": "TBL",
+          "pos": "F",
+          "n": 18,
+          "gp": 12
+        },
+        {
+          "rank": 5,
+          "value": 6.07,
+          "label": "Paul Cotter",
+          "team": "VAN",
+          "pos": "F",
+          "n": 59,
+          "gp": 31
+        }
+      ]
+    },
+    "f_controlled_entry_pct_rank": {
+      "label": "F \u00b7 Ctrl entry % rank",
+      "top": [
+        {
+          "rank": 1,
+          "value": 78.6,
+          "label": "Brandon Hagel",
+          "team": "TBL",
+          "pos": "F",
+          "n": 52,
+          "gp": 22
+        },
+        {
+          "rank": 2,
+          "value": 76.8,
+          "label": "Lucas Raymond",
+          "team": "DET",
+          "pos": "F",
+          "n": 46,
+          "gp": 29
+        },
+        {
+          "rank": 3,
+          "value": 76.7,
+          "label": "Kyle Connor",
+          "team": "WPG",
+          "pos": "F",
+          "n": 63,
+          "gp": 31
+        },
+        {
+          "rank": 4,
+          "value": 76.0,
+          "label": "Egor Chinakhov",
+          "team": "PIT",
+          "pos": "F",
+          "n": 27,
+          "gp": 19
+        },
+        {
+          "rank": 5,
+          "value": 75.8,
+          "label": "Matt Coronato",
+          "team": "CGY",
+          "pos": "F",
+          "n": 39,
+          "gp": 31
+        }
+      ]
+    },
+    "f_controlled_entry_pct_residual": {
+      "label": "F \u00b7 Ctrl entry residual",
+      "top": [
+        {
+          "rank": 1,
+          "value": 34.0,
+          "label": "Victor Olofsson",
+          "team": "VGK",
+          "pos": "F",
+          "n": 16,
+          "gp": 18
+        },
+        {
+          "rank": 2,
+          "value": 32.0,
+          "label": "Seth Jarvis",
+          "team": "CAR",
+          "pos": "F",
+          "n": 22,
+          "gp": 18
+        },
+        {
+          "rank": 3,
+          "value": 31.6,
+          "label": "Corey Perry",
+          "team": "LAK",
+          "pos": "F",
+          "n": 18,
+          "gp": 21
+        },
+        {
+          "rank": 4,
+          "value": 30.2,
+          "label": "Egor Chinakhov",
+          "team": "PIT",
+          "pos": "F",
+          "n": 27,
+          "gp": 19
+        },
+        {
+          "rank": 5,
+          "value": 29.3,
+          "label": "Noah Ostlund",
+          "team": "BUF",
+          "pos": "F",
+          "n": 26,
+          "gp": 23
+        }
+      ]
+    },
+    "d_exits_per_60": {
+      "label": "D \u00b7 Exits / 60",
+      "top": [
+        {
+          "rank": 1,
+          "value": 3.55,
+          "label": "Matthew Schaefer",
+          "team": "NYI",
+          "pos": "D",
+          "n": 46,
+          "gp": 29
+        },
+        {
+          "rank": 2,
+          "value": 2.8,
+          "label": "Haydn Fleury",
+          "team": "WPG",
+          "pos": "D",
+          "n": 10,
+          "gp": 15
+        },
+        {
+          "rank": 3,
+          "value": 2.61,
+          "label": "Sam Malinski",
+          "team": "COL",
+          "pos": "D",
+          "n": 23,
+          "gp": 27
+        },
+        {
+          "rank": 4,
+          "value": 2.49,
+          "label": "Andreas Englund",
+          "team": "DET",
+          "pos": "D",
+          "n": 14,
+          "gp": 23
+        },
+        {
+          "rank": 5,
+          "value": 2.37,
+          "label": "Brandon Montour",
+          "team": "SEA",
+          "pos": "D",
+          "n": 25,
+          "gp": 26
+        }
+      ]
+    },
+    "d_controlled_exits_per_60": {
+      "label": "D \u00b7 Controlled exits / 60",
+      "top": [
+        {
+          "rank": 1,
+          "value": 5.61,
+          "label": "Anton Silaev",
+          "team": "NJD",
+          "pos": "D",
+          "n": 9,
+          "gp": 6
+        },
+        {
+          "rank": 2,
+          "value": 2.78,
+          "label": "Matthew Schaefer",
+          "team": "NYI",
+          "pos": "D",
+          "n": 46,
+          "gp": 29
+        },
+        {
+          "rank": 3,
+          "value": 2.62,
+          "label": "Eric Pohlkamp",
+          "team": "SJS",
+          "pos": "D",
+          "n": 8,
+          "gp": 11
+        },
+        {
+          "rank": 4,
+          "value": 2.31,
+          "label": "Andreas Englund",
+          "team": "DET",
+          "pos": "D",
+          "n": 14,
+          "gp": 23
+        },
+        {
+          "rank": 5,
+          "value": 2.23,
+          "label": "Jake Middleton",
+          "team": "CGY",
+          "pos": "D",
+          "n": 23,
+          "gp": 31
+        }
+      ]
+    },
+    "d_dz_recoveries_per_60": {
+      "label": "D \u00b7 DZ recoveries / 60",
+      "top": [
+        {
+          "rank": 1,
+          "value": 2.46,
+          "label": "Artem Duda",
+          "team": "UTA",
+          "pos": "D",
+          "n": 6,
+          "gp": 9
+        },
+        {
+          "rank": 2,
+          "value": 1.71,
+          "label": "Luke Hughes",
+          "team": "NJD",
+          "pos": "D",
+          "n": 21,
+          "gp": 30
+        },
+        {
+          "rank": 3,
+          "value": 1.5,
+          "label": "K'Andre Miller",
+          "team": "CAR",
+          "pos": "D",
+          "n": 15,
+          "gp": 28
+        },
+        {
+          "rank": 4,
+          "value": 1.49,
+          "label": "Sam Dickinson",
+          "team": "SJS",
+          "pos": "D",
+          "n": 13,
+          "gp": 28
+        },
+        {
+          "rank": 5,
+          "value": 1.38,
+          "label": "Kaiden Guhle",
+          "team": "MTL",
+          "pos": "D",
+          "n": 11,
+          "gp": 22
+        }
+      ]
+    },
+    "d_dz_retrieval_to_controlled_exit_pct_rank": {
+      "label": "D \u00b7 DZ\u2192ctrl exit % rank",
+      "top": [
+        {
+          "rank": 1,
+          "value": 28.2,
+          "label": "Matthew Schaefer",
+          "team": "NYI",
+          "pos": "D",
+          "n": 15,
+          "gp": 29
+        },
+        {
+          "rank": 2,
+          "value": 28.1,
+          "label": "Jamie Oleksiak",
+          "team": "VAN",
+          "pos": "D",
+          "n": 8,
+          "gp": 30
+        },
+        {
+          "rank": 3,
+          "value": 26.6,
+          "label": "Sam Rinzel",
+          "team": "CHI",
+          "pos": "D",
+          "n": 9,
+          "gp": 29
+        },
+        {
+          "rank": 4,
+          "value": 26.6,
+          "label": "Philip Broberg",
+          "team": "STL",
+          "pos": "D",
+          "n": 9,
+          "gp": 29
+        },
+        {
+          "rank": 5,
+          "value": 24.2,
+          "label": "K'Andre Miller",
+          "team": "CAR",
+          "pos": "D",
+          "n": 15,
+          "gp": 28
+        }
+      ]
+    },
+    "d_controlled_entry_pct_residual": {
+      "label": "D \u00b7 Ctrl entry residual",
+      "top": [
+        {
+          "rank": 1,
+          "value": 26.8,
+          "label": "J.J. Moser",
+          "team": "TBL",
+          "pos": "D",
+          "n": 16,
+          "gp": 28
+        },
+        {
+          "rank": 2,
+          "value": 21.2,
+          "label": "Victor Hedman",
+          "team": "TBL",
+          "pos": "D",
+          "n": 18,
+          "gp": 21
+        },
+        {
+          "rank": 3,
+          "value": 20.6,
+          "label": "Logan Stanley",
+          "team": "NYI",
+          "pos": "D",
+          "n": 16,
+          "gp": 27
+        },
+        {
+          "rank": 4,
+          "value": 18.1,
+          "label": "Ben Chiarot",
+          "team": "DET",
+          "pos": "D",
+          "n": 24,
+          "gp": 29
+        },
+        {
+          "rank": 5,
+          "value": 17.7,
+          "label": "Denton Mateychuk",
+          "team": "CBJ",
+          "pos": "D",
+          "n": 22,
+          "gp": 23
+        }
+      ]
+    },
+    "controlled_entry_pct_secondary": {
+      "label": "Controlled entry % (secondary, regressed n\u226525)",
+      "top": [
+        {
+          "rank": 1,
+          "value": 79.2,
+          "label": "Colton Parayko",
+          "team": "STL",
+          "pos": "D",
+          "n": 35,
+          "raw": 91.4
+        },
+        {
+          "rank": 2,
+          "value": 78.6,
+          "label": "Brandon Hagel",
+          "team": "TBL",
+          "pos": "F",
+          "n": 52,
+          "raw": 86.5
+        },
+        {
+          "rank": 3,
+          "value": 77.9,
+          "label": "Roman Josi",
+          "team": "NSH",
+          "pos": "D",
+          "n": 36,
+          "raw": 88.9
+        },
+        {
+          "rank": 4,
+          "value": 77.5,
+          "label": "Dougie Hamilton",
+          "team": "NJD",
+          "pos": "D",
+          "n": 35,
+          "raw": 88.6
+        },
+        {
+          "rank": 5,
+          "value": 76.8,
+          "label": "Lucas Raymond",
+          "team": "DET",
+          "pos": "F",
+          "n": 46,
+          "raw": 84.8
+        }
+      ]
+    },
+    "score_ctrl_delta": {
+      "label": "Team \u00b7 Ctrl entry% lead\u2212trail",
+      "top": [
+        {
+          "rank": 1,
+          "value": 13.9,
+          "label": "SJS",
+          "gp": 32
+        },
+        {
+          "rank": 2,
+          "value": 11.8,
+          "label": "MIN",
+          "gp": 32
+        },
+        {
+          "rank": 3,
+          "value": 11.2,
+          "label": "BUF",
+          "gp": 29
+        },
+        {
+          "rank": 4,
+          "value": 11.1,
+          "label": "VAN",
+          "gp": 32
+        },
+        {
+          "rank": 5,
+          "value": 9.9,
+          "label": "TBL",
+          "gp": 28
+        }
+      ]
+    },
+    "score_dump_delta": {
+      "label": "Team \u00b7 Dump recovery% lead\u2212trail",
+      "top": [
+        {
+          "rank": 1,
+          "value": 14.6,
+          "label": "PIT",
+          "gp": 29
+        },
+        {
+          "rank": 2,
+          "value": 6.3,
+          "label": "CHI",
+          "gp": 30
+        },
+        {
+          "rank": 3,
+          "value": 4.8,
+          "label": "CAR",
+          "gp": 29
+        },
+        {
+          "rank": 4,
+          "value": 4.0,
+          "label": "OTT",
+          "gp": 31
+        },
+        {
+          "rank": 5,
+          "value": 3.9,
+          "label": "LAK",
+          "gp": 27
+        }
+      ]
+    },
+    "p3_minus_p1_sc": {
+      "label": "Team \u00b7 P3\u2212P1 SC / game",
+      "top": [
+        {
+          "rank": 1,
+          "value": 1.0,
+          "label": "EDM",
+          "gp": 31
+        },
+        {
+          "rank": 2,
+          "value": 0.9,
+          "label": "OTT",
+          "gp": 31
+        },
+        {
+          "rank": 3,
+          "value": 0.67,
+          "label": "ANA",
+          "gp": 30
+        },
+        {
+          "rank": 4,
+          "value": 0.62,
+          "label": "COL",
+          "gp": 29
+        },
+        {
+          "rank": 5,
+          "value": 0.59,
+          "label": "VAN",
+          "gp": 32
+        }
+      ]
+    },
+    "p3_minus_p1_entries": {
+      "label": "Team \u00b7 P3\u2212P1 entries / game",
+      "top": [
+        {
+          "rank": 1,
+          "value": 0.72,
+          "label": "COL",
+          "gp": 29
+        },
+        {
+          "rank": 2,
+          "value": 0.25,
+          "label": "UTA",
+          "gp": 32
+        },
+        {
+          "rank": 3,
+          "value": 0.09,
+          "label": "SJS",
+          "gp": 32
+        },
+        {
+          "rank": 4,
+          "value": 0.0,
+          "label": "SEA",
+          "gp": 27
+        },
+        {
+          "rank": 5,
+          "value": -0.09,
+          "label": "EDM",
+          "gp": 31
+        }
+      ]
+    },
+    "rush_chain_len": {
+      "label": "Team \u00b7 Rush chain avg length",
+      "top": [
+        {
+          "rank": 1,
+          "value": 1.45,
+          "label": "WSH",
+          "gp": 27
+        },
+        {
+          "rank": 2,
+          "value": 1.44,
+          "label": "NSH",
+          "gp": 29
+        },
+        {
+          "rank": 3,
+          "value": 1.44,
+          "label": "DAL",
+          "gp": 29
+        },
+        {
+          "rank": 4,
+          "value": 1.4,
+          "label": "TOR",
+          "gp": 31
+        },
+        {
+          "rank": 5,
+          "value": 1.38,
+          "label": "LAK",
+          "gp": 27
+        }
+      ]
+    },
+    "rush_chains_pg": {
+      "label": "Team \u00b7 Rush chains / game",
+      "top": [
+        {
+          "rank": 1,
+          "value": 2.34,
+          "label": "CAR",
+          "gp": 29
+        },
+        {
+          "rank": 2,
+          "value": 2.3,
+          "label": "NJD",
+          "gp": 30
+        },
+        {
+          "rank": 3,
+          "value": 2.07,
+          "label": "CBJ",
+          "gp": 27
+        },
+        {
+          "rank": 4,
+          "value": 2.04,
+          "label": "LAK",
+          "gp": 27
+        },
+        {
+          "rank": 5,
+          "value": 2.03,
+          "label": "NYI",
+          "gp": 29
+        }
+      ]
+    },
+    "line_sc_diff": {
+      "label": "Line units \u00b7 on-ice SC diff / game",
+      "top": [
+        {
+          "rank": 1,
+          "value": 6.4,
+          "label": "NYR: Miller-Bjorkstrand-Fox-Kartye-Cuylle",
+          "team": "NYR",
+          "gp": 5,
+          "events": 34,
+          "player_ids": [
+            8476468,
+            8477416,
+            8479323,
+            8481789,
+            8482157
+          ],
+          "n": 34
+        },
+        {
+          "rank": 2,
+          "value": 5.56,
+          "label": "FLA: Verhaeghe-Jones-Reinhart-Tkachuk-Tkachuk",
+          "team": "FLA",
+          "gp": 18,
+          "events": 104,
+          "player_ids": [
+            8477409,
+            8477495,
+            8477933,
+            8479314,
+            8480801
+          ],
+          "n": 104
+        },
+        {
+          "rank": 3,
+          "value": 5.2,
+          "label": "EDM: Nugent-Hopkins-Draisaitl-Kapanen-McDavid-Bouchard",
+          "team": "EDM",
+          "gp": 10,
+          "events": 70,
+          "player_ids": [
+            8476454,
+            8477934,
+            8477953,
+            8478402,
+            8480803
+          ],
+          "n": 70
+        },
+        {
+          "rank": 4,
+          "value": 5.0,
+          "label": "TOR: Nylander-Raddysh-Matthews-Marchenko-McKenna",
+          "team": "TOR",
+          "gp": 5,
+          "events": 27,
+          "player_ids": [
+            8477939,
+            8478178,
+            8479318,
+            8480893,
+            8486067
+          ],
+          "n": 27
+        },
+        {
+          "rank": 5,
+          "value": 4.75,
+          "label": "TBL: Carlson-Kucherov-Guentzel-Point-Hagel",
+          "team": "TBL",
+          "gp": 8,
+          "events": 44,
+          "player_ids": [
+            8474590,
+            8476453,
+            8477404,
+            8478010,
+            8479542
+          ],
+          "n": 44
+        }
+      ]
+    },
+    "goalie_rebound_diet_x_slot": {
+      "label": "Goalie \u00b7 rebound-diet \u00d7 opp slot pressure (higher=worse)",
+      "top": [
+        {
+          "rank": 1,
+          "value": 3.336,
+          "label": "Alex Nedeljkovic",
+          "team": "SJS",
+          "gp": 12,
+          "rebControl": 0.8833,
+          "slot_ag": 28.59
+        },
+        {
+          "rank": 2,
+          "value": 3.254,
+          "label": "Semyon Varlamov",
+          "team": "NYI",
+          "gp": 10,
+          "rebControl": 0.8745,
+          "slot_ag": 25.93
+        },
+        {
+          "rank": 3,
+          "value": 3.033,
+          "label": "Igor Shesterkin",
+          "team": "NYR",
+          "gp": 5,
+          "rebControl": 0.8716,
+          "slot_ag": 23.62
+        },
+        {
+          "rank": 4,
+          "value": 2.95,
+          "label": "Yaroslav Askarov",
+          "team": "SJS",
+          "gp": 21,
+          "rebControl": 0.8968,
+          "slot_ag": 28.59
+        },
+        {
+          "rank": 5,
+          "value": 2.942,
+          "label": "Laurent Brossoit",
+          "team": "ANA",
+          "gp": 8,
+          "rebControl": 0.8788,
+          "slot_ag": 24.27
+        }
+      ]
+    },
+    "goalie_rebound_diet_best": {
+      "label": "Goalie \u00b7 best rebound diet \u00d7 slot (lower=better)",
+      "top": [
+        {
+          "rank": 1,
+          "value": 1.129,
+          "label": "Casey DeSmith",
+          "team": "DAL",
+          "gp": 8,
+          "rebControl": 0.9464,
+          "slot_ag": 21.07
+        },
+        {
+          "rank": 2,
+          "value": 1.163,
+          "label": "Nico Daws",
+          "team": "WPG",
+          "gp": 12,
+          "rebControl": 0.9532,
+          "slot_ag": 24.84
+        },
+        {
+          "rank": 3,
+          "value": 1.291,
+          "label": "Justus Annunen",
+          "team": "NSH",
+          "gp": 8,
+          "rebControl": 0.9487,
+          "slot_ag": 25.17
+        },
+        {
+          "rank": 4,
+          "value": 1.353,
+          "label": "Connor Hellebuyck",
+          "team": "NJD",
+          "gp": 14,
+          "rebControl": 0.9339,
+          "slot_ag": 20.47
+        },
+        {
+          "rank": 5,
+          "value": 1.381,
+          "label": "Filip Gustavsson",
+          "team": "MIN",
+          "gp": 3,
+          "rebControl": 0.9365,
+          "slot_ag": 21.75
+        }
+      ]
+    }
+  }
+}

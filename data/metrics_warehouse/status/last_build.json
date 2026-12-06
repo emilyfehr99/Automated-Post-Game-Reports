@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-12-06T21:52:19",
+  "steps": {
+    "lld_goalies": {
+      "ok": true,
+      "result": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/goalies/lld_season.json"
+    },
+    "skater_pbp": {
+      "ok": true,
+      "result": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/skaters/nhl_pbp_microstats.json"
+    },
+    "apgr_teams": {
+      "ok": true,
+      "result": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/teams/nhl_combined.json"
+    },
+    "instat": {
+      "skipped": true,
+      "disconnected": true,
+      "cached_skater_rows": 1316,
+      "cached_season_id": 38,
+      "cache_mtime": "2026-12-06T21:51:52"
+    }
+  }
+}
