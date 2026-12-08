@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-06T19:41:23",
+  "updated_at": "2026-12-08T00:43:43",
   "ok": true,
-  "on_net_events": 26651,
-  "with_net_xy": 26647,
+  "on_net_events": 27001,
+  "with_net_xy": 26997,
   "net_xy_fill_pct": 100.0,
-  "real_net_xy": 3162,
-  "real_net_xy_pct": 11.9,
+  "real_net_xy": 3161,
+  "real_net_xy_pct": 11.7,
   "by_source": {
-    "fortynine_native_blend": 23485,
-    "instat_nx_ny": 3162
+    "fortynine_native_blend": 23836,
+    "instat_nx_ny": 3161
   },
-  "mapped_games": 475,
-  "joined_instat": 3162,
+  "mapped_games": 481,
+  "joined_instat": 3161,
   "joined_49ing_netImpact": 0,
-  "filled_model": 23485,
+  "filled_model": 23836,
   "fill_config": {
     "native_k": 40,
     "native_power": 1.5,
@@ -21,12 +21,12 @@
     "player_hands": 787,
     "holdout": "holdout_instat_joins_v1"
   },
-  "instat_catalog_shots": 14395,
+  "instat_catalog_shots": 14288,
   "instat_catalog_games": 61,
   "paths": {
-    "board": "/Users/emilyfehr8/CascadeProjects/metrics-warehouse/curated/on_net/nhl_on_net_shots.json",
-    "instat_catalog": "/Users/emilyfehr8/CascadeProjects/metrics-warehouse/curated/on_net/nhl_instat_net_catalog.json",
-    "fortynine_raw": "/Users/emilyfehr8/CascadeProjects/metrics-warehouse/curated/fortynine/nhl_on_net_shots.json"
+    "board": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/on_net/nhl_on_net_shots.json",
+    "instat_catalog": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/on_net/nhl_instat_net_catalog.json",
+    "fortynine_raw": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/fortynine/nhl_on_net_shots.json"
   },
-  "note": "On-net events=26651; net xy=26647 (100.0%); real=3162 (11.9%); model_fill=23485."
+  "note": "On-net events=27001; net xy=26997 (100.0%); real=3161 (11.7%); model_fill=23836."
 }
