@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-12-08T05:03:03 · real_data_only · 887 skaters · 32 teams
+Generated 2026-12-09T01:53:06 · real_data_only · 887 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -21,7 +21,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 ## Controlled entries / 60 (all) (`controlled_entries_per_60`)
 1. **Avery Hayes** — 6.04  (PIT, F, n=14, 7 gp)
 2. **Brandon Hagel** — 6.0  (TBL, F, n=52, 22 gp)
-3. **Ryan Leonard** — 5.69  (WSH, F, n=53, 28 gp)
+3. **Ryan Leonard** — 5.51  (WSH, F, n=53, 28 gp)
 4. **Jiri Kulich** — 5.4  (BUF, F, n=38, 22 gp)
 5. **Ivan Miroshnichenko** — 5.34  (WSH, F, n=15, 9 gp)
 
@@ -154,7 +154,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 ## Goalie · best rebound diet × slot (lower=better) (`goalie_rebound_diet_best`)
 1. **Casey DeSmith** — 1.129  (DAL, 8 gp, rebCtrl=0.9464)
 2. **Nico Daws** — 1.169  (WPG, 12 gp, rebCtrl=0.9532)
-3. **Connor Hellebuyck** — 1.356  (NJD, 14 gp, rebCtrl=0.9339)
-4. **Justus Annunen** — 1.357  (NSH, 9 gp, rebCtrl=0.9462)
-5. **Filip Gustavsson** — 1.381  (MIN, 3 gp, rebCtrl=0.9365)
+3. **Justus Annunen** — 1.357  (NSH, 9 gp, rebCtrl=0.9462)
+4. **Filip Gustavsson** — 1.381  (MIN, 3 gp, rebCtrl=0.9365)
+5. **Connor Hellebuyck** — 1.383  (NJD, 15 gp, rebCtrl=0.9326)
 

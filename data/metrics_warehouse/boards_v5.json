@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T05:03:03",
+  "updated_at": "2026-12-09T01:53:06",
   "real_data_only": true,
   "skater_count": 887,
   "team_count": 32,
@@ -8,7 +8,7 @@
       "intercept": 0.805776887457859,
       "team_dump_share_coef": -0.6,
       "pos_mean_ctrl_pct": 59.0,
-      "pos_mean_entries_per_60": 5.56,
+      "pos_mean_entries_per_60": 5.55,
       "n": 399
     },
     "D": {
@@ -144,7 +144,7 @@
         },
         {
           "rank": 3,
-          "value": 5.69,
+          "value": 5.51,
           "label": "Ryan Leonard",
           "team": "WSH",
           "pos": "F",
@@ -1039,15 +1039,6 @@
         },
         {
           "rank": 3,
-          "value": 1.356,
-          "label": "Connor Hellebuyck",
-          "team": "NJD",
-          "gp": 14,
-          "rebControl": 0.9339,
-          "slot_ag": 20.52
-        },
-        {
-          "rank": 4,
           "value": 1.357,
           "label": "Justus Annunen",
           "team": "NSH",
@@ -1056,13 +1047,22 @@
           "slot_ag": 25.23
         },
         {
-          "rank": 5,
+          "rank": 4,
           "value": 1.381,
           "label": "Filip Gustavsson",
           "team": "MIN",
           "gp": 3,
           "rebControl": 0.9365,
           "slot_ag": 21.75
+        },
+        {
+          "rank": 5,
+          "value": 1.383,
+          "label": "Connor Hellebuyck",
+          "team": "NJD",
+          "gp": 15,
+          "rebControl": 0.9326,
+          "slot_ag": 20.52
         }
       ]
     }
