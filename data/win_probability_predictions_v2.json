@@ -172699,6 +172699,8 @@
       "away_goalie": "8484996",
       "home_shots": 28,
       "away_shots": 36,
+      "home_xg": 1,
+      "away_xg": 2,
       "prediction_accuracy": 1.0,
       "projected_score": "COL 4 - NYI 2",
       "actual_score": "COL 2 - NYI 1",
@@ -172753,6 +172755,8 @@
       "away_goalie": "8480313",
       "home_shots": 19,
       "away_shots": 22,
+      "home_xg": 2,
+      "away_xg": 4,
       "prediction_accuracy": 1.0,
       "projected_score": "WSH 4 - VAN 2",
       "actual_score": "WSH 4 - VAN 2",
@@ -172774,7 +172778,10 @@
       "predicted_total_goals": 5,
       "metrics_used": {
         "home_xg": 0,
-        "away_xg": 0
+        "away_xg": 0,
+        "lead_after_p1": 0,
+        "home_goalie": "8484170",
+        "away_goalie": "8478499"
       },
       "extra_metadata": {
         "predicted_home_goals": 2,
@@ -172795,8 +172802,19 @@
       },
       "event_type": "prediction",
       "recorded_at_utc": "2026-12-08T15:28:37Z",
-      "actual_winner": null,
-      "projected_score": "VGK 3 - MTL 2"
+      "actual_winner": "VGK",
+      "actual_away_score": 5,
+      "actual_home_score": 3,
+      "home_goalie": "8484170",
+      "away_goalie": "8478499",
+      "home_shots": 40,
+      "away_shots": 28,
+      "prediction_accuracy": 1.0,
+      "projected_score": "VGK 3 - MTL 2",
+      "actual_score": "VGK 5 - MTL 3",
+      "exact_score_match": false,
+      "score_margin_error": 1,
+      "total_goals_error": 3
     },
     {
       "date": "2026-12-08",
@@ -172812,7 +172830,10 @@
       "predicted_total_goals": 7,
       "metrics_used": {
         "home_xg": 0,
-        "away_xg": 0
+        "away_xg": 0,
+        "lead_after_p1": 1,
+        "home_goalie": "8476999",
+        "away_goalie": "8480843"
       },
       "extra_metadata": {
         "predicted_home_goals": 4,
@@ -172834,8 +172855,19 @@
       },
       "event_type": "prediction",
       "recorded_at_utc": "2026-12-08T15:28:37Z",
-      "actual_winner": null,
-      "projected_score": "ANA 3 - OTT 4"
+      "actual_winner": "OTT",
+      "actual_away_score": 1,
+      "actual_home_score": 6,
+      "home_goalie": "8476999",
+      "away_goalie": "8480843",
+      "home_shots": 28,
+      "away_shots": 24,
+      "prediction_accuracy": 1.0,
+      "projected_score": "ANA 3 - OTT 4",
+      "actual_score": "ANA 1 - OTT 6",
+      "exact_score_match": false,
+      "score_margin_error": 4,
+      "total_goals_error": 0
     },
     {
       "date": "2026-12-08",
@@ -172851,7 +172883,10 @@
       "predicted_total_goals": 8,
       "metrics_used": {
         "home_xg": 0,
-        "away_xg": 0
+        "away_xg": 0,
+        "lead_after_p1": 1,
+        "home_goalie": "8483703",
+        "away_goalie": "8482123"
       },
       "extra_metadata": {
         "predicted_home_goals": 5,
@@ -172872,8 +172907,19 @@
       },
       "event_type": "prediction",
       "recorded_at_utc": "2026-12-08T15:28:37Z",
-      "actual_winner": null,
-      "projected_score": "CHI 3 - PIT 5"
+      "actual_winner": "PIT",
+      "actual_away_score": 3,
+      "actual_home_score": 5,
+      "home_goalie": "8483703",
+      "away_goalie": "8482123",
+      "home_shots": 19,
+      "away_shots": 21,
+      "prediction_accuracy": 1.0,
+      "projected_score": "CHI 3 - PIT 5",
+      "actual_score": "CHI 3 - PIT 5",
+      "exact_score_match": true,
+      "score_margin_error": 0,
+      "total_goals_error": 0
     },
     {
       "date": "2026-12-08",
@@ -172884,6 +172930,184 @@
       "predicted_home_win_prob": 49.03999999999999,
       "predicted_away_win_prob": 50.96000000000001,
       "model_confidence": 0.5096,
+      "predicted_home_goals": 3,
+      "predicted_away_goals": 4,
+      "predicted_total_goals": 7,
+      "metrics_used": {
+        "home_xg": 0,
+        "away_xg": 0,
+        "lead_after_p1": 0,
+        "home_goalie": "8482076",
+        "away_goalie": "8479361"
+      },
+      "extra_metadata": {
+        "predicted_home_goals": 3,
+        "predicted_away_goals": 4,
+        "ensemble_mode": "ensemble",
+        "ensemble_weights": {
+          "xgb": 0.15,
+          "elo": 0.6,
+          "specialized": 0.05,
+          "player": 0.05,
+          "base": 0.05,
+          "vegas": 0.1
+        },
+        "attribution": [],
+        "is_playoff": false
+      },
+      "event_type": "prediction",
+      "recorded_at_utc": "2026-12-08T15:28:37Z",
+      "actual_winner": "WPG",
+      "actual_away_score": 3,
+      "actual_home_score": 4,
+      "home_goalie": "8482076",
+      "away_goalie": "8479361",
+      "home_shots": 19,
+      "away_shots": 40,
+      "prediction_accuracy": 0.0,
+      "projected_score": "PHI 4 - WPG 3",
+      "actual_score": "PHI 3 - WPG 4",
+      "exact_score_match": false,
+      "score_margin_error": 2,
+      "total_goals_error": 0
+    },
+    {
+      "date": "2026-12-08",
+      "game_id": 2026020495,
+      "home_team": "SJS",
+      "away_team": "SEA",
+      "predicted_winner": "SJS",
+      "predicted_home_win_prob": 55.10469057794518,
+      "predicted_away_win_prob": 44.895309422054815,
+      "model_confidence": 0.5510469057794518,
+      "predicted_home_goals": 4,
+      "predicted_away_goals": 3,
+      "predicted_total_goals": 7,
+      "metrics_used": {
+        "home_xg": 0,
+        "away_xg": 0,
+        "lead_after_p1": -1,
+        "home_goalie": "8477968",
+        "away_goalie": "8483668"
+      },
+      "extra_metadata": {
+        "predicted_home_goals": 4,
+        "predicted_away_goals": 3,
+        "ensemble_mode": "ensemble",
+        "ensemble_weights": {
+          "xgb": 0.15,
+          "elo": 0.6,
+          "specialized": 0.05,
+          "player": 0.05,
+          "base": 0.05,
+          "vegas": 0.1
+        },
+        "attribution": [
+          "SJS Rush SC Advantage (+0.48/gm)"
+        ],
+        "is_playoff": false,
+        "integrity_repair": true,
+        "corrected_matchup_from": "SEA@SJS_2026-11-21"
+      },
+      "event_type": "prediction",
+      "recorded_at_utc": "2026-12-08T15:28:37Z",
+      "actual_winner": "SJS",
+      "actual_away_score": 4,
+      "actual_home_score": 5,
+      "home_goalie": "8477968",
+      "away_goalie": "8483668",
+      "home_shots": 39,
+      "away_shots": 20,
+      "prediction_accuracy": 1.0,
+      "projected_score": "SEA 3 - SJS 4",
+      "actual_score": "SEA 4 - SJS 5",
+      "exact_score_match": false,
+      "score_margin_error": 0,
+      "total_goals_error": 2
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": 2026020496,
+      "home_team": "NJD",
+      "away_team": "DET",
+      "predicted_winner": "NJD",
+      "predicted_home_win_prob": 62.102090329951324,
+      "predicted_away_win_prob": 37.897909670048676,
+      "model_confidence": 0.6210209032995132,
+      "predicted_home_goals": 4,
+      "predicted_away_goals": 2,
+      "predicted_total_goals": 6,
+      "metrics_used": {
+        "home_xg": 0,
+        "away_xg": 0
+      },
+      "extra_metadata": {
+        "predicted_home_goals": 4,
+        "predicted_away_goals": 2,
+        "ensemble_mode": "ensemble",
+        "ensemble_weights": {
+          "xgb": 0.15,
+          "elo": 0.6,
+          "specialized": 0.05,
+          "player": 0.05,
+          "base": 0.05,
+          "vegas": 0.1
+        },
+        "attribution": [
+          "NJD Rush SC Advantage (+0.75/gm)"
+        ],
+        "is_playoff": false
+      },
+      "event_type": "prediction",
+      "recorded_at_utc": "2026-12-09T17:51:57Z",
+      "actual_winner": null,
+      "projected_score": "DET 2 - NJD 4"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": 2026020497,
+      "home_team": "DAL",
+      "away_team": "TOR",
+      "predicted_winner": "DAL",
+      "predicted_home_win_prob": 61.21385515232036,
+      "predicted_away_win_prob": 38.786144847679644,
+      "model_confidence": 0.6121385515232036,
+      "predicted_home_goals": 4,
+      "predicted_away_goals": 3,
+      "predicted_total_goals": 7,
+      "metrics_used": {
+        "home_xg": 0,
+        "away_xg": 0
+      },
+      "extra_metadata": {
+        "predicted_home_goals": 4,
+        "predicted_away_goals": 3,
+        "ensemble_mode": "ensemble",
+        "ensemble_weights": {
+          "xgb": 0.15,
+          "elo": 0.6,
+          "specialized": 0.05,
+          "player": 0.05,
+          "base": 0.05,
+          "vegas": 0.1
+        },
+        "attribution": [],
+        "is_playoff": false
+      },
+      "event_type": "prediction",
+      "recorded_at_utc": "2026-12-09T17:51:57Z",
+      "actual_winner": null,
+      "projected_score": "TOR 3 - DAL 4"
+    },
+    {
+      "date": "2026-12-09",
+      "game_id": 2026020498,
+      "home_team": "LAK",
+      "away_team": "SJS",
+      "predicted_winner": "SJS",
+      "predicted_home_win_prob": 48.88,
+      "predicted_away_win_prob": 51.12,
+      "model_confidence": 0.5112,
       "predicted_home_goals": 3,
       "predicted_away_goals": 4,
       "predicted_total_goals": 7,
@@ -172907,86 +173131,7 @@
         "is_playoff": false
       },
       "event_type": "prediction",
-      "recorded_at_utc": "2026-12-08T15:28:37Z",
-      "actual_winner": null,
-      "projected_score": "PHI 4 - WPG 3"
-    },
-    {
-      "date": "2026-12-08",
-      "game_id": 2026020495,
-      "home_team": "SJS",
-      "away_team": "SEA",
-      "predicted_winner": "SJS",
-      "predicted_home_win_prob": 55.10469057794518,
-      "predicted_away_win_prob": 44.895309422054815,
-      "model_confidence": 0.5510469057794518,
-      "predicted_home_goals": 4,
-      "predicted_away_goals": 3,
-      "predicted_total_goals": 7,
-      "metrics_used": {
-        "home_xg": 0,
-        "away_xg": 0
-      },
-      "extra_metadata": {
-        "predicted_home_goals": 4,
-        "predicted_away_goals": 3,
-        "ensemble_mode": "ensemble",
-        "ensemble_weights": {
-          "xgb": 0.15,
-          "elo": 0.6,
-          "specialized": 0.05,
-          "player": 0.05,
-          "base": 0.05,
-          "vegas": 0.1
-        },
-        "attribution": [
-          "SJS Rush SC Advantage (+0.48/gm)"
-        ],
-        "is_playoff": false
-      },
-      "event_type": "prediction",
-      "recorded_at_utc": "2026-12-08T15:28:37Z",
-      "actual_winner": null,
-      "projected_score": "SEA 3 - SJS 4"
-    },
-    {
-      "date": "2026-12-09",
-      "game_id": 2026020498,
-      "home_team": "LAK",
-      "away_team": "SJS",
-      "predicted_winner": "SJS",
-      "predicted_home_win_prob": 48.5,
-      "predicted_away_win_prob": 51.5,
-      "model_confidence": 0.515,
-      "predicted_home_goals": 3,
-      "predicted_away_goals": 4,
-      "predicted_total_goals": 7,
-      "metrics_used": {
-        "home_xg": 0,
-        "away_xg": 0
-      },
-      "extra_metadata": {
-        "predicted_home_goals": 3,
-        "predicted_away_goals": 4,
-        "ensemble_mode": "ensemble",
-        "ensemble_weights": {
-          "xgb": 0.15,
-          "elo": 0.6,
-          "specialized": 0.05,
-          "player": 0.05,
-          "base": 0.05,
-          "vegas": 0.1
-        },
-        "attribution": [
-          "SJS Forecheck Advantage vs LAK Turnovers (+0.12)",
-          "LAK Forecheck Advantage vs SJS Turnovers (+0.12)"
-        ],
-        "is_playoff": false,
-        "integrity_repair": true,
-        "corrected_matchup_from": "SJS@LAK_2026-11-04"
-      },
-      "event_type": "prediction",
-      "recorded_at_utc": "2026-11-04T12:03:35Z",
+      "recorded_at_utc": "2026-12-09T17:51:57Z",
       "actual_winner": null,
       "projected_score": "SJS 4 - LAK 3"
     },
@@ -173979,23 +174124,40 @@
     {
       "date": "2027-01-28",
       "game_id": 2026020853,
-      "away_team": "COL",
       "home_team": "STL",
+      "away_team": "COL",
       "predicted_winner": "COL",
       "predicted_home_win_prob": 26.387341587931346,
       "predicted_away_win_prob": 73.61265841206865,
       "model_confidence": 0.7361265841206865,
+      "predicted_home_goals": 2,
+      "predicted_away_goals": 4,
+      "predicted_total_goals": 6,
       "metrics_used": {
         "home_xg": 0,
         "away_xg": 0
       },
       "extra_metadata": {
+        "predicted_home_goals": 2,
+        "predicted_away_goals": 4,
+        "ensemble_mode": "ensemble",
+        "ensemble_weights": {
+          "xgb": 0.15,
+          "elo": 0.6,
+          "specialized": 0.05,
+          "player": 0.05,
+          "base": 0.05,
+          "vegas": 0.1
+        },
+        "attribution": [],
+        "is_playoff": false,
         "integrity_repair": true,
         "corrected_matchup_from": "COL@STL_2026-12-08"
       },
       "event_type": "prediction",
       "recorded_at_utc": "2026-12-08T15:29:07Z",
-      "actual_winner": null
+      "actual_winner": null,
+      "projected_score": "COL 4 - STL 2"
     },
     {
       "date": "2027-01-28",
@@ -174315,23 +174477,42 @@
     {
       "date": "2027-02-21",
       "game_id": 2026020977,
-      "away_team": "NYR",
       "home_team": "CAR",
+      "away_team": "NYR",
       "predicted_winner": "CAR",
       "predicted_home_win_prob": 71.46082355234367,
       "predicted_away_win_prob": 28.539176447656327,
       "model_confidence": 0.7146082355234367,
+      "predicted_home_goals": 3,
+      "predicted_away_goals": 1,
+      "predicted_total_goals": 4,
       "metrics_used": {
         "home_xg": 0,
         "away_xg": 0
       },
       "extra_metadata": {
+        "predicted_home_goals": 3,
+        "predicted_away_goals": 1,
+        "ensemble_mode": "ensemble",
+        "ensemble_weights": {
+          "xgb": 0.15,
+          "elo": 0.6,
+          "specialized": 0.05,
+          "player": 0.05,
+          "base": 0.05,
+          "vegas": 0.1
+        },
+        "attribution": [
+          "CAR Rush SC Advantage (+0.44/gm)"
+        ],
+        "is_playoff": false,
         "integrity_repair": true,
         "corrected_matchup_from": "NYR@CAR_2026-12-08"
       },
       "event_type": "prediction",
       "recorded_at_utc": "2026-12-08T15:29:07Z",
-      "actual_winner": null
+      "actual_winner": null,
+      "projected_score": "NYR 1 - CAR 3"
     },
     {
       "date": "2027-02-24",
@@ -175200,23 +175381,40 @@
     {
       "date": "2027-03-15",
       "game_id": 2026021144,
-      "away_team": "NSH",
       "home_team": "CGY",
+      "away_team": "NSH",
       "predicted_winner": "NSH",
       "predicted_home_win_prob": 45.13063402591484,
       "predicted_away_win_prob": 54.86936597408516,
       "model_confidence": 0.5486936597408516,
+      "predicted_home_goals": 2,
+      "predicted_away_goals": 3,
+      "predicted_total_goals": 5,
       "metrics_used": {
         "home_xg": 0,
         "away_xg": 0
       },
       "extra_metadata": {
+        "predicted_home_goals": 2,
+        "predicted_away_goals": 3,
+        "ensemble_mode": "ensemble",
+        "ensemble_weights": {
+          "xgb": 0.15,
+          "elo": 0.6,
+          "specialized": 0.05,
+          "player": 0.05,
+          "base": 0.05,
+          "vegas": 0.1
+        },
+        "attribution": [],
+        "is_playoff": false,
         "integrity_repair": true,
         "corrected_matchup_from": "NSH@CGY_2026-12-08"
       },
       "event_type": "prediction",
       "recorded_at_utc": "2026-12-08T15:29:07Z",
-      "actual_winner": null
+      "actual_winner": null,
+      "projected_score": "NSH 3 - CGY 2"
     },
     {
       "date": "2027-03-15",
@@ -175529,23 +175727,40 @@
     {
       "date": "2027-03-25",
       "game_id": 2026021220,
-      "away_team": "EDM",
       "home_team": "MIN",
+      "away_team": "EDM",
       "predicted_winner": "MIN",
       "predicted_home_win_prob": 61.93376757735044,
       "predicted_away_win_prob": 38.06623242264956,
       "model_confidence": 0.6193376757735044,
+      "predicted_home_goals": 4,
+      "predicted_away_goals": 3,
+      "predicted_total_goals": 7,
       "metrics_used": {
         "home_xg": 0,
         "away_xg": 0
       },
       "extra_metadata": {
+        "predicted_home_goals": 4,
+        "predicted_away_goals": 3,
+        "ensemble_mode": "ensemble",
+        "ensemble_weights": {
+          "xgb": 0.15,
+          "elo": 0.6,
+          "specialized": 0.05,
+          "player": 0.05,
+          "base": 0.05,
+          "vegas": 0.1
+        },
+        "attribution": [],
+        "is_playoff": false,
         "integrity_repair": true,
         "corrected_matchup_from": "EDM@MIN_2026-12-08"
       },
       "event_type": "prediction",
       "recorded_at_utc": "2026-12-08T15:29:07Z",
-      "actual_winner": null
+      "actual_winner": null,
+      "projected_score": "EDM 3 - MIN 4"
     },
     {
       "date": "2027-03-25",
@@ -176221,23 +176436,42 @@
     {
       "date": "2027-04-09",
       "game_id": 2026021326,
-      "away_team": "BOS",
       "home_team": "FLA",
+      "away_team": "BOS",
       "predicted_winner": "FLA",
       "predicted_home_win_prob": 68.18452007593227,
       "predicted_away_win_prob": 31.815479924067724,
       "model_confidence": 0.6818452007593226,
+      "predicted_home_goals": 4,
+      "predicted_away_goals": 2,
+      "predicted_total_goals": 6,
       "metrics_used": {
         "home_xg": 0,
         "away_xg": 0
       },
       "extra_metadata": {
+        "predicted_home_goals": 4,
+        "predicted_away_goals": 2,
+        "ensemble_mode": "ensemble",
+        "ensemble_weights": {
+          "xgb": 0.15,
+          "elo": 0.6,
+          "specialized": 0.05,
+          "player": 0.05,
+          "base": 0.05,
+          "vegas": 0.1
+        },
+        "attribution": [
+          "BOS Rush SC Advantage (+0.50/gm)"
+        ],
+        "is_playoff": false,
         "integrity_repair": true,
         "corrected_matchup_from": "BOS@FLA_2026-12-08"
       },
       "event_type": "prediction",
       "recorded_at_utc": "2026-12-08T15:29:07Z",
-      "actual_winner": null
+      "actual_winner": null,
+      "projected_score": "BOS 2 - FLA 4"
     },
     {
       "date": "2027-04-09",
