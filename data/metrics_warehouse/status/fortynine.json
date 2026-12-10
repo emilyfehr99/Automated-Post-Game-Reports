@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-09T17:57:23",
+  "updated_at": "2026-12-10T19:44:28",
   "ok": true,
   "live_auth_ok": true,
   "league_id": 7,
   "season_end_year": 2027,
   "teams": 32,
-  "skaters": 761,
-  "shot_games": 495,
-  "shots": 56469,
-  "new_shot_games": 10,
+  "skaters": 762,
+  "shot_games": 498,
+  "shots": 56779,
+  "new_shot_games": 3,
   "on_net": {
-    "on_net_shots": 27774,
+    "on_net_shots": 27925,
     "with_true_net_impact_xy": 0,
     "net_impact_fill_pct": 0.0,
     "note": "NHL live-shots expose netImpactX/Y but currently return null; NCAA 49ing fills them. Ice xy kept for all on-net outcomes.",
@@ -23,11 +23,11 @@
         "ice_xy": 808
       },
       "DET": {
-        "on_net": 834,
-        "goals": 71,
-        "iron": 23,
+        "on_net": 859,
+        "goals": 72,
+        "iron": 24,
         "with_net_xy": 0,
-        "ice_xy": 834
+        "ice_xy": 859
       },
       "FLA": {
         "on_net": 913,
@@ -51,18 +51,18 @@
         "ice_xy": 719
       },
       "DAL": {
-        "on_net": 788,
-        "goals": 86,
+        "on_net": 807,
+        "goals": 89,
         "iron": 27,
         "with_net_xy": 0,
-        "ice_xy": 788
+        "ice_xy": 807
       },
       "SJS": {
-        "on_net": 970,
-        "goals": 90,
-        "iron": 33,
+        "on_net": 999,
+        "goals": 93,
+        "iron": 34,
         "with_net_xy": 0,
-        "ice_xy": 969
+        "ice_xy": 998
       },
       "NYI": {
         "on_net": 797,
@@ -79,11 +79,11 @@
         "ice_xy": 949
       },
       "LAK": {
-        "on_net": 765,
-        "goals": 79,
-        "iron": 29,
+        "on_net": 794,
+        "goals": 85,
+        "iron": 31,
         "with_net_xy": 0,
-        "ice_xy": 765
+        "ice_xy": 794
       },
       "STL": {
         "on_net": 835,
@@ -163,11 +163,11 @@
         "ice_xy": 822
       },
       "NJD": {
-        "on_net": 1042,
-        "goals": 126,
+        "on_net": 1065,
+        "goals": 133,
         "iron": 32,
         "with_net_xy": 0,
-        "ice_xy": 1042
+        "ice_xy": 1065
       },
       "PIT": {
         "on_net": 896,
@@ -198,11 +198,11 @@
         "ice_xy": 873
       },
       "TOR": {
-        "on_net": 880,
+        "on_net": 906,
         "goals": 94,
         "iron": 35,
         "with_net_xy": 0,
-        "ice_xy": 880
+        "ice_xy": 906
       },
       "CAR": {
         "on_net": 1061,
