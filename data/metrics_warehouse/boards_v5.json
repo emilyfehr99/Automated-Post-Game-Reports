@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-14T02:39:31",
+  "updated_at": "2026-12-14T20:55:49",
   "real_data_only": true,
   "skater_count": 900,
   "team_count": 32,
   "position_model": {
     "F": {
-      "intercept": 0.8063721162504172,
+      "intercept": 0.8065069646301548,
       "team_dump_share_coef": -0.6,
       "pos_mean_ctrl_pct": 59.2,
-      "pos_mean_entries_per_60": 5.51,
+      "pos_mean_entries_per_60": 5.5,
       "n": 411
     },
     "D": {
-      "intercept": 0.7876439763667923,
-      "team_dump_share_coef": -0.15447022889600479,
+      "intercept": 0.7817786080708568,
+      "team_dump_share_coef": -0.1378726455214427,
       "pos_mean_ctrl_pct": 73.3,
-      "pos_mean_entries_per_60": 2.61,
-      "n": 172
+      "pos_mean_entries_per_60": 2.6,
+      "n": 173
     },
     "formula": "E[ctrl_pct] = a_pos + b_pos * team_dump_share  (not player dump_share)"
   },
@@ -62,12 +62,12 @@
         },
         {
           "rank": 5,
-          "value": 10.57,
-          "label": "Jeff Malott",
-          "team": "ANA",
+          "value": 10.17,
+          "label": "Marcus Foligno",
+          "team": "MIN",
           "pos": "F",
-          "n": 63,
-          "gp": 34
+          "n": 38,
+          "gp": 21
         }
       ]
     },
@@ -112,12 +112,12 @@
         },
         {
           "rank": 5,
-          "value": 5.91,
-          "label": "Judd Caulfield",
-          "team": "ANA",
+          "value": 5.89,
+          "label": "Michael Carcone",
+          "team": "UTA",
           "pos": "F",
-          "n": 65,
-          "gp": 33
+          "n": 31,
+          "gp": 14
         }
       ]
     },
@@ -212,12 +212,12 @@
         },
         {
           "rank": 5,
-          "value": 10.57,
-          "label": "Jeff Malott",
-          "team": "ANA",
+          "value": 10.17,
+          "label": "Marcus Foligno",
+          "team": "MIN",
           "pos": "F",
-          "n": 63,
-          "gp": 34
+          "n": 38,
+          "gp": 21
         }
       ]
     },
@@ -262,12 +262,12 @@
         },
         {
           "rank": 5,
-          "value": 5.91,
-          "label": "Judd Caulfield",
-          "team": "ANA",
+          "value": 5.89,
+          "label": "Michael Carcone",
+          "team": "UTA",
           "pos": "F",
-          "n": 65,
-          "gp": 33
+          "n": 31,
+          "gp": 14
         }
       ]
     },
@@ -353,7 +353,7 @@
         },
         {
           "rank": 4,
-          "value": 29.2,
+          "value": 29.1,
           "label": "Noah Ostlund",
           "team": "BUF",
           "pos": "F",
@@ -412,12 +412,12 @@
         },
         {
           "rank": 5,
-          "value": 2.52,
+          "value": 2.57,
           "label": "Victor Hedman",
           "team": "TBL",
           "pos": "D",
-          "n": 17,
-          "gp": 24
+          "n": 18,
+          "gp": 25
         }
       ]
     },
@@ -526,7 +526,7 @@
       "top": [
         {
           "rank": 1,
-          "value": 33.7,
+          "value": 33.8,
           "label": "Rasmus Dahlin",
           "team": "BUF",
           "pos": "D",
@@ -576,15 +576,6 @@
       "top": [
         {
           "rank": 1,
-          "value": 22.9,
-          "label": "Victor Hedman",
-          "team": "TBL",
-          "pos": "D",
-          "n": 24,
-          "gp": 24
-        },
-        {
-          "rank": 2,
           "value": 21.4,
           "label": "Logan Stanley",
           "team": "NYI",
@@ -593,13 +584,22 @@
           "gp": 29
         },
         {
-          "rank": 3,
+          "rank": 2,
           "value": 21.2,
           "label": "J.J. Moser",
           "team": "TBL",
           "pos": "D",
           "n": 17,
-          "gp": 31
+          "gp": 32
+        },
+        {
+          "rank": 3,
+          "value": 19.3,
+          "label": "Victor Hedman",
+          "team": "TBL",
+          "pos": "D",
+          "n": 26,
+          "gp": 25
         },
         {
           "rank": 4,
@@ -613,11 +613,11 @@
         {
           "rank": 5,
           "value": 17.9,
-          "label": "Adam Wilsby",
-          "team": "NSH",
+          "label": "Jamie Drysdale",
+          "team": "PHI",
           "pos": "D",
           "n": 23,
-          "gp": 33
+          "gp": 34
         }
       ]
     },
@@ -662,12 +662,12 @@
         },
         {
           "rank": 5,
-          "value": 77.5,
+          "value": 77.8,
           "label": "Colton Parayko",
           "team": "STL",
           "pos": "D",
-          "n": 39,
-          "raw": 87.2
+          "n": 40,
+          "raw": 87.5
         }
       ]
     },
@@ -688,20 +688,20 @@
         },
         {
           "rank": 3,
-          "value": 10.1,
-          "label": "TBL",
-          "gp": 31
-        },
-        {
-          "rank": 4,
           "value": 9.5,
           "label": "BUF",
           "gp": 32
         },
         {
-          "rank": 5,
+          "rank": 4,
           "value": 9.4,
           "label": "COL",
+          "gp": 32
+        },
+        {
+          "rank": 5,
+          "value": 9.4,
+          "label": "TBL",
           "gp": 32
         }
       ]

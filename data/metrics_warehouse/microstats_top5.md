@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-12-14T02:39:31 · real_data_only · 900 skaters · 32 teams
+Generated 2026-12-14T20:55:49 · real_data_only · 900 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -9,14 +9,14 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 2. **Martin Pospisil** — 11.28  (CGY, F, n=77, 31 gp)
 3. **Samuel Helenius** — 11.15  (LAK, F, n=23, 15 gp)
 4. **Jacob Melanson** — 10.6  (SEA, F, n=23, 14 gp)
-5. **Jeff Malott** — 10.57  (ANA, F, n=63, 34 gp)
+5. **Marcus Foligno** — 10.17  (MIN, F, n=38, 21 gp)
 
 ## Dump-ins / 60 (all) (`dump_ins_per_60`)
 1. **Samuel Helenius** — 9.7  (LAK, F, n=23, 15 gp)
 2. **Jacob Melanson** — 6.91  (SEA, F, n=23, 14 gp)
 3. **Marcus Foligno** — 6.43  (MIN, F, n=38, 21 gp)
 4. **Martin Pospisil** — 6.01  (CGY, F, n=77, 31 gp)
-5. **Judd Caulfield** — 5.91  (ANA, F, n=65, 33 gp)
+5. **Michael Carcone** — 5.89  (UTA, F, n=31, 14 gp)
 
 ## Controlled entries / 60 (all) (`controlled_entries_per_60`)
 1. **Dylan Larkin** — 9.86  (MTL, F, n=46, 20 gp)
@@ -30,14 +30,14 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 2. **Martin Pospisil** — 11.28  (CGY, F, n=77, 31 gp)
 3. **Samuel Helenius** — 11.15  (LAK, F, n=23, 15 gp)
 4. **Jacob Melanson** — 10.6  (SEA, F, n=23, 14 gp)
-5. **Jeff Malott** — 10.57  (ANA, F, n=63, 34 gp)
+5. **Marcus Foligno** — 10.17  (MIN, F, n=38, 21 gp)
 
 ## F · Dump-ins / 60 (`f_dump_ins_per_60`)
 1. **Samuel Helenius** — 9.7  (LAK, F, n=23, 15 gp)
 2. **Jacob Melanson** — 6.91  (SEA, F, n=23, 14 gp)
 3. **Marcus Foligno** — 6.43  (MIN, F, n=38, 21 gp)
 4. **Martin Pospisil** — 6.01  (CGY, F, n=77, 31 gp)
-5. **Judd Caulfield** — 5.91  (ANA, F, n=65, 33 gp)
+5. **Michael Carcone** — 5.89  (UTA, F, n=31, 14 gp)
 
 ## F · Ctrl entry % rank (`f_controlled_entry_pct_rank`)
 1. **Brandon Hagel** — 78.7  (TBL, F, n=52, 22 gp)
@@ -50,7 +50,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 1. **Victor Olofsson** — 35.1  (VGK, F, n=18, 21 gp)
 2. **Corey Perry** — 31.2  (LAK, F, n=18, 22 gp)
 3. **Egor Chinakhov** — 29.8  (PIT, F, n=27, 19 gp)
-4. **Noah Ostlund** — 29.2  (BUF, F, n=26, 23 gp)
+4. **Noah Ostlund** — 29.1  (BUF, F, n=26, 23 gp)
 5. **Seth Jarvis** — 29.1  (CAR, F, n=25, 21 gp)
 
 ## D · Exits / 60 (`d_exits_per_60`)
@@ -58,7 +58,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 2. **Matthew Schaefer** — 3.54  (NYI, D, n=51, 32 gp)
 3. **Haydn Fleury** — 2.8  (WPG, D, n=10, 15 gp)
 4. **Cole Hutson** — 2.64  (WSH, D, n=26, 30 gp)
-5. **Victor Hedman** — 2.52  (TBL, D, n=17, 24 gp)
+5. **Victor Hedman** — 2.57  (TBL, D, n=18, 25 gp)
 
 ## D · Controlled exits / 60 (`d_controlled_exits_per_60`)
 1. **Anton Silaev** — 4.76  (NJD, D, n=12, 9 gp)
@@ -75,32 +75,32 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **K'Andre Miller** — 1.37  (CAR, D, n=15, 31 gp)
 
 ## D · DZ→ctrl exit % rank (`d_dz_retrieval_to_controlled_exit_pct_rank`)
-1. **Rasmus Dahlin** — 33.7  (BUF, D, n=8, 29 gp)
+1. **Rasmus Dahlin** — 33.8  (BUF, D, n=8, 29 gp)
 2. **Sam Rinzel** — 30.4  (CHI, D, n=10, 33 gp)
 3. **Jamie Oleksiak** — 28.2  (VAN, D, n=8, 33 gp)
 4. **Matthew Schaefer** — 27.2  (NYI, D, n=16, 32 gp)
 5. **Lane Hutson** — 26.7  (MTL, D, n=9, 34 gp)
 
 ## D · Ctrl entry residual (`d_controlled_entry_pct_residual`)
-1. **Victor Hedman** — 22.9  (TBL, D, n=24, 24 gp)
-2. **Logan Stanley** — 21.4  (NYI, D, n=18, 29 gp)
-3. **J.J. Moser** — 21.2  (TBL, D, n=17, 31 gp)
+1. **Logan Stanley** — 21.4  (NYI, D, n=18, 29 gp)
+2. **J.J. Moser** — 21.2  (TBL, D, n=17, 32 gp)
+3. **Victor Hedman** — 19.3  (TBL, D, n=26, 25 gp)
 4. **K'Andre Miller** — 18.0  (CAR, D, n=34, 31 gp)
-5. **Adam Wilsby** — 17.9  (NSH, D, n=23, 33 gp)
+5. **Jamie Drysdale** — 17.9  (PHI, D, n=23, 34 gp)
 
 ## Controlled entry % (secondary, regressed n≥25) (`controlled_entry_pct_secondary`)
 1. **Roman Josi** — 80.0  (NSH, D, n=42, raw=90.5)
 2. **K'Andre Miller** — 78.9  (CAR, D, n=34, raw=91.2)
 3. **Brandon Hagel** — 78.7  (TBL, F, n=52, raw=86.5)
 4. **Dougie Hamilton** — 77.8  (NJD, D, n=40, raw=87.5)
-5. **Colton Parayko** — 77.5  (STL, D, n=39, raw=87.2)
+5. **Colton Parayko** — 77.8  (STL, D, n=40, raw=87.5)
 
 ## Team · Ctrl entry% lead−trail (`score_ctrl_delta`)
 1. **SJS** — 13.4  (36 gp)
 2. **VAN** — 10.5  (35 gp)
-3. **TBL** — 10.1  (31 gp)
-4. **BUF** — 9.5  (32 gp)
-5. **COL** — 9.4  (32 gp)
+3. **BUF** — 9.5  (32 gp)
+4. **COL** — 9.4  (32 gp)
+5. **TBL** — 9.4  (32 gp)
 
 ## Team · Dump recovery% lead−trail (`score_dump_delta`)
 1. **PIT** — 9.8  (33 gp)
