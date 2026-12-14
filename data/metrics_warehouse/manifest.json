@@ -1,50 +1,47 @@
 {
-  "updated_at": "2026-12-13T19:07:12",
+  "updated_at": "2026-12-14T02:39:13",
   "stores": {
-    "teams": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/teams_season.json",
-    "skaters_nhl_pbp": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/skaters_season.json",
-    "skaters_instat": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/skaters/instat_season_flat.json",
-    "skaters_fortynine": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/skaters/fortynine_nhl.json",
-    "teams_fortynine": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/teams/fortynine_nhl.json",
-    "fortynine_shots": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/fortynine/nhl_shots.json",
-    "fortynine_on_net": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/fortynine/nhl_on_net_shots.json",
-    "on_net_board": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/on_net/nhl_on_net_shots.json",
-    "on_net_instat_catalog": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/on_net/nhl_instat_net_catalog.json",
-    "goalies_lld": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/goalies_season.json",
-    "goalies_instat_league": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/goalies/instat_league.json",
-    "goalies_instat_aggs": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/goalies/instat_aggs.json",
-    "status_instat": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/status/instat.json",
-    "status_fortynine": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/status/fortynine.json",
-    "status_on_net": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/status/on_net.json",
-    "status_lld": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/status/lld_goalies.json"
+    "teams": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/teams_season.json",
+    "skaters_nhl_pbp": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/skaters_season.json",
+    "skaters_instat": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/skaters/instat_season_flat.json",
+    "skaters_fortynine": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/skaters/fortynine_nhl.json",
+    "teams_fortynine": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/teams/fortynine_nhl.json",
+    "fortynine_shots": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/fortynine/nhl_shots.json",
+    "fortynine_on_net": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/fortynine/nhl_on_net_shots.json",
+    "on_net_board": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/on_net/nhl_on_net_shots.json",
+    "on_net_instat_catalog": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/on_net/nhl_instat_net_catalog.json",
+    "goalies_lld": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/goalies_season.json",
+    "goalies_instat_league": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/goalies/instat_league.json",
+    "goalies_instat_aggs": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/goalies/instat_aggs.json",
+    "status_instat": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/status/instat.json",
+    "status_fortynine": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/status/fortynine.json",
+    "status_on_net": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/status/on_net.json",
+    "status_lld": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/status/lld_goalies.json"
   },
   "build": {
     "lld_goalies": {
       "ok": true,
-      "result": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/goalies/lld_season.json"
+      "result": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/goalies/lld_season.json"
     },
     "skater_pbp": {
       "ok": true,
-      "result": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/skaters/nhl_pbp_microstats.json"
+      "result": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/skaters/nhl_pbp_microstats.json"
     },
     "apgr_teams": {
       "ok": true,
-      "result": "/home/runner/work/nhl-goalie-hub/nhl-goalie-hub/metrics-warehouse/curated/teams/nhl_combined.json"
+      "result": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/teams/nhl_combined.json"
     },
     "instat": {
-      "skipped": true,
-      "disconnected": true,
-      "cached_skater_rows": 1316,
-      "cached_season_id": 38,
-      "cache_mtime": "2026-12-13T19:06:35"
+      "ok": true,
+      "result": "{'mirrored': {'instat-aggs.json': {'path': '/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/raw/instat/instat-aggs.json', 'mirrored': True}, 'instat-shots': {'path': '/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/data/instat-shots', 'files': 80, 'mirrored': False}, 'curated_goalies_instat_aggs': '/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/goalies/instat_aggs.json'}, 'live': {'skipped': True}}"
     },
     "fortynine_nhl": {
       "ok": true,
-      "result": "{'ok': True, 'teams': 32, 'skaters': 770, 'shots': 59935, 'games': 525, 'on_net': {'on_net_shots': 29335, 'with_true_net_impact_xy': 0, 'net_impact_fill_pct': 0.0, 'note': 'NHL live-shots expose netImpactX/Y but currently return null; NCAA 49ing fills them. Ice xy kept for all on-net outcomes.', 'by_team': {'BOS': {'on_net': 857, 'goals': 109, 'iron': 26, 'with_net_xy': 0, 'ice_xy': 857}, 'DET': {'on_net': 889, 'goals': 76, 'iron': 26, 'with_net_xy': 0, 'ice_xy': 889}, 'FLA': {'on_net': 938, 'goals': 104, 'iron': 35, 'with_net_xy': 0, 'ice_xy': 938}, 'MTL': {'on_net': 955, 'goals': 95, 'iron': 29, 'with_net_xy': 0, 'ice_xy': 954}, 'SEA': {'on_net': 756, 'goals': 99, 'iron': 26, 'with_net_xy': 0, 'ice_xy': 756}, 'DAL': {'on_net': 841, 'goals': 97, 'iron': 30, 'with_net_xy': 0, 'ice_xy': 841}, 'SJS': {'on_net': 1035, 'goals': 98, 'iron': 34, 'with_net_xy': 0, 'ice_xy': 1034}, 'NYI': {'on_net': 872, 'goals': 90, 'iron': 25, 'with_net_xy': 0, 'ice_xy': 872}, 'MIN': {'on_net': 1022, 'goals': 124, 'iron': 31, 'with_net_xy': 0, 'ice_xy': 1022}, 'LAK': {'on_net': 848, 'goals': 89, 'iron': 32, 'with_net_xy': 0, 'ice_xy': 848}, 'STL': {'on_net': 879, 'goals': 108, 'iron': 30, 'with_net_xy': 0, 'ice_xy': 879}, 'CHI': {'on_net': 787, 'goals': 83, 'iron': 34, 'with_net_xy': 0, 'ice_xy': 787}, 'BUF': {'on_net': 882, 'goals': 100, 'iron': 32, 'with_net_xy': 0, 'ice_xy': 882}, 'VAN': {'on_net': 808, 'goals': 91, 'iron': 25, 'with_net_xy': 0, 'ice_xy': 808}, 'ANA': {'on_net': 921, 'goals': 125, 'iron': 35, 'with_net_xy': 0, 'ice_xy': 921}, 'UTA': {'on_net': 1018, 'goals': 113, 'iron': 40, 'with_net_xy': 0, 'ice_xy': 1018}, 'VGK': {'on_net': 1007, 'goals': 117, 'iron': 31, 'with_net_xy': 0, 'ice_xy': 1007}, 'NSH': {'on_net': 914, 'goals': 106, 'iron': 33, 'with_net_xy': 0, 'ice_xy': 914}, 'CBJ': {'on_net': 800, 'goals': 77, 'iron': 16, 'with_net_xy': 0, 'ice_xy': 800}, 'CGY': {'on_net': 961, 'goals': 85, 'iron': 22, 'with_net_xy': 0, 'ice_xy': 961}, 'WSH': {'on_net': 884, 'goals': 112, 'iron': 22, 'with_net_xy': 0, 'ice_xy': 884}, 'NJD': {'on_net': 1086, 'goals': 138, 'iron': 32, 'with_net_xy': 0, 'ice_xy': 1086}, 'PIT': {'on_net': 945, 'goals': 96, 'iron': 40, 'with_net_xy': 0, 'ice_xy': 945}, 'PHI': {'on_net': 872, 'goals': 88, 'iron': 25, 'with_net_xy': 0, 'ice_xy': 872}, 'TBL': {'on_net': 905, 'goals': 95, 'iron': 27, 'with_net_xy': 0, 'ice_xy': 905}, 'OTT': {'on_net': 913, 'goals': 111, 'iron': 32, 'with_net_xy': 0, 'ice_xy': 912}, 'TOR': {'on_net': 929, 'goals': 98, 'iron': 35, 'with_net_xy': 0, 'ice_xy': 929}, 'CAR': {'on_net': 1092, 'goals': 126, 'iron': 39, 'with_net_xy': 0, 'ice_xy': 1092}, 'WPG': {'on_net': 948, 'goals': 108, 'iron': 28, 'with_net_xy': 0, 'ice_xy': 948}, 'COL': {'on_net': 1015, 'goals': 122, 'iron': 31, 'with_net_xy': 0, 'ice_xy': 1015}, 'NYR': {'on_net': 834, 'goals': 92, 'iron': 26, 'with_net_xy': 0, 'ice_xy': 834}, 'EDM': {'on_net': 922, 'goals': 127, 'iron': 43, 'with_net_xy': 0, 'ice_xy': 921}}}, 'on_net_board': {'error': \"No module named 'scipy'\"}, 'errors': []}"
+      "result": "{'ok': False, 'live_auth_ok': False}"
     },
     "on_net": {
-      "ok": false,
-      "error": "No module named 'scipy'"
+      "ok": true,
+      "result": "{'on_net_events': 29335, 'with_net_xy': 29331, 'net_xy_fill_pct': 100.0, 'real_net_xy': 3161, 'real_net_xy_pct': 10.8, 'by_source': {'fortynine_native_blend': 26170, 'instat_nx_ny': 3161}, 'mapped_games': 525, 'joined_instat': 3161, 'joined_49ing_netImpact': 0, 'filled_model': 26170, 'fill_config': {'native_k': 40, 'native_power': 1.5, 'native_spatial_w': 0.2, 'player_hands': 787, 'holdout': 'holdout_instat_joins_v1'}, 'instat_catalog_shots': 14288, 'instat_catalog_games': 61}"
     }
   }
 }
