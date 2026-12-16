@@ -131,6 +131,21 @@ jobs:
         path: nhl-goalie-hub
         token: ${{ secrets.GH_PAT || secrets.GOALIE_HUB_SYNC_TOKEN || github.token }}
         fetch-depth: 1
+
+    - name: Sync X cookie secrets to NHL Goalie Hub
+      if: steps.check_date.outputs.should_run == 'true'
+      env:
+        GH_TOKEN: ${{ secrets.GH_PAT }}
+        X_AUTH_TOKEN: ${{ secrets.X_AUTH_TOKEN }}
+        X_CT0: ${{ secrets.X_CT0 }}
+      run: |
+        if [ -n "$GH_TOKEN" ] && [ -n "$X_AUTH_TOKEN" ] && [ -n "$X_CT0" ]; then
+          printf '%s' "$X_AUTH_TOKEN" | gh secret set X_AUTH_TOKEN --repo emilyfehr99/nhl-goalie-hub
+          printf '%s' "$X_CT0" | gh secret set X_CT0 --repo emilyfehr99/nhl-goalie-hub
+          echo "Synced X cookie secrets to nhl-goalie-hub."
+        else
+          echo "Goalie cards will post from this job. nhl-goalie-hub still needs X_AUTH_TOKEN."
+        fi
     
     - name: Set up Python
       if: steps.check_date.outputs.should_run == 'true'

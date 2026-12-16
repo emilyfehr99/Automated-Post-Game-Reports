@@ -603,7 +603,7 @@ class GitHubActionsRunner:
                 if tool_script.exists():
                     print(f"🛡️ Goalie card backfill via {candidate.name}...")
                     subprocess.run(
-                        [sys.executable, str(tool_script), "--days", "4", "--max-posts", "4"],
+                        [sys.executable, str(tool_script), "--days", "4", "--max-posts", "12"],
                         cwd=str(candidate),
                         check=False,
                         timeout=900,
@@ -1013,6 +1013,9 @@ class GitHubActionsRunner:
                 print(f"\n⏸️  Skipping run: {skip_reason}")
                 return
         
+        # Goalie cards are retried even when the team report was already posted.
+        self.backfill_goalie_cards()
+
         # Get games from today
         games = self.get_todays_games()
         print(f"\n🔍 Found {len(games)} games from today")
