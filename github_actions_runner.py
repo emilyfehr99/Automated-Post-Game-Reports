@@ -88,17 +88,31 @@ class GitHubActionsRunner:
             import traceback
             traceback.print_exc()
     
+    def _load_posted_tweets(self):
+        """Load the tweet ledger. Never return an empty dict over an unreadable file."""
+        if not self.posted_tweets_file.exists():
+            return {}
+        raw = self.posted_tweets_file.read_text()
+        if "<<<<<<<" in raw or ">>>>>>>" in raw:
+            raw = "\n".join(
+                line for line in raw.splitlines()
+                if not line.startswith("<<<<<<<")
+                and not line.startswith("=======")
+                and not line.startswith(">>>>>>>")
+            )
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError as e:
+            print(f"❌ posted_tweets.json is unreadable ({e}); refusing to overwrite it.")
+            return None
+        return data if isinstance(data, dict) else {}
+
     def save_tweet_id(self, game_id, tweet_id, description):
         """Save Tweet ID for later reposting"""
         try:
-            # Load existing
-            data = {}
-            if self.posted_tweets_file.exists():
-                with open(self.posted_tweets_file, 'r') as f:
-                    try:
-                        data = json.load(f)
-                    except json.JSONDecodeError:
-                        pass
+            data = self._load_posted_tweets()
+            if data is None:
+                return
             
             # Get today's date (Central)
             central_tz = pytz.timezone('US/Central')
@@ -175,13 +189,9 @@ class GitHubActionsRunner:
     def save_discord_post(self, game_id: str, description: str) -> None:
         """Record that we posted this game's report to Discord (for dedupe)."""
         try:
-            data = {}
-            if self.posted_tweets_file.exists():
-                with open(self.posted_tweets_file, "r") as f:
-                    try:
-                        data = json.load(f)
-                    except json.JSONDecodeError:
-                        data = {}
+            data = self._load_posted_tweets()
+            if data is None:
+                return
 
             central_tz = pytz.timezone("US/Central")
             today = datetime.now(central_tz).strftime("%Y-%m-%d")
@@ -581,6 +591,29 @@ class GitHubActionsRunner:
 
         return True
 
+    def backfill_goalie_cards(self):
+        """Post any recent final whose goalie card never made it to X."""
+        try:
+            for candidate in [
+                Path(__file__).resolve().parent / "nhl-goalie-hub",
+                Path(__file__).resolve().parent.parent / "nhl-goalie-hub",
+                Path("nhl-goalie-hub"),
+            ]:
+                tool_script = candidate / "tools" / "auto_post_instat_goalie_cards.py"
+                if tool_script.exists():
+                    print(f"🛡️ Goalie card backfill via {candidate.name}...")
+                    subprocess.run(
+                        [sys.executable, str(tool_script), "--days", "4", "--max-posts", "4"],
+                        cwd=str(candidate),
+                        check=False,
+                        timeout=900,
+                    )
+                    return
+        except subprocess.TimeoutExpired:
+            print("⚠️ Goalie card backfill timed out (900s); next pass will continue.")
+        except Exception as e:
+            print(f"⚠️ Goalie card backfill note: {e}")
+
     def trigger_goalie_cards(self, game_id):
         """Triggers goalie card generation and posting for this completed game."""
         try:
@@ -592,7 +625,7 @@ class GitHubActionsRunner:
                 tool_script = candidate / "tools" / "auto_post_instat_goalie_cards.py"
                 if tool_script.exists():
                     print(f"🛡️ Triggering Goalie Cards for Game {game_id} via {candidate.name}...")
-                    subprocess.run([sys.executable, str(tool_script), "--game", str(game_id)], cwd=str(candidate), check=False, timeout=180)
+                    subprocess.run([sys.executable, str(tool_script), "--game", str(game_id)], cwd=str(candidate), check=False, timeout=600)
                     return
         except subprocess.TimeoutExpired:
             print(f"⚠️ Goalie card trigger timed out (180s) for game {game_id}")
@@ -1231,6 +1264,13 @@ class GitHubActionsRunner:
                 if stats_file.exists():
                     subprocess.run(["git", "add", "-f", str(stats_file)], check=False)
             
+            for tracked in files_to_add:
+                path = Path(tracked)
+                if path.exists() and ("<<<<<<<" in path.read_text(errors="ignore") or ">>>>>>>" in path.read_text(errors="ignore")):
+                    print(f"❌ {tracked} contains merge conflict markers; not committing it.")
+                    subprocess.run(["git", "reset", "HEAD", "--", tracked], check=False)
+                    return
+
             diff_res = subprocess.run(["git", "diff", "--staged", "--quiet"])
             if diff_res.returncode != 0:
                 print(f"📝 Committing tracking updates: {message}")
@@ -1244,7 +1284,8 @@ class GitHubActionsRunner:
                     rebase_res = subprocess.run(["git", "pull", "--rebase", "-X", "theirs", "--autostash", "origin", "main"], check=False)
                     if rebase_res.returncode != 0:
                         subprocess.run(["git", "rebase", "--abort"], check=False)
-                        subprocess.run(["git", "pull", "origin", "main"], check=False)
+                        print("❌ Rebase failed. Leaving posted_tweets.json untouched instead of merging conflict markers.")
+                        return
                     time.sleep(2 * attempt)
         except Exception as e:
             print(f"⚠️ Warning during git commit/push: {e}")
@@ -1317,6 +1358,10 @@ class GitHubActionsRunner:
                     # Unrecognized state (e.g. intermission / delay) for an unprocessed game:
                     # treat as active to prevent premature monitor shutdown.
                     live_count += 1
+
+            # Goalie cards retry here. The per-game trigger is one-shot and used to
+            # drop the card when PBP lagged or the render timed out.
+            self.backfill_goalie_cards()
 
             # Process newly completed games immediately
             if newly_completed:
