@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-16T23:05:18",
+  "updated_at": "2026-12-17T11:00:06",
   "real_data_only": true,
-  "skater_count": 901,
+  "skater_count": 902,
   "team_count": 32,
   "position_model": {
     "F": {
-      "intercept": 0.8052413936233487,
+      "intercept": 0.8049413299697543,
       "team_dump_share_coef": -0.6,
       "pos_mean_ctrl_pct": 59.1,
       "pos_mean_entries_per_60": 5.49,
       "n": 414
     },
     "D": {
-      "intercept": 0.7906452581638859,
-      "team_dump_share_coef": -0.16384194929584348,
-      "pos_mean_ctrl_pct": 73.3,
+      "intercept": 0.7852766648168854,
+      "team_dump_share_coef": -0.14628166733486944,
+      "pos_mean_ctrl_pct": 73.4,
       "pos_mean_entries_per_60": 2.6,
       "n": 176
     },
@@ -62,12 +62,12 @@
         },
         {
           "rank": 5,
-          "value": 10.15,
-          "label": "Jeff Malott",
-          "team": "ANA",
+          "value": 10.14,
+          "label": "Michael Carcone",
+          "team": "UTA",
           "pos": "F",
-          "n": 63,
-          "gp": 34
+          "n": 31,
+          "gp": 14
         }
       ]
     },
@@ -157,8 +157,8 @@
           "label": "Max Sasson",
           "team": "NYR",
           "pos": "F",
-          "n": 44,
-          "gp": 35
+          "n": 45,
+          "gp": 36
         },
         {
           "rank": 5,
@@ -212,12 +212,12 @@
         },
         {
           "rank": 5,
-          "value": 10.15,
-          "label": "Jeff Malott",
-          "team": "ANA",
+          "value": 10.14,
+          "label": "Michael Carcone",
+          "team": "UTA",
           "pos": "F",
-          "n": 63,
-          "gp": 34
+          "n": 31,
+          "gp": 14
         }
       ]
     },
@@ -326,7 +326,7 @@
       "top": [
         {
           "rank": 1,
-          "value": 35.2,
+          "value": 35.0,
           "label": "Victor Olofsson",
           "team": "VGK",
           "pos": "F",
@@ -353,7 +353,7 @@
         },
         {
           "rank": 4,
-          "value": 29.3,
+          "value": 29.4,
           "label": "Noah Ostlund",
           "team": "BUF",
           "pos": "F",
@@ -385,12 +385,12 @@
         },
         {
           "rank": 2,
-          "value": 3.5,
+          "value": 3.46,
           "label": "Matthew Schaefer",
           "team": "NYI",
           "pos": "D",
-          "n": 52,
-          "gp": 33
+          "n": 53,
+          "gp": 34
         },
         {
           "rank": 3,
@@ -444,12 +444,12 @@
         },
         {
           "rank": 3,
-          "value": 2.76,
+          "value": 2.74,
           "label": "Matthew Schaefer",
           "team": "NYI",
           "pos": "D",
-          "n": 52,
-          "gp": 33
+          "n": 53,
+          "gp": 34
         },
         {
           "rank": 4,
@@ -503,21 +503,21 @@
         },
         {
           "rank": 4,
-          "value": 1.35,
-          "label": "Sam Dickinson",
-          "team": "SJS",
-          "pos": "D",
-          "n": 14,
-          "gp": 33
-        },
-        {
-          "rank": 5,
           "value": 1.33,
           "label": "K'Andre Miller",
           "team": "CAR",
           "pos": "D",
           "n": 15,
           "gp": 32
+        },
+        {
+          "rank": 5,
+          "value": 1.3,
+          "label": "Sam Dickinson",
+          "team": "SJS",
+          "pos": "D",
+          "n": 14,
+          "gp": 34
         }
       ]
     },
@@ -526,7 +526,7 @@
       "top": [
         {
           "rank": 1,
-          "value": 32.0,
+          "value": 32.1,
           "label": "Rasmus Dahlin",
           "team": "BUF",
           "pos": "D",
@@ -535,7 +535,7 @@
         },
         {
           "rank": 2,
-          "value": 30.4,
+          "value": 30.5,
           "label": "Sam Rinzel",
           "team": "CHI",
           "pos": "D",
@@ -544,7 +544,7 @@
         },
         {
           "rank": 3,
-          "value": 28.9,
+          "value": 29.0,
           "label": "Philip Broberg",
           "team": "STL",
           "pos": "D",
@@ -553,16 +553,16 @@
         },
         {
           "rank": 4,
-          "value": 28.2,
+          "value": 28.3,
           "label": "Jamie Oleksiak",
           "team": "VAN",
           "pos": "D",
           "n": 8,
-          "gp": 34
+          "gp": 35
         },
         {
           "rank": 5,
-          "value": 26.7,
+          "value": 26.8,
           "label": "Lane Hutson",
           "team": "MTL",
           "pos": "D",
@@ -576,7 +576,7 @@
       "top": [
         {
           "rank": 1,
-          "value": 21.6,
+          "value": 21.5,
           "label": "J.J. Moser",
           "team": "TBL",
           "pos": "D",
@@ -585,7 +585,7 @@
         },
         {
           "rank": 2,
-          "value": 18.0,
+          "value": 17.9,
           "label": "Adam Wilsby",
           "team": "NSH",
           "pos": "D",
@@ -594,7 +594,7 @@
         },
         {
           "rank": 3,
-          "value": 18.0,
+          "value": 17.9,
           "label": "K'Andre Miller",
           "team": "CAR",
           "pos": "D",
@@ -603,16 +603,16 @@
         },
         {
           "rank": 4,
-          "value": 17.8,
+          "value": 17.7,
           "label": "Jamie Drysdale",
           "team": "PHI",
           "pos": "D",
           "n": 23,
-          "gp": 35
+          "gp": 36
         },
         {
           "rank": 5,
-          "value": 17.6,
+          "value": 17.5,
           "label": "Roman Josi",
           "team": "NSH",
           "pos": "D",
@@ -676,21 +676,21 @@
       "top": [
         {
           "rank": 1,
-          "value": 12.6,
+          "value": 12.4,
           "label": "SJS",
-          "gp": 37
+          "gp": 38
         },
         {
           "rank": 2,
           "value": 10.5,
-          "label": "VAN",
-          "gp": 36
+          "label": "COL",
+          "gp": 34
         },
         {
           "rank": 3,
-          "value": 10.5,
-          "label": "COL",
-          "gp": 33
+          "value": 10.4,
+          "label": "VAN",
+          "gp": 37
         },
         {
           "rank": 4,
@@ -758,20 +758,20 @@
         },
         {
           "rank": 3,
-          "value": 0.73,
-          "label": "COL",
-          "gp": 33
+          "value": 0.54,
+          "label": "VAN",
+          "gp": 37
         },
         {
           "rank": 4,
-          "value": 0.51,
-          "label": "ANA",
-          "gp": 35
+          "value": 0.53,
+          "label": "COL",
+          "gp": 34
         },
         {
           "rank": 5,
-          "value": 0.47,
-          "label": "VAN",
+          "value": 0.53,
+          "label": "ANA",
           "gp": 36
         }
       ]
@@ -781,27 +781,27 @@
       "top": [
         {
           "rank": 1,
-          "value": 0.61,
-          "label": "COL",
-          "gp": 33
-        },
-        {
-          "rank": 2,
           "value": 0.23,
           "label": "EDM",
           "gp": 36
         },
         {
-          "rank": 3,
+          "rank": 2,
           "value": 0.17,
           "label": "UTA",
           "gp": 36
         },
         {
+          "rank": 3,
+          "value": 0.15,
+          "label": "COL",
+          "gp": 34
+        },
+        {
           "rank": 4,
-          "value": 0.05,
+          "value": 0.0,
           "label": "SJS",
-          "gp": 37
+          "gp": 38
         },
         {
           "rank": 5,
@@ -869,9 +869,9 @@
         },
         {
           "rank": 4,
-          "value": 1.97,
+          "value": 1.94,
           "label": "NYI",
-          "gp": 33
+          "gp": 34
         },
         {
           "rank": 5,
@@ -980,39 +980,39 @@
         },
         {
           "rank": 2,
-          "value": 3.269,
+          "value": 3.272,
           "label": "Alex Nedeljkovic",
           "team": "SJS",
           "gp": 14,
           "rebControl": 0.8837,
-          "slot_ag": 28.11
+          "slot_ag": 28.13
         },
         {
           "rank": 3,
-          "value": 3.123,
+          "value": 3.129,
           "label": "Igor Shesterkin",
           "team": "NYR",
           "gp": 5,
           "rebControl": 0.8716,
-          "slot_ag": 24.32
+          "slot_ag": 24.37
         },
         {
           "rank": 4,
-          "value": 3.098,
-          "label": "Yaroslav Askarov",
-          "team": "SJS",
-          "gp": 25,
-          "rebControl": 0.8898,
-          "slot_ag": 28.11
+          "value": 3.024,
+          "label": "Semyon Varlamov",
+          "team": "NYI",
+          "gp": 12,
+          "rebControl": 0.8833,
+          "slot_ag": 25.91
         },
         {
           "rank": 5,
-          "value": 3.041,
-          "label": "Semyon Varlamov",
-          "team": "NYI",
-          "gp": 11,
-          "rebControl": 0.8811,
-          "slot_ag": 25.58
+          "value": 2.959,
+          "label": "Yaroslav Askarov",
+          "team": "SJS",
+          "gp": 25,
+          "rebControl": 0.8948,
+          "slot_ag": 28.13
         }
       ]
     },
@@ -1021,12 +1021,12 @@
       "top": [
         {
           "rank": 1,
-          "value": 0.869,
+          "value": 0.806,
           "label": "Ilya Nabokov",
           "team": "COL",
-          "gp": 3,
-          "rebControl": 0.9595,
-          "slot_ag": 21.45
+          "gp": 4,
+          "rebControl": 0.9623,
+          "slot_ag": 21.38
         },
         {
           "rank": 2,
