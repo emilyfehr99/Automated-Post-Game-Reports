@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:35:23",
+  "updated_at": "2026-12-18T20:33:45",
   "real_data_only": true,
   "skater_count": 903,
   "team_count": 32,
@@ -971,15 +971,6 @@
       "top": [
         {
           "rank": 1,
-          "value": 3.828,
-          "label": "Nikke Kokko",
-          "team": "SEA",
-          "gp": 4,
-          "rebControl": 0.8571,
-          "slot_ag": 26.79
-        },
-        {
-          "rank": 2,
           "value": 3.272,
           "label": "Alex Nedeljkovic",
           "team": "SJS",
@@ -988,7 +979,7 @@
           "slot_ag": 28.13
         },
         {
-          "rank": 3,
+          "rank": 2,
           "value": 3.129,
           "label": "Igor Shesterkin",
           "team": "NYR",
@@ -997,7 +988,7 @@
           "slot_ag": 24.37
         },
         {
-          "rank": 4,
+          "rank": 3,
           "value": 3.024,
           "label": "Semyon Varlamov",
           "team": "NYI",
@@ -1006,13 +997,22 @@
           "slot_ag": 25.91
         },
         {
-          "rank": 5,
+          "rank": 4,
           "value": 2.959,
           "label": "Yaroslav Askarov",
           "team": "SJS",
-          "gp": 25,
+          "gp": 26,
           "rebControl": 0.8948,
           "slot_ag": 28.13
+        },
+        {
+          "rank": 5,
+          "value": 2.639,
+          "label": "Jordan Binnington",
+          "team": "STL",
+          "gp": 11,
+          "rebControl": 0.8885,
+          "slot_ag": 23.67
         }
       ]
     },
@@ -1030,21 +1030,21 @@
         },
         {
           "rank": 2,
-          "value": 1.098,
-          "label": "Casey DeSmith",
-          "team": "DAL",
-          "gp": 8,
-          "rebControl": 0.9464,
-          "slot_ag": 20.48
-        },
-        {
-          "rank": 3,
           "value": 1.155,
           "label": "Filip Gustavsson",
           "team": "MIN",
           "gp": 4,
           "rebControl": 0.9452,
           "slot_ag": 21.08
+        },
+        {
+          "rank": 3,
+          "value": 1.268,
+          "label": "Casey DeSmith",
+          "team": "DAL",
+          "gp": 9,
+          "rebControl": 0.9381,
+          "slot_ag": 20.48
         },
         {
           "rank": 4,
@@ -1057,12 +1057,12 @@
         },
         {
           "rank": 5,
-          "value": 1.384,
-          "label": "Connor Hellebuyck",
-          "team": "NJD",
-          "gp": 18,
+          "value": 1.426,
+          "label": "Andrei Vasilevskiy",
+          "team": "TBL",
+          "gp": 25,
           "rebControl": 0.933,
-          "slot_ag": 20.66
+          "slot_ag": 21.29
         }
       ]
     }

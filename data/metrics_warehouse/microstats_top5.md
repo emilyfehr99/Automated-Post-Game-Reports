@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-12-18T10:35:23 · real_data_only · 903 skaters · 32 teams
+Generated 2026-12-18T20:33:45 · real_data_only · 903 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -145,16 +145,16 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **EDM: Nugent-Hopkins-Draisaitl-Kapanen-McDavid-Bouchard** — 4.6  (EDM, n=87, 15 gp)
 
 ## Goalie · rebound-diet × opp slot pressure (higher=worse) (`goalie_rebound_diet_x_slot`)
-1. **Nikke Kokko** — 3.828  (SEA, 4 gp, rebCtrl=0.8571)
-2. **Alex Nedeljkovic** — 3.272  (SJS, 14 gp, rebCtrl=0.8837)
-3. **Igor Shesterkin** — 3.129  (NYR, 5 gp, rebCtrl=0.8716)
-4. **Semyon Varlamov** — 3.024  (NYI, 12 gp, rebCtrl=0.8833)
-5. **Yaroslav Askarov** — 2.959  (SJS, 25 gp, rebCtrl=0.8948)
+1. **Alex Nedeljkovic** — 3.272  (SJS, 14 gp, rebCtrl=0.8837)
+2. **Igor Shesterkin** — 3.129  (NYR, 5 gp, rebCtrl=0.8716)
+3. **Semyon Varlamov** — 3.024  (NYI, 12 gp, rebCtrl=0.8833)
+4. **Yaroslav Askarov** — 2.959  (SJS, 26 gp, rebCtrl=0.8948)
+5. **Jordan Binnington** — 2.639  (STL, 11 gp, rebCtrl=0.8885)
 
 ## Goalie · best rebound diet × slot (lower=better) (`goalie_rebound_diet_best`)
 1. **Ilya Nabokov** — 0.806  (COL, 4 gp, rebCtrl=0.9623)
-2. **Casey DeSmith** — 1.098  (DAL, 8 gp, rebCtrl=0.9464)
-3. **Filip Gustavsson** — 1.155  (MIN, 4 gp, rebCtrl=0.9452)
+2. **Filip Gustavsson** — 1.155  (MIN, 4 gp, rebCtrl=0.9452)
+3. **Casey DeSmith** — 1.268  (DAL, 9 gp, rebCtrl=0.9381)
 4. **Justus Annunen** — 1.315  (NSH, 10 gp, rebCtrl=0.9471)
-5. **Connor Hellebuyck** — 1.384  (NJD, 18 gp, rebCtrl=0.933)
+5. **Andrei Vasilevskiy** — 1.426  (TBL, 25 gp, rebCtrl=0.933)
 
