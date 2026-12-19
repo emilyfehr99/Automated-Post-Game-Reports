@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-19T10:04:43",
+  "updated_at": "2026-12-19T19:52:07",
   "real_data_only": true,
-  "skater_count": 905,
+  "skater_count": 906,
   "team_count": 32,
   "position_model": {
     "F": {
-      "intercept": 0.8056189519620738,
+      "intercept": 0.805576195675995,
       "team_dump_share_coef": -0.6,
       "pos_mean_ctrl_pct": 59.2,
-      "pos_mean_entries_per_60": 5.5,
+      "pos_mean_entries_per_60": 5.51,
       "n": 416
     },
     "D": {
-      "intercept": 0.7409861944360441,
-      "team_dump_share_coef": -0.032069378158551355,
+      "intercept": 0.7529147479637207,
+      "team_dump_share_coef": -0.06352665595869576,
       "pos_mean_ctrl_pct": 73.2,
-      "pos_mean_entries_per_60": 2.59,
-      "n": 177
+      "pos_mean_entries_per_60": 2.6,
+      "n": 178
     },
     "formula": "E[ctrl_pct] = a_pos + b_pos * team_dump_share  (not player dump_share)"
   },
@@ -312,7 +312,7 @@
         },
         {
           "rank": 5,
-          "value": 76.1,
+          "value": 76.2,
           "label": "Egor Chinakhov",
           "team": "PIT",
           "pos": "F",
@@ -381,7 +381,7 @@
           "team": "NJD",
           "pos": "D",
           "n": 13,
-          "gp": 11
+          "gp": 12
         },
         {
           "rank": 2,
@@ -431,10 +431,19 @@
           "team": "NJD",
           "pos": "D",
           "n": 13,
-          "gp": 11
+          "gp": 12
         },
         {
           "rank": 2,
+          "value": 2.9,
+          "label": "Jonathan Aspirot",
+          "team": "BOS",
+          "pos": "D",
+          "n": 9,
+          "gp": 11
+        },
+        {
+          "rank": 3,
           "value": 2.66,
           "label": "Matthew Schaefer",
           "team": "NYI",
@@ -443,22 +452,13 @@
           "gp": 35
         },
         {
-          "rank": 3,
+          "rank": 4,
           "value": 2.62,
           "label": "Eric Pohlkamp",
           "team": "SJS",
           "pos": "D",
           "n": 8,
           "gp": 11
-        },
-        {
-          "rank": 4,
-          "value": 2.57,
-          "label": "Jonathan Aspirot",
-          "team": "BOS",
-          "pos": "D",
-          "n": 8,
-          "gp": 10
         },
         {
           "rank": 5,
@@ -490,7 +490,7 @@
           "team": "NJD",
           "pos": "D",
           "n": 7,
-          "gp": 11
+          "gp": 12
         },
         {
           "rank": 3,
@@ -499,7 +499,7 @@
           "team": "NJD",
           "pos": "D",
           "n": 21,
-          "gp": 35
+          "gp": 36
         },
         {
           "rank": 4,
@@ -576,7 +576,7 @@
       "top": [
         {
           "rank": 1,
-          "value": 18.7,
+          "value": 18.6,
           "label": "Adam Wilsby",
           "team": "NSH",
           "pos": "D",
@@ -585,7 +585,7 @@
         },
         {
           "rank": 2,
-          "value": 18.5,
+          "value": 18.4,
           "label": "K'Andre Miller",
           "team": "CAR",
           "pos": "D",
@@ -594,7 +594,7 @@
         },
         {
           "rank": 3,
-          "value": 18.3,
+          "value": 18.2,
           "label": "Roman Josi",
           "team": "NSH",
           "pos": "D",
@@ -654,20 +654,20 @@
         {
           "rank": 4,
           "value": 78.5,
-          "label": "Colton Parayko",
-          "team": "STL",
+          "label": "Dougie Hamilton",
+          "team": "NJD",
           "pos": "D",
           "n": 42,
           "raw": 88.1
         },
         {
           "rank": 5,
-          "value": 78.2,
-          "label": "Dougie Hamilton",
-          "team": "NJD",
+          "value": 78.5,
+          "label": "Colton Parayko",
+          "team": "STL",
           "pos": "D",
-          "n": 41,
-          "raw": 87.8
+          "n": 42,
+          "raw": 88.1
         }
       ]
     },
@@ -857,9 +857,9 @@
         },
         {
           "rank": 2,
-          "value": 2.09,
+          "value": 2.14,
           "label": "NJD",
-          "gp": 35
+          "gp": 36
         },
         {
           "rank": 3,

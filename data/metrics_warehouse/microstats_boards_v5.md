@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-12-19T10:04:43 · real_data_only · 905 skaters · 32 teams
+Generated 2026-12-19T19:52:07 · real_data_only · 906 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -44,7 +44,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 2. **Lucas Raymond** — 77.8  (DET, F, n=49, 35 gp)
 3. **Matvei Gridin** — 76.6  (CGY, F, n=45, 36 gp)
 4. **Viktor Arvidsson** — 76.5  (DET, F, n=49, 35 gp)
-5. **Egor Chinakhov** — 76.1  (PIT, F, n=27, 19 gp)
+5. **Egor Chinakhov** — 76.2  (PIT, F, n=27, 19 gp)
 
 ## F · Ctrl entry residual (`f_controlled_entry_pct_residual`)
 1. **Victor Olofsson** — 34.9  (VGK, F, n=18, 21 gp)
@@ -54,23 +54,23 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **Brandon Hagel** — 29.0  (TBL, F, n=52, 22 gp)
 
 ## D · Exits / 60 (`d_exits_per_60`)
-1. **Anton Silaev** — 4.52  (NJD, D, n=13, 11 gp)
+1. **Anton Silaev** — 4.52  (NJD, D, n=13, 12 gp)
 2. **Matthew Schaefer** — 3.35  (NYI, D, n=53, 35 gp)
 3. **Andreas Englund** — 2.66  (CGY, D, n=15, 25 gp)
 4. **Haydn Fleury** — 2.64  (WPG, D, n=10, 16 gp)
 5. **Cole Hutson** — 2.55  (WSH, D, n=27, 32 gp)
 
 ## D · Controlled exits / 60 (`d_controlled_exits_per_60`)
-1. **Anton Silaev** — 4.18  (NJD, D, n=13, 11 gp)
-2. **Matthew Schaefer** — 2.66  (NYI, D, n=53, 35 gp)
-3. **Eric Pohlkamp** — 2.62  (SJS, D, n=8, 11 gp)
-4. **Jonathan Aspirot** — 2.57  (BOS, D, n=8, 10 gp)
+1. **Anton Silaev** — 4.18  (NJD, D, n=13, 12 gp)
+2. **Jonathan Aspirot** — 2.9  (BOS, D, n=9, 11 gp)
+3. **Matthew Schaefer** — 2.66  (NYI, D, n=53, 35 gp)
+4. **Eric Pohlkamp** — 2.62  (SJS, D, n=8, 11 gp)
 5. **Andreas Englund** — 2.49  (CGY, D, n=15, 25 gp)
 
 ## D · DZ recoveries / 60 (`d_dz_recoveries_per_60`)
 1. **Artem Duda** — 2.46  (UTA, D, n=6, 9 gp)
-2. **Anton Silaev** — 2.44  (NJD, D, n=7, 11 gp)
-3. **Luke Hughes** — 1.46  (NJD, D, n=21, 35 gp)
+2. **Anton Silaev** — 2.44  (NJD, D, n=7, 12 gp)
+3. **Luke Hughes** — 1.46  (NJD, D, n=21, 36 gp)
 4. **K'Andre Miller** — 1.33  (CAR, D, n=16, 34 gp)
 5. **Sam Dickinson** — 1.3  (SJS, D, n=14, 34 gp)
 
@@ -82,9 +82,9 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **Philip Broberg** — 27.6  (STL, D, n=12, 36 gp)
 
 ## D · Ctrl entry residual (`d_controlled_entry_pct_residual`)
-1. **Adam Wilsby** — 18.7  (NSH, D, n=24, 35 gp)
-2. **K'Andre Miller** — 18.5  (CAR, D, n=35, 34 gp)
-3. **Roman Josi** — 18.3  (NSH, D, n=46, 35 gp)
+1. **Adam Wilsby** — 18.6  (NSH, D, n=24, 35 gp)
+2. **K'Andre Miller** — 18.4  (CAR, D, n=35, 34 gp)
+3. **Roman Josi** — 18.2  (NSH, D, n=46, 35 gp)
 4. **Ivan Provorov** — 17.5  (CBJ, D, n=21, 22 gp)
 5. **Esa Lindell** — 17.1  (DAL, D, n=20, 28 gp)
 
@@ -92,8 +92,8 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 1. **Roman Josi** — 81.1  (NSH, D, n=46, raw=91.3)
 2. **K'Andre Miller** — 79.3  (CAR, D, n=35, raw=91.4)
 3. **Brandon Hagel** — 78.7  (TBL, F, n=52, raw=86.5)
-4. **Colton Parayko** — 78.5  (STL, D, n=42, raw=88.1)
-5. **Dougie Hamilton** — 78.2  (NJD, D, n=41, raw=87.8)
+4. **Dougie Hamilton** — 78.5  (NJD, D, n=42, raw=88.1)
+5. **Colton Parayko** — 78.5  (STL, D, n=42, raw=88.1)
 
 ## Team · Ctrl entry% lead−trail (`score_ctrl_delta`)
 1. **SJS** — 12.4  (38 gp)
@@ -132,7 +132,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 
 ## Team · Rush chains / game (`rush_chains_pg`)
 1. **CAR** — 2.43  (35 gp)
-2. **NJD** — 2.09  (35 gp)
+2. **NJD** — 2.14  (36 gp)
 3. **CBJ** — 1.97  (33 gp)
 4. **LAK** — 1.91  (32 gp)
 5. **NYI** — 1.91  (35 gp)
