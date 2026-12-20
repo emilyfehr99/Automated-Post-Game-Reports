@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-12-20T10:10:52 · real_data_only · 906 skaters · 32 teams
+Generated 2026-12-20T20:07:20 · real_data_only · 906 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -47,11 +47,11 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **Egor Chinakhov** — 76.2  (PIT, F, n=27, 19 gp)
 
 ## F · Ctrl entry residual (`f_controlled_entry_pct_residual`)
-1. **Victor Olofsson** — 34.8  (VGK, F, n=18, 21 gp)
-2. **Corey Perry** — 31.1  (LAK, F, n=18, 23 gp)
-3. **Noah Ostlund** — 29.3  (BUF, F, n=26, 23 gp)
+1. **Victor Olofsson** — 34.7  (VGK, F, n=18, 21 gp)
+2. **Corey Perry** — 31.0  (LAK, F, n=18, 23 gp)
+3. **Noah Ostlund** — 29.2  (BUF, F, n=26, 23 gp)
 4. **Egor Chinakhov** — 29.1  (PIT, F, n=27, 19 gp)
-5. **Brandon Hagel** — 28.7  (TBL, F, n=52, 22 gp)
+5. **Brandon Hagel** — 28.6  (TBL, F, n=52, 22 gp)
 
 ## D · Exits / 60 (`d_exits_per_60`)
 1. **Anton Silaev** — 4.14  (NJD, D, n=13, 12 gp)
@@ -76,16 +76,16 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 
 ## D · DZ→ctrl exit % rank (`d_dz_retrieval_to_controlled_exit_pct_rank`)
 1. **Rasmus Dahlin** — 32.0  (BUF, D, n=9, 32 gp)
-2. **Sam Rinzel** — 30.4  (CHI, D, n=10, 34 gp)
+2. **Sam Rinzel** — 30.4  (CHI, D, n=10, 35 gp)
 3. **Jamie Oleksiak** — 28.2  (VAN, D, n=8, 36 gp)
 4. **Jamie Drysdale** — 28.2  (PHI, D, n=8, 37 gp)
 5. **Philip Broberg** — 27.6  (STL, D, n=12, 37 gp)
 
 ## D · Ctrl entry residual (`d_controlled_entry_pct_residual`)
 1. **Adam Wilsby** — 18.7  (NSH, D, n=24, 35 gp)
-2. **K'Andre Miller** — 18.6  (CAR, D, n=35, 34 gp)
+2. **K'Andre Miller** — 18.5  (CAR, D, n=35, 34 gp)
 3. **Roman Josi** — 18.3  (NSH, D, n=46, 35 gp)
-4. **Esa Lindell** — 17.8  (DAL, D, n=21, 29 gp)
+4. **Esa Lindell** — 17.7  (DAL, D, n=21, 29 gp)
 5. **Ivan Provorov** — 17.6  (CBJ, D, n=21, 23 gp)
 
 ## Controlled entry % (secondary, regressed n≥25) (`controlled_entry_pct_secondary`)
@@ -104,13 +104,13 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 
 ## Team · Dump recovery% lead−trail (`score_dump_delta`)
 1. **PIT** — 8.3  (36 gp)
-2. **CHI** — 7.0  (35 gp)
+2. **CHI** — 7.3  (36 gp)
 3. **LAK** — 5.9  (33 gp)
 4. **SEA** — 5.1  (34 gp)
 5. **DAL** — 4.7  (34 gp)
 
 ## Team · P3−P1 SC / game (`p3_minus_p1_sc`)
-1. **OTT** — 0.78  (37 gp)
+1. **OTT** — 0.79  (38 gp)
 2. **EDM** — 0.76  (38 gp)
 3. **COL** — 0.69  (35 gp)
 4. **ANA** — 0.68  (37 gp)
@@ -154,7 +154,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 ## Goalie · best rebound diet × slot (lower=better) (`goalie_rebound_diet_best`)
 1. **Ilya Nabokov** — 0.811  (COL, 4 gp, rebCtrl=0.9623)
 2. **Casey DeSmith** — 1.273  (DAL, 9 gp, rebCtrl=0.9381)
-3. **Drew Commesso** — 1.277  (CHI, 7 gp, rebCtrl=0.9524)
-4. **Justus Annunen** — 1.301  (NSH, 10 gp, rebCtrl=0.9471)
-5. **John Gibson** — 1.427  (DET, 19 gp, rebCtrl=0.9364)
+3. **Justus Annunen** — 1.301  (NSH, 10 gp, rebCtrl=0.9471)
+4. **John Gibson** — 1.427  (DET, 19 gp, rebCtrl=0.9364)
+5. **Jesper Wallstedt** — 1.428  (MIN, 31 gp, rebCtrl=0.9312)
 
