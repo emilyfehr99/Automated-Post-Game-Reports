@@ -32,7 +32,7 @@ from team_report_generator import TeamReportGenerator
 class RealTeamStatsGenerator(TeamReportGenerator):
     """Generate real team stats using TeamReportGenerator's calculation methods"""
     
-    def __init__(self, enable_sprites: bool = False):
+    def __init__(self, enable_sprites: bool = True):
         super().__init__()
         self.enable_sprites = enable_sprites
         # Use absolute path for robustness
