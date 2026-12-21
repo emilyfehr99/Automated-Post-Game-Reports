@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T11:51:55",
+  "updated_at": "2026-12-21T23:03:36",
   "real_data_only": true,
-  "game_count": 584,
+  "game_count": 585,
   "processed_games": [
     "2026020002",
     "2026020001",
@@ -586,37 +586,31 @@
     "2026020584",
     "2026020578",
     "2026020579",
-    "2026020583"
+    "2026020583",
+    "2026020585"
   ],
   "new_games_this_run": [
-    "2026020582",
-    "2026020580",
-    "2026020581",
-    "2026020576",
-    "2026020584",
-    "2026020578",
-    "2026020579",
-    "2026020583"
+    "2026020585"
   ],
   "merge_existing": true,
   "teams": {
     "TOR": {
       "team": "TOR",
-      "rush_chains": 51,
-      "rush_chain_events_sum": 70,
-      "slot_drives_against": 874,
+      "rush_chains": 54,
+      "rush_chain_events_sum": 74,
+      "slot_drives_against": 899,
       "p1_entries": 0,
       "p3_entries": 0,
-      "p1_sc": 199,
-      "p3_sc": 197,
-      "games": 37,
+      "p1_sc": 206,
+      "p3_sc": 201,
+      "games": 38,
       "rates": {
-        "rush_chains_per_game": 1.38,
+        "rush_chains_per_game": 1.42,
         "rush_chain_avg_length": 1.37,
-        "slot_drives_against_per_game": 23.62,
-        "p1_sc_per_game": 5.38,
-        "p3_sc_per_game": 5.32,
-        "p3_minus_p1_sc_per_game": -0.05
+        "slot_drives_against_per_game": 23.66,
+        "p1_sc_per_game": 5.42,
+        "p3_sc_per_game": 5.29,
+        "p3_minus_p1_sc_per_game": -0.13
       }
     },
     "MTL": {
@@ -1096,20 +1090,20 @@
     },
     "WSH": {
       "team": "WSH",
-      "rush_chains": 54,
-      "rush_chain_events_sum": 77,
-      "slot_drives_against": 735,
+      "rush_chains": 57,
+      "rush_chain_events_sum": 80,
+      "slot_drives_against": 762,
       "p1_entries": 0,
       "p3_entries": 0,
-      "p1_sc": 191,
-      "p3_sc": 163,
-      "games": 33,
+      "p1_sc": 196,
+      "p3_sc": 167,
+      "games": 34,
       "rates": {
-        "rush_chains_per_game": 1.64,
-        "rush_chain_avg_length": 1.43,
-        "slot_drives_against_per_game": 22.27,
-        "p1_sc_per_game": 5.79,
-        "p3_sc_per_game": 4.94,
+        "rush_chains_per_game": 1.68,
+        "rush_chain_avg_length": 1.4,
+        "slot_drives_against_per_game": 22.41,
+        "p1_sc_per_game": 5.76,
+        "p3_sc_per_game": 4.91,
         "p3_minus_p1_sc_per_game": -0.85
       }
     },
@@ -1693,12 +1687,12 @@
     },
     "8478463": {
       "player_id": 8478463,
-      "rush_chains": 5,
-      "rush_chain_events_sum": 9,
-      "games": 4,
+      "rush_chains": 6,
+      "rush_chain_events_sum": 10,
+      "games": 5,
       "rates": {
-        "rush_chains_per_game": 1.25,
-        "rush_chain_avg_length": 1.8
+        "rush_chains_per_game": 1.2,
+        "rush_chain_avg_length": 1.67
       }
     },
     "8481641": {
@@ -1823,12 +1817,12 @@
     },
     "8476927": {
       "player_id": 8476927,
-      "rush_chains": 6,
-      "rush_chain_events_sum": 7,
-      "games": 5,
+      "rush_chains": 7,
+      "rush_chain_events_sum": 9,
+      "games": 6,
       "rates": {
-        "rush_chains_per_game": 1.2,
-        "rush_chain_avg_length": 1.17
+        "rush_chains_per_game": 1.17,
+        "rush_chain_avg_length": 1.29
       }
     },
     "8482667": {
@@ -3053,11 +3047,11 @@
     },
     "8484186": {
       "player_id": 8484186,
-      "rush_chains": 7,
-      "rush_chain_events_sum": 7,
-      "games": 4,
+      "rush_chains": 8,
+      "rush_chain_events_sum": 8,
+      "games": 5,
       "rates": {
-        "rush_chains_per_game": 1.75,
+        "rush_chains_per_game": 1.6,
         "rush_chain_avg_length": 1.0
       }
     },
@@ -3933,11 +3927,11 @@
     },
     "8479385": {
       "player_id": 8479385,
-      "rush_chains": 2,
-      "rush_chain_events_sum": 2,
-      "games": 1,
+      "rush_chains": 3,
+      "rush_chain_events_sum": 3,
+      "games": 2,
       "rates": {
-        "rush_chains_per_game": 2.0,
+        "rush_chains_per_game": 1.5,
         "rush_chain_avg_length": 1.0
       }
     },
@@ -4663,12 +4657,12 @@
     },
     "8478057": {
       "player_id": 8478057,
-      "rush_chains": 7,
-      "rush_chain_events_sum": 9,
-      "games": 3,
+      "rush_chains": 8,
+      "rush_chain_events_sum": 10,
+      "games": 4,
       "rates": {
-        "rush_chains_per_game": 2.33,
-        "rush_chain_avg_length": 1.29
+        "rush_chains_per_game": 2.0,
+        "rush_chain_avg_length": 1.25
       }
     },
     "8470621": {
@@ -6320,9 +6314,19 @@
         "rush_chains_per_game": 2.0,
         "rush_chain_avg_length": 1.0
       }
+    },
+    "8484805": {
+      "player_id": 8484805,
+      "rush_chains": 2,
+      "rush_chain_events_sum": 2,
+      "games": 1,
+      "rates": {
+        "rush_chains_per_game": 2.0,
+        "rush_chain_avg_length": 1.0
+      }
     }
   },
-  "skater_count": 511,
+  "skater_count": 512,
   "lines": {
     "TOR:8476853-8478178-8478458-8479318-8480893": {
       "line_id": "TOR:8476853-8478178-8478458-8479318-8480893",
@@ -6334,17 +6338,17 @@
         8479318,
         8480893
       ],
-      "events": 35,
-      "sc_for": 18,
-      "sc_against": 17,
+      "events": 38,
+      "sc_for": 19,
+      "sc_against": 19,
       "goals_for": 0,
       "goals_against": 1,
-      "games": 6,
+      "games": 7,
       "rates": {
-        "sc_diff_per_game": 0.17,
-        "sc_for_per_game": 3.0,
-        "sc_against_per_game": 2.83,
-        "events_per_game": 5.83
+        "sc_diff_per_game": 0.0,
+        "sc_for_per_game": 2.71,
+        "sc_against_per_game": 2.71,
+        "events_per_game": 5.43
       }
     },
     "TOR:8475166-8477939-8478178-8479318-8480893": {
@@ -9416,17 +9420,17 @@
         8480893,
         8486067
       ],
-      "events": 31,
-      "sc_for": 30,
-      "sc_against": 1,
+      "events": 34,
+      "sc_for": 32,
+      "sc_against": 2,
       "goals_for": 0,
       "goals_against": 0,
-      "games": 6,
+      "games": 7,
       "rates": {
-        "sc_diff_per_game": 4.83,
-        "sc_for_per_game": 5.0,
-        "sc_against_per_game": 0.17,
-        "events_per_game": 5.17
+        "sc_diff_per_game": 4.29,
+        "sc_for_per_game": 4.57,
+        "sc_against_per_game": 0.29,
+        "events_per_game": 4.86
       }
     },
     "NSH:8474564-8475158-8476869-8480246-8482145": {

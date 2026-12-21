@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-12-21T11:52:02 · real_data_only · 908 skaters · 32 teams
+Generated 2026-12-21T23:03:41 · real_data_only · 908 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -49,15 +49,15 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 ## F · Ctrl entry residual (`f_controlled_entry_pct_residual`)
 1. **Victor Olofsson** — 34.7  (VGK, F, n=18, 21 gp)
 2. **Corey Perry** — 31.0  (LAK, F, n=18, 23 gp)
-3. **Egor Chinakhov** — 29.0  (PIT, F, n=27, 19 gp)
-4. **Noah Ostlund** — 28.9  (BUF, F, n=26, 23 gp)
+3. **Egor Chinakhov** — 29.1  (PIT, F, n=27, 19 gp)
+4. **Noah Ostlund** — 29.0  (BUF, F, n=26, 23 gp)
 5. **Brandon Hagel** — 28.6  (TBL, F, n=52, 22 gp)
 
 ## D · Exits / 60 (`d_exits_per_60`)
 1. **Anton Silaev** — 3.8  (NJD, D, n=13, 13 gp)
 2. **Matthew Schaefer** — 3.3  (NYI, D, n=54, 36 gp)
 3. **Jonathan Aspirot** — 2.93  (BOS, D, n=11, 12 gp)
-4. **Cole Hutson** — 2.66  (WSH, D, n=29, 33 gp)
+4. **Cole Hutson** — 2.75  (WSH, D, n=31, 34 gp)
 5. **Andreas Englund** — 2.66  (CGY, D, n=15, 26 gp)
 
 ## D · Controlled exits / 60 (`d_controlled_exits_per_60`)
@@ -75,8 +75,8 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **Kaiden Guhle** — 1.29  (MTL, D, n=11, 24 gp)
 
 ## D · DZ→ctrl exit % rank (`d_dz_retrieval_to_controlled_exit_pct_rank`)
-1. **Sam Rinzel** — 30.4  (CHI, D, n=10, 35 gp)
-2. **Rasmus Dahlin** — 30.4  (BUF, D, n=10, 33 gp)
+1. **Sam Rinzel** — 30.5  (CHI, D, n=10, 35 gp)
+2. **Rasmus Dahlin** — 30.5  (BUF, D, n=10, 33 gp)
 3. **Jamie Oleksiak** — 28.3  (VAN, D, n=8, 36 gp)
 4. **Jamie Drysdale** — 28.3  (PHI, D, n=8, 38 gp)
 5. **Philip Broberg** — 27.7  (STL, D, n=12, 37 gp)
@@ -125,9 +125,9 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 
 ## Team · Rush chain avg length (`rush_chain_len`)
 1. **DAL** — 1.47  (35 gp)
-2. **WSH** — 1.43  (33 gp)
-3. **NSH** — 1.41  (36 gp)
-4. **TOR** — 1.37  (37 gp)
+2. **NSH** — 1.41  (36 gp)
+3. **WSH** — 1.4  (34 gp)
+4. **TOR** — 1.37  (38 gp)
 5. **LAK** — 1.35  (34 gp)
 
 ## Team · Rush chains / game (`rush_chains_pg`)
@@ -140,9 +140,9 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 ## Line units · on-ice SC diff / game (`line_sc_diff`)
 1. **NYR: Miller-Bjorkstrand-Fox-Kartye-Cuylle** — 6.4  (NYR, n=34, 5 gp)
 2. **FLA: Verhaeghe-Jones-Reinhart-Tkachuk-Tkachuk** — 5.56  (FLA, n=104, 18 gp)
-3. **TOR: Nylander-Raddysh-Matthews-Marchenko-McKenna** — 4.83  (TOR, n=31, 6 gp)
-4. **TBL: Carlson-Kucherov-Guentzel-Point-Hagel** — 4.75  (TBL, n=44, 8 gp)
-5. **EDM: Nugent-Hopkins-Draisaitl-Kapanen-McDavid-Bouchard** — 4.6  (EDM, n=87, 15 gp)
+3. **TBL: Carlson-Kucherov-Guentzel-Point-Hagel** — 4.75  (TBL, n=44, 8 gp)
+4. **EDM: Nugent-Hopkins-Draisaitl-Kapanen-McDavid-Bouchard** — 4.6  (EDM, n=87, 15 gp)
+5. **NJD: Bratt-Hischier-Hughes-Evangelista-Hughes** — 4.57  (NJD, n=34, 7 gp)
 
 ## Goalie · rebound-diet × opp slot pressure (higher=worse) (`goalie_rebound_diet_x_slot`)
 1. **Alex Nedeljkovic** — 3.169  (SJS, 15 gp, rebCtrl=0.8863)

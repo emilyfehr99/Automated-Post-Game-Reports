@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-21T11:52:02",
+  "updated_at": "2026-12-21T23:03:41",
   "real_data_only": true,
   "skater_count": 908,
   "team_count": 32,
   "position_model": {
     "F": {
-      "intercept": 0.8074223486653862,
+      "intercept": 0.8073482818555273,
       "team_dump_share_coef": -0.6,
       "pos_mean_ctrl_pct": 59.3,
       "pos_mean_entries_per_60": 5.49,
       "n": 419
     },
     "D": {
-      "intercept": 0.7585879408446737,
-      "team_dump_share_coef": -0.07827166467612226,
+      "intercept": 0.7586660360616593,
+      "team_dump_share_coef": -0.0779567800833378,
       "pos_mean_ctrl_pct": 73.2,
       "pos_mean_entries_per_60": 2.58,
       "n": 184
@@ -344,7 +344,7 @@
         },
         {
           "rank": 3,
-          "value": 29.0,
+          "value": 29.1,
           "label": "Egor Chinakhov",
           "team": "PIT",
           "pos": "F",
@@ -353,7 +353,7 @@
         },
         {
           "rank": 4,
-          "value": 28.9,
+          "value": 29.0,
           "label": "Noah Ostlund",
           "team": "BUF",
           "pos": "F",
@@ -403,12 +403,12 @@
         },
         {
           "rank": 4,
-          "value": 2.66,
+          "value": 2.75,
           "label": "Cole Hutson",
           "team": "WSH",
           "pos": "D",
-          "n": 29,
-          "gp": 33
+          "n": 31,
+          "gp": 34
         },
         {
           "rank": 5,
@@ -526,7 +526,7 @@
       "top": [
         {
           "rank": 1,
-          "value": 30.4,
+          "value": 30.5,
           "label": "Sam Rinzel",
           "team": "CHI",
           "pos": "D",
@@ -535,7 +535,7 @@
         },
         {
           "rank": 2,
-          "value": 30.4,
+          "value": 30.5,
           "label": "Rasmus Dahlin",
           "team": "BUF",
           "pos": "D",
@@ -822,21 +822,21 @@
         },
         {
           "rank": 2,
-          "value": 1.43,
-          "label": "WSH",
-          "gp": 33
-        },
-        {
-          "rank": 3,
           "value": 1.41,
           "label": "NSH",
           "gp": 36
         },
         {
+          "rank": 3,
+          "value": 1.4,
+          "label": "WSH",
+          "gp": 34
+        },
+        {
           "rank": 4,
           "value": 1.37,
           "label": "TOR",
-          "gp": 37
+          "gp": 38
         },
         {
           "rank": 5,
@@ -918,22 +918,6 @@
         },
         {
           "rank": 3,
-          "value": 4.83,
-          "label": "TOR: Nylander-Raddysh-Matthews-Marchenko-McKenna",
-          "team": "TOR",
-          "gp": 6,
-          "events": 31,
-          "player_ids": [
-            8477939,
-            8478178,
-            8479318,
-            8480893,
-            8486067
-          ],
-          "n": 31
-        },
-        {
-          "rank": 4,
           "value": 4.75,
           "label": "TBL: Carlson-Kucherov-Guentzel-Point-Hagel",
           "team": "TBL",
@@ -949,7 +933,7 @@
           "n": 44
         },
         {
-          "rank": 5,
+          "rank": 4,
           "value": 4.6,
           "label": "EDM: Nugent-Hopkins-Draisaitl-Kapanen-McDavid-Bouchard",
           "team": "EDM",
@@ -963,6 +947,22 @@
             8480803
           ],
           "n": 87
+        },
+        {
+          "rank": 5,
+          "value": 4.57,
+          "label": "NJD: Bratt-Hischier-Hughes-Evangelista-Hughes",
+          "team": "NJD",
+          "gp": 7,
+          "events": 34,
+          "player_ids": [
+            8479407,
+            8480002,
+            8481559,
+            8482146,
+            8482684
+          ],
+          "n": 34
         }
       ]
     },
