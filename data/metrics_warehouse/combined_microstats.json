@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:39:27",
+  "updated_at": "2026-12-22T21:30:33",
   "schema_version": 5,
   "season": "20262027",
   "season_label": "2026-27",
@@ -12533,14 +12533,14 @@
         "source": "49ing_nhl",
         "player_id": 392162,
         "team": "TOR",
-        "toi": 78.47998,
-        "toig": 3.2699991666666666,
-        "gp": 24,
+        "toi": 79.770004,
+        "toig": 3.19080016,
+        "gp": 25,
         "igf": 4,
-        "icf": 21,
-        "icf60": 16.055049867166066,
-        "rel_xgfp": 0.059362292,
-        "rel_xgap": 0.05936216562986374,
+        "icf": 22,
+        "icf60": 16.547573389759798,
+        "rel_xgfp": 0.060450196,
+        "rel_xgap": 0.06045018136501312,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -12549,13 +12549,13 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.08042809,
-            "rank": 4
+            "value": 0.09018341,
+            "rank": 3
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.055049867166066,
-            "rank": 8
+            "value": 16.547573389759798,
+            "rank": 7
           }
         }
       },
@@ -12935,9 +12935,9 @@
         "source": "49ing_nhl",
         "player_id": 226309,
         "team": "TOR",
-        "toi": 0.85,
-        "toig": 0.025757575757575757,
-        "gp": 33,
+        "toi": 0.8499999,
+        "toig": 0.02499999705882353,
+        "gp": 34,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -12951,17 +12951,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.08157241,
-            "rank": 3
+            "value": 0.08391851,
+            "rank": 4
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.07253412181423,
-            "rank": 7
+            "value": 15.754389944426089,
+            "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 0.85,
+            "value": 0.8499999,
             "rank": 21
           }
         }
@@ -13663,14 +13663,14 @@
         "source": "49ing_nhl",
         "player_id": 38703,
         "team": "TOR",
-        "toi": 11.510001,
-        "toig": 0.31972225000000004,
-        "gp": 36,
+        "toi": 11.51,
+        "toig": 0.31108108108108107,
+        "gp": 37,
         "igf": 0,
         "icf": 2,
-        "icf60": 10.425715696872786,
+        "icf60": 10.425716560707459,
         "rel_xgfp": 0.0962718,
-        "rel_xgap": 0.09627187252044678,
+        "rel_xgap": 0.09627175331115723,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -13679,17 +13679,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.037788093,
-            "rank": 16
+            "value": -0.037080675,
+            "rank": 15
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.584769123691892,
+            "value": 17.021277122034604,
             "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 11.510001,
+            "value": 11.51,
             "rank": 13
           }
         }
@@ -14883,13 +14883,13 @@
         "player_id": 576982,
         "team": "TOR",
         "toi": 0.12,
-        "toig": 0.003529411764705882,
-        "gp": 34,
+        "toig": 0.0034285714285714284,
+        "gp": 35,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.03843373,
-        "rel_xgap": 0.038433752954006195,
+        "rel_xgfp": 0.039395034,
+        "rel_xgap": 0.03939508646726608,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -14898,12 +14898,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.005939424,
-            "rank": 12
+            "value": -0.01329428,
+            "rank": 13
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 15.54037960320147,
+            "value": 15.352409661806941,
             "rank": 9
           },
           "pkToi": {
@@ -16907,14 +16907,14 @@
         "source": "49ing_nhl",
         "player_id": 199898,
         "team": "TOR",
-        "toi": 10.79,
-        "toig": 0.2997222222222222,
-        "gp": 36,
+        "toi": 10.790003,
+        "toig": 0.2916217027027027,
+        "gp": 37,
         "igf": 0,
         "icf": 1,
-        "icf60": 5.560704375544397,
-        "rel_xgfp": -0.15540116,
-        "rel_xgap": -0.15540117025375366,
+        "icf60": 5.560702901095956,
+        "rel_xgfp": -0.15540117,
+        "rel_xgap": -0.1554011106491089,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -16923,17 +16923,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.15268442,
+            "value": 0.15304843,
             "rank": 1
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 24.697706955395038,
+            "value": 24.433695991147392,
             "rank": 2
           },
           "pkToi": {
             "field": "TOI",
-            "value": 10.79,
+            "value": 10.790003,
             "rank": 15
           }
         }
@@ -19240,14 +19240,14 @@
         "source": "49ing_nhl",
         "player_id": 205556,
         "team": "TOR",
-        "toi": 17.74,
-        "toig": 0.49277777777777776,
-        "gp": 36,
+        "toi": 17.740002,
+        "toig": 0.4794595135135135,
+        "gp": 37,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.08836396,
-        "rel_xgap": 0.08836394548416138,
+        "rel_xgfp": 0.088363945,
+        "rel_xgap": 0.0883638858795166,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -19256,17 +19256,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0037583709,
-            "rank": 11
+            "value": 0.0017485023,
+            "rank": 9
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 23.906456801561696,
+            "value": 23.711341449506385,
             "rank": 3
           },
           "pkToi": {
             "field": "TOI",
-            "value": 17.74,
+            "value": 17.740002,
             "rank": 11
           }
         }
@@ -19647,14 +19647,14 @@
         "source": "49ing_nhl",
         "player_id": 41184,
         "team": "TOR",
-        "toi": 23.400003,
-        "toig": 0.73125009375,
-        "gp": 32,
+        "toi": 23.780005,
+        "toig": 0.7206062121212121,
+        "gp": 33,
         "igf": 0,
         "icf": 2,
-        "icf60": 5.128204375799466,
+        "icf60": 5.046256403913802,
         "rel_xgfp": 0.1400578,
-        "rel_xgap": 0.1400577425956726,
+        "rel_xgap": 0.14005768299102783,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -19663,17 +19663,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.058961958,
+            "value": -0.05293387,
             "rank": 17
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 9.930486894790873,
+            "value": 9.596930083583493,
             "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 23.400003,
+            "value": 23.780005,
             "rank": 10
           }
         }
@@ -21204,8 +21204,8 @@
         "player_id": 9223,
         "team": "TOR",
         "toi": 0.09,
-        "toig": 0.003461538461538461,
-        "gp": 26,
+        "toig": 0.003333333333333333,
+        "gp": 27,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -21219,12 +21219,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.090400904,
-            "rank": 19
+            "value": -0.100922555,
+            "rank": 20
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 26.81110414232225,
+            "value": 26.467048024184802,
             "rank": 1
           },
           "pkToi": {
@@ -21610,13 +21610,13 @@
         "source": "49ing_nhl",
         "player_id": 202463,
         "team": "TOR",
-        "toi": 65.77,
-        "toig": 1.8269444444444443,
-        "gp": 36,
+        "toi": 66.32,
+        "toig": 1.7924324324324323,
+        "gp": 37,
         "igf": 0,
         "icf": 6,
-        "icf60": 5.4736204709530245,
-        "rel_xgfp": -0.03788422,
+        "icf60": 5.428226804230449,
+        "rel_xgfp": -0.037884206,
         "rel_xgap": -0.0378841757774353,
         "metrics": {
           "topScorer": {
@@ -21626,12 +21626,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.012251407,
-            "rank": 13
+            "value": -0.0056776404,
+            "rank": 11
           },
           "pkToi": {
             "field": "TOI",
-            "value": 65.77,
+            "value": 66.32,
             "rank": 6
           }
         }
@@ -22012,14 +22012,14 @@
         "source": "49ing_nhl",
         "player_id": 48393,
         "team": "TOR",
-        "toi": 73.57999,
-        "toig": 2.5372410344827583,
-        "gp": 29,
+        "toi": 75.020004,
+        "toig": 2.5006668,
+        "gp": 30,
         "igf": 0,
         "icf": 8,
-        "icf60": 6.5235130143517255,
-        "rel_xgfp": -0.0655216,
-        "rel_xgap": -0.06552153825759888,
+        "icf60": 6.398293423934168,
+        "rel_xgfp": -0.06552159,
+        "rel_xgap": -0.0655217170715332,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -22028,12 +22028,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.09453997,
-            "rank": 20
+            "value": -0.09369221,
+            "rank": 19
           },
           "pkToi": {
             "field": "TOI",
-            "value": 73.57999,
+            "value": 75.020004,
             "rank": 4
           }
         }
@@ -22412,20 +22412,35 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 268089,
-        "team": "DET",
-        "toi": 0.03,
-        "toig": 0.0025,
-        "gp": 12,
+        "team": "MTL",
+        "toi": 14.500001,
+        "toig": 0.6590909545454545,
+        "gp": 22,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": null,
-        "rel_xgap": null,
+        "rel_xgfp": 0.05054912,
+        "rel_xgap": 0.050549089908599854,
         "metrics": {
+          "topScorer": {
+            "field": "iGF",
+            "value": 2,
+            "rank": 13
+          },
+          "impact": {
+            "field": "Rel.xGFP",
+            "value": 0.01970172,
+            "rank": 9
+          },
+          "ppShooter": {
+            "field": "iCF60",
+            "value": 13.050571395619176,
+            "rank": 11
+          },
           "pkToi": {
             "field": "TOI",
-            "value": 0.03,
-            "rank": 26
+            "value": 14.500001,
+            "rank": 11
           }
         }
       },
@@ -23207,13 +23222,13 @@
         "source": "49ing_nhl",
         "player_id": 59042,
         "team": "TOR",
-        "toi": 95.94,
-        "toig": 2.665,
-        "gp": 36,
+        "toi": 97.55,
+        "toig": 2.6364864864864863,
+        "gp": 37,
         "igf": 0,
         "icf": 1,
-        "icf60": 0.6253908533788499,
-        "rel_xgfp": -0.043220837,
+        "icf60": 0.6150691760426226,
+        "rel_xgfp": -0.04322083,
         "rel_xgap": -0.04322075843811035,
         "metrics": {
           "topScorer": {
@@ -23223,12 +23238,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.063655585,
-            "rank": 5
+            "value": 0.06253058,
+            "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 95.94,
+            "value": 97.55,
             "rank": 2
           }
         }
@@ -23984,14 +23999,14 @@
         "source": "49ing_nhl",
         "player_id": 149617,
         "team": "TOR",
-        "toi": 67.72001,
-        "toig": 1.8811113888888888,
-        "gp": 36,
+        "toi": 67.72,
+        "toig": 1.8302702702702702,
+        "gp": 37,
         "igf": 0,
         "icf": 1,
-        "icf60": 0.8860010655464271,
-        "rel_xgfp": -0.08399047,
-        "rel_xgap": -0.08399057388305664,
+        "icf60": 0.8860011653640817,
+        "rel_xgfp": -0.083990484,
+        "rel_xgap": -0.08399033546447754,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -24000,17 +24015,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.001661241,
-            "rank": 10
+            "value": -0.008700967,
+            "rank": 12
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 17.58241684536706,
+            "value": 17.130620705147187,
             "rank": 5
           },
           "pkToi": {
             "field": "TOI",
-            "value": 67.72001,
+            "value": 67.72,
             "rank": 5
           }
         }
@@ -24390,14 +24405,14 @@
         "source": "49ing_nhl",
         "player_id": 45419,
         "team": "TOR",
-        "toi": 113.75001,
-        "toig": 3.1597225,
-        "gp": 36,
+        "toi": 115.350006,
+        "toig": 3.1175677297297297,
+        "gp": 37,
         "igf": 0,
         "icf": 2,
-        "icf60": 1.0549449841882066,
-        "rel_xgfp": -0.12881553,
-        "rel_xgap": -0.12881571054458618,
+        "icf60": 1.040312038582048,
+        "rel_xgfp": -0.12881555,
+        "rel_xgap": -0.12881559133529663,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -24406,12 +24421,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0012151003,
-            "rank": 9
+            "value": 0.0008813143,
+            "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 113.75001,
+            "value": 115.350006,
             "rank": 1
           }
         }
@@ -24792,14 +24807,14 @@
         "source": "49ing_nhl",
         "player_id": 709773,
         "team": "TOR",
-        "toi": 25.83,
-        "toig": 0.7174999999999999,
-        "gp": 36,
+        "toi": 26.42,
+        "toig": 0.7140540540540541,
+        "gp": 37,
         "igf": 1,
         "icf": 5,
-        "icf60": 11.614401892609699,
+        "icf60": 11.355034032311872,
         "rel_xgfp": 0.14463967,
-        "rel_xgap": 0.14463961124420166,
+        "rel_xgap": 0.1446397304534912,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -24808,17 +24823,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.034529507,
+            "value": 0.0132008195,
             "rank": 7
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 8.797653368438986,
+            "value": 8.633093525179856,
             "rank": 11
           },
           "pkToi": {
             "field": "TOI",
-            "value": 25.83,
+            "value": 26.42,
             "rank": 9
           }
         }
@@ -26328,30 +26343,20 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 465181,
-        "team": "NSH",
-        "toi": 14.180001,
-        "toig": 0.44312503125,
-        "gp": 32,
+        "team": "MTL",
+        "toi": 2.41,
+        "toig": 0.8033333333333333,
+        "gp": 3,
         "igf": 0,
-        "icf": 1,
-        "icf60": 4.2313113309882455,
-        "rel_xgfp": 0.11915089,
-        "rel_xgap": 0.11915087699890137,
+        "icf": 0,
+        "icf60": 0,
+        "rel_xgfp": 0,
+        "rel_xgap": 1,
         "metrics": {
-          "topScorer": {
-            "field": "iGF",
-            "value": 5,
-            "rank": 9
-          },
-          "impact": {
-            "field": "Rel.xGFP",
-            "value": 0.027605265,
-            "rank": 8
-          },
           "pkToi": {
             "field": "TOI",
-            "value": 14.180001,
-            "rank": 9
+            "value": 2.41,
+            "rank": 17
           }
         }
       },
@@ -28295,14 +28300,14 @@
         "source": "49ing_nhl",
         "player_id": 191286,
         "team": "VAN",
-        "toi": 102.459984,
-        "toig": 2.769188756756757,
-        "gp": 37,
+        "toi": 104.61,
+        "toig": 2.752894736842105,
+        "gp": 38,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.035553545,
-        "rel_xgap": 0.03555351495742798,
+        "rel_xgfp": 0.035083067,
+        "rel_xgap": 0.035083234310150146,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -28311,17 +28316,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.028790176,
-            "rank": 14
+            "value": -0.0390971,
+            "rank": 15
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 18.82943344003869,
-            "rank": 5
+            "value": 18.74414120456715,
+            "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 102.459984,
+            "value": 104.61,
             "rank": 1
           }
         }
@@ -28700,14 +28705,14 @@
         "source": "49ing_nhl",
         "player_id": 11400,
         "team": "VAN",
-        "toi": 29.010002,
-        "toig": 1.16040008,
-        "gp": 25,
+        "toi": 32.070004,
+        "toig": 1.2334616923076922,
+        "gp": 26,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.08337112,
-        "rel_xgap": -0.08337116241455078,
+        "rel_xgfp": -0.08189288,
+        "rel_xgap": -0.08189278841018677,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -28716,12 +28721,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.05952689,
-            "rank": 17
+            "value": -0.045743436,
+            "rank": 18
           },
           "pkToi": {
             "field": "TOI",
-            "value": 29.010002,
+            "value": 32.070004,
             "rank": 7
           }
         }
@@ -29910,7 +29915,7 @@
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.12696056,
+        "rel_xgfp": -0.12696055,
         "rel_xgap": -0.12696051597595215,
         "metrics": {
           "topScorer": {
@@ -29920,8 +29925,8 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0055858493,
-            "rank": 13
+            "value": -0.005586177,
+            "rank": 14
           },
           "pkToi": {
             "field": "TOI",
@@ -30304,14 +30309,14 @@
         "source": "49ing_nhl",
         "player_id": 37832,
         "team": "VAN",
-        "toi": 58.339996,
-        "toig": 1.6668570285714286,
-        "gp": 35,
+        "toi": 61.309994,
+        "toig": 1.703055388888889,
+        "gp": 36,
         "igf": 0,
         "icf": 1,
-        "icf60": 1.0284539555418388,
-        "rel_xgfp": -0.054341763,
-        "rel_xgap": -0.054341793060302734,
+        "icf60": 0.9786332755248911,
+        "rel_xgfp": -0.052957598,
+        "rel_xgap": -0.052957773208618164,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -30320,13 +30325,13 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.034454465,
-            "rank": 7
+            "value": 0.03004387,
+            "rank": 9
           },
           "pkToi": {
             "field": "TOI",
-            "value": 58.339996,
-            "rank": 5
+            "value": 61.309994,
+            "rank": 4
           }
         }
       },
@@ -33901,33 +33906,33 @@
         "source": "49ing_nhl",
         "player_id": 248381,
         "team": "VAN",
-        "toi": 44.17001,
-        "toig": 1.193784054054054,
-        "gp": 37,
+        "toi": 44.170013,
+        "toig": 1.1623687631578947,
+        "gp": 38,
         "igf": 0,
         "icf": 2,
-        "icf60": 2.716775501098852,
-        "rel_xgfp": -0.028801976,
-        "rel_xgap": -0.028801918029785156,
+        "icf60": 2.7167752664673617,
+        "rel_xgfp": -0.028801981,
+        "rel_xgap": -0.028802037239074707,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 8,
-            "rank": 4
+            "value": 9,
+            "rank": 2
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0064846575,
-            "rank": 12
+            "value": 0.00019517541,
+            "rank": 13
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.357436205162657,
+            "value": 16.285903818688404,
             "rank": 9
           },
           "pkToi": {
             "field": "TOI",
-            "value": 44.17001,
+            "value": 44.170013,
             "rank": 6
           }
         }
@@ -34680,14 +34685,14 @@
         "source": "49ing_nhl",
         "player_id": 284097,
         "team": "VAN",
-        "toi": 9.649999,
-        "toig": 0.26805552777777775,
-        "gp": 36,
+        "toi": 10.009999,
+        "toig": 0.27054051351351355,
+        "gp": 37,
         "igf": 1,
         "icf": 1,
-        "icf60": 6.217617440561129,
-        "rel_xgfp": -0.072567195,
-        "rel_xgap": -0.07256728410720825,
+        "icf60": 5.994006428013066,
+        "rel_xgfp": -0.07256721,
+        "rel_xgap": -0.0725671648979187,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -34696,18 +34701,18 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.11285555,
+            "value": -0.11054137,
             "rank": 19
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.881592258911386,
+            "value": 16.881595278755103,
             "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 9.649999,
-            "rank": 15
+            "value": 10.009999,
+            "rank": 16
           }
         }
       },
@@ -35477,29 +35482,29 @@
         "source": "49ing_nhl",
         "player_id": 599426,
         "team": "VAN",
-        "toi": 15.490002,
-        "toig": 0.4840625625,
-        "gp": 32,
+        "toi": 16.36,
+        "toig": 0.49575757575757573,
+        "gp": 33,
         "igf": 0,
         "icf": 1,
-        "icf60": 3.8734663330222965,
-        "rel_xgfp": -0.038379155,
+        "icf60": 3.667481525766927,
+        "rel_xgfp": -0.038379136,
         "rel_xgap": -0.038379132747650146,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.082595706,
-            "rank": 2
+            "value": 0.08768019,
+            "rank": 3
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 11.342156113616335,
+            "value": 11.342154068867359,
             "rank": 11
           },
           "pkToi": {
             "field": "TOI",
-            "value": 15.490002,
-            "rank": 12
+            "value": 16.36,
+            "rank": 13
           }
         }
       },
@@ -35879,33 +35884,33 @@
         "source": "49ing_nhl",
         "player_id": 314906,
         "team": "VAN",
-        "toi": 16.730001,
-        "toig": 0.4521621891891892,
-        "gp": 37,
+        "toi": 18,
+        "toig": 0.47368421052631576,
+        "gp": 38,
         "igf": 0,
         "icf": 1,
-        "icf60": 3.586371476464426,
-        "rel_xgfp": 0.12555315,
-        "rel_xgap": 0.12555307149887085,
+        "icf60": 3.3333333333333335,
+        "rel_xgfp": 0.117306076,
+        "rel_xgap": 0.11730605363845825,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 6,
+            "value": 7,
             "rank": 6
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.01781413,
-            "rank": 9
+            "value": 0.023433924,
+            "rank": 10
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 20.003514154310732,
+            "value": 20.00351147638974,
             "rank": 3
           },
           "pkToi": {
             "field": "TOI",
-            "value": 16.730001,
+            "value": 18,
             "rank": 11
           }
         }
@@ -36259,29 +36264,29 @@
         "source": "49ing_nhl",
         "player_id": 649220,
         "team": "VAN",
-        "toi": 115.32,
-        "toig": 3.1167567567567565,
-        "gp": 37,
-        "igf": 4,
-        "icf": 36,
-        "icf60": 18.730489123448592,
-        "rel_xgfp": 0.14263028,
-        "rel_xgap": 0.14263023436069489,
+        "toi": 115.9,
+        "toig": 3.0500000000000003,
+        "gp": 38,
+        "igf": 5,
+        "icf": 37,
+        "icf60": 19.154443233586186,
+        "rel_xgfp": 0.14303213,
+        "rel_xgap": 0.14303216338157654,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 10,
+            "value": 11,
             "rank": 1
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.013927758,
-            "rank": 10
+            "value": 0.022532701,
+            "rank": 11
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 18.730489123448592,
-            "rank": 6
+            "value": 19.154443233586186,
+            "rank": 5
           }
         }
       },
@@ -37055,34 +37060,34 @@
         "source": "49ing_nhl",
         "player_id": 266336,
         "team": "VAN",
-        "toi": 58.51001,
-        "toig": 2.250385,
+        "toi": 58.509987,
+        "toig": 2.2503841153846156,
         "gp": 26,
         "igf": 0,
         "icf": 3,
-        "icf60": 3.076396683593636,
-        "rel_xgfp": -0.033364873,
-        "rel_xgap": -0.033364951610565186,
+        "icf60": 3.0763978870314737,
+        "rel_xgfp": -0.03336489,
+        "rel_xgap": -0.03336489200592041,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 6,
-            "rank": 6
+            "rank": 7
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.041959614,
-            "rank": 6
+            "value": 0.041959703,
+            "rank": 7
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 18.396227408151486,
+            "value": 18.396225753056303,
             "rank": 7
           },
           "pkToi": {
             "field": "TOI",
-            "value": 58.51001,
-            "rank": 4
+            "value": 58.509987,
+            "rank": 5
           }
         }
       },
@@ -37478,12 +37483,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.03205496,
+            "value": 0.032054722,
             "rank": 8
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 21.603734809517587,
+            "value": 21.603736413482288,
             "rank": 1
           },
           "pkToi": {
@@ -37869,33 +37874,33 @@
         "source": "49ing_nhl",
         "player_id": 293179,
         "team": "VAN",
-        "toi": 2.73,
-        "toig": 0.078,
-        "gp": 35,
+        "toi": 2.9299998,
+        "toig": 0.08138888333333333,
+        "gp": 36,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
         "rel_xgfp": -0.056895595,
-        "rel_xgap": -0.05689561367034912,
+        "rel_xgap": -0.05689573287963867,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 8,
-            "rank": 4
+            "value": 9,
+            "rank": 2
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.08215177,
-            "rank": 3
+            "value": 0.08193478,
+            "rank": 4
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 13.644821471454241,
+            "value": 13.563498702172245,
             "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 2.73,
+            "value": 2.9299998,
             "rank": 22
           }
         }
@@ -38677,8 +38682,8 @@
         "player_id": 25705,
         "team": "VAN",
         "toi": 3.85,
-        "toig": 0.1673913043478261,
-        "gp": 23,
+        "toig": 0.16041666666666668,
+        "gp": 24,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -38692,13 +38697,13 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.066090286,
-            "rank": 4
+            "value": 0.07956612,
+            "rank": 5
           },
           "pkToi": {
             "field": "TOI",
             "value": 3.85,
-            "rank": 19
+            "rank": 20
           }
         }
       },
@@ -39078,34 +39083,34 @@
         "source": "49ing_nhl",
         "player_id": 266336,
         "team": "VAN",
-        "toi": 58.51001,
-        "toig": 2.250385,
+        "toi": 58.509987,
+        "toig": 2.2503841153846156,
         "gp": 26,
         "igf": 0,
         "icf": 3,
-        "icf60": 3.076396683593636,
-        "rel_xgfp": -0.033364873,
-        "rel_xgap": -0.033364951610565186,
+        "icf60": 3.0763978870314737,
+        "rel_xgfp": -0.03336489,
+        "rel_xgap": -0.03336489200592041,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 6,
-            "rank": 6
+            "rank": 7
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.041959614,
-            "rank": 6
+            "value": 0.041959703,
+            "rank": 7
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 18.396227408151486,
+            "value": 18.396225753056303,
             "rank": 7
           },
           "pkToi": {
             "field": "TOI",
-            "value": 58.51001,
-            "rank": 4
+            "value": 58.509987,
+            "rank": 5
           }
         }
       },
@@ -39501,12 +39506,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.044369876,
-            "rank": 16
+            "value": -0.044369787,
+            "rank": 17
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 10.167578071298577,
+            "value": 10.167577340998546,
             "rank": 12
           },
           "pkToi": {
@@ -39891,28 +39896,28 @@
         "source": "49ing_nhl",
         "player_id": 462545,
         "team": "VAN",
-        "toi": 28.29,
-        "toig": 1.17875,
+        "toi": 28.289997,
+        "toig": 1.178749875,
         "gp": 24,
         "igf": 0,
         "icf": 2,
-        "icf60": 4.241781410976781,
-        "rel_xgfp": 0.0626657,
-        "rel_xgap": 0.06266564130783081,
+        "icf60": 4.24178198294969,
+        "rel_xgfp": 0.062665686,
+        "rel_xgap": 0.06266570091247559,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 6,
-            "rank": 6
+            "rank": 7
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.15251082,
+            "value": 0.15251073,
             "rank": 1
           },
           "pkToi": {
             "field": "TOI",
-            "value": 28.29,
+            "value": 28.289997,
             "rank": 8
           }
         }
@@ -40293,14 +40298,14 @@
         "source": "49ing_nhl",
         "player_id": 378129,
         "team": "VAN",
-        "toi": 64.15999,
-        "toig": 1.7340537837837835,
-        "gp": 37,
+        "toi": 67.07999,
+        "toig": 1.765262894736842,
+        "gp": 38,
         "igf": 0,
         "icf": 5,
-        "icf60": 4.675811318950844,
-        "rel_xgfp": 0.034519106,
-        "rel_xgap": 0.034519076347351074,
+        "icf60": 4.47227280936928,
+        "rel_xgfp": 0.033787973,
+        "rel_xgap": 0.03378802537918091,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -40309,17 +40314,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.061992228,
-            "rank": 5
+            "value": 0.067469,
+            "rank": 6
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 2.207505339066981,
+            "value": 2.2075056488890956,
             "rank": 13
           },
           "pkToi": {
             "field": "TOI",
-            "value": 64.15999,
+            "value": 67.07999,
             "rank": 3
           }
         }
@@ -79810,23 +79815,23 @@
         "source": "49ing_nhl",
         "player_id": 201517,
         "team": "PHI",
-        "toi": 61.739998,
-        "toig": 1.6247367894736842,
-        "gp": 38,
+        "toi": 61.73999,
+        "toig": 1.5830766666666667,
+        "gp": 39,
         "igf": 0,
         "icf": 3,
-        "icf60": 2.9154519959196206,
-        "rel_xgfp": 0.011975586,
+        "icf60": 2.9154523561907095,
+        "rel_xgfp": 0.011975557,
         "rel_xgap": 0.011975646018981934,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 7,
-            "rank": 5
+            "rank": 6
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.025754243,
+            "value": 0.021898031,
             "rank": 6
           },
           "ppShooter": {
@@ -79836,7 +79841,7 @@
           },
           "pkToi": {
             "field": "TOI",
-            "value": 61.739998,
+            "value": 61.73999,
             "rank": 7
           }
         }
@@ -82884,14 +82889,14 @@
         "source": "49ing_nhl",
         "player_id": 120938,
         "team": "PHI",
-        "toi": 111.70002,
-        "toig": 2.9394742105263156,
-        "gp": 38,
+        "toi": 113.02002,
+        "toig": 2.897949230769231,
+        "gp": 39,
         "igf": 1,
         "icf": 8,
-        "icf60": 4.297223945912588,
-        "rel_xgfp": 0.03283982,
-        "rel_xgap": 0.03283989429473877,
+        "icf60": 4.24703518890545,
+        "rel_xgfp": 0.03176178,
+        "rel_xgap": 0.031761765480041504,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -82900,8 +82905,8 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.024657845,
-            "rank": 7
+            "value": 0.01818204,
+            "rank": 8
           },
           "ppShooter": {
             "field": "iCF60",
@@ -82910,7 +82915,7 @@
           },
           "pkToi": {
             "field": "TOI",
-            "value": 111.70002,
+            "value": 113.02002,
             "rank": 1
           }
         }
@@ -83291,33 +83296,33 @@
         "source": "49ing_nhl",
         "player_id": 194889,
         "team": "PHI",
-        "toi": 64.700005,
-        "toig": 1.702631710526316,
-        "gp": 38,
+        "toi": 65.34999,
+        "toig": 1.6756407692307693,
+        "gp": 39,
         "igf": 0,
         "icf": 7,
-        "icf60": 6.491498767917726,
+        "icf60": 6.426932805513806,
         "rel_xgfp": 0.024049118,
-        "rel_xgap": 0.024049222469329834,
+        "rel_xgap": 0.024049341678619385,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 8,
+            "value": 9,
             "rank": 3
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.029283851,
-            "rank": 17
+            "value": -0.04753214,
+            "rank": 19
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 14.780753250214401,
+            "value": 14.6699306638943,
             "rank": 11
           },
           "pkToi": {
             "field": "TOI",
-            "value": 64.700005,
+            "value": 65.34999,
             "rank": 6
           }
         }
@@ -83698,9 +83703,9 @@
         "source": "49ing_nhl",
         "player_id": 205148,
         "team": "PHI",
-        "toi": 3.1200001,
-        "toig": 0.111428575,
-        "gp": 28,
+        "toi": 3.12,
+        "toig": 0.10758620689655173,
+        "gp": 29,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -83709,22 +83714,22 @@
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 7,
-            "rank": 5
+            "value": 8,
+            "rank": 4
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.02674073,
-            "rank": 5
+            "value": 0.006918162,
+            "rank": 12
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 22.900764050343653,
+            "value": 22.447000708073798,
             "rank": 5
           },
           "pkToi": {
             "field": "TOI",
-            "value": 3.1200001,
+            "value": 3.12,
             "rank": 12
           }
         }
@@ -84105,33 +84110,33 @@
         "source": "49ing_nhl",
         "player_id": 201664,
         "team": "PHI",
-        "toi": 2.1999998,
-        "toig": 0.07586206206896552,
+        "toi": 2.2,
+        "toig": 0.07586206896551725,
         "gp": 29,
         "igf": 0,
         "icf": 1,
-        "icf60": 27.272729637209252,
+        "icf60": 27.27272668160684,
         "rel_xgfp": 1,
         "rel_xgap": 1,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 7,
-            "rank": 5
+            "rank": 6
           },
           "impact": {
             "field": "Rel.xGFP",
             "value": -0.031183481,
-            "rank": 18
+            "rank": 17
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 23.1943042337243,
+            "value": 23.19430243353618,
             "rank": 4
           },
           "pkToi": {
             "field": "TOI",
-            "value": 2.1999998,
+            "value": 2.2,
             "rank": 13
           }
         }
@@ -84512,14 +84517,14 @@
         "source": "49ing_nhl",
         "player_id": 214725,
         "team": "PHI",
-        "toi": 83.810005,
-        "toig": 2.3945715714285716,
-        "gp": 35,
+        "toi": 85.11001,
+        "toig": 2.3641669444444444,
+        "gp": 36,
         "igf": 0,
         "icf": 4,
-        "icf60": 2.8636199158044797,
-        "rel_xgfp": -0.03411585,
-        "rel_xgap": -0.03411579132080078,
+        "icf60": 2.819879882092654,
+        "rel_xgfp": -0.035055794,
+        "rel_xgap": -0.03505575656890869,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -84528,12 +84533,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.002131462,
-            "rank": 11
+            "value": 0.0030855834,
+            "rank": 13
           },
           "pkToi": {
             "field": "TOI",
-            "value": 83.810005,
+            "value": 85.11001,
             "rank": 3
           }
         }
@@ -84902,14 +84907,14 @@
         "source": "49ing_nhl",
         "player_id": 43497,
         "team": "PHI",
-        "toi": 30.34,
-        "toig": 1.3790909090909091,
-        "gp": 22,
+        "toi": 31.02,
+        "toig": 1.348695652173913,
+        "gp": 23,
         "igf": 0,
         "icf": 1,
-        "icf60": 1.977587333495192,
-        "rel_xgfp": 0.15157476,
-        "rel_xgap": 0.15157485008239746,
+        "icf60": 1.934235948245553,
+        "rel_xgfp": 0.15157479,
+        "rel_xgap": 0.1515747308731079,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -84918,12 +84923,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.04718706,
-            "rank": 4
+            "value": 0.041190803,
+            "rank": 5
           },
           "pkToi": {
             "field": "TOI",
-            "value": 30.34,
+            "value": 31.02,
             "rank": 9
           }
         }
@@ -88794,12 +88799,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.021792114,
-            "rank": 8
+            "value": 0.021792024,
+            "rank": 7
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 15.665798921693213,
+            "value": 15.66579489505969,
             "rank": 10
           },
           "pkToi": {
@@ -89545,14 +89550,14 @@
         "source": "49ing_nhl",
         "player_id": 32885,
         "team": "PHI",
-        "toi": 94.69002,
-        "toig": 2.4918426315789475,
-        "gp": 38,
+        "toi": 96.01001,
+        "toig": 2.4617951282051282,
+        "gp": 39,
         "igf": 0,
         "icf": 8,
-        "icf60": 5.069172143570208,
-        "rel_xgfp": 0.010367513,
-        "rel_xgap": 0.010367512702941895,
+        "icf60": 4.999478712394185,
+        "rel_xgfp": 0.009307504,
+        "rel_xgap": 0.009307503700256348,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -89561,12 +89566,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.060272366,
-            "rank": 1
+            "value": 0.059596628,
+            "rank": 3
           },
           "pkToi": {
             "field": "TOI",
-            "value": 94.69002,
+            "value": 96.01001,
             "rank": 2
           }
         }
@@ -89947,13 +89952,13 @@
         "source": "49ing_nhl",
         "player_id": 201934,
         "team": "PHI",
-        "toi": 32.43,
-        "toig": 0.8764864864864865,
-        "gp": 37,
+        "toi": 33.030003,
+        "toig": 0.869210605263158,
+        "gp": 38,
         "igf": 1,
         "icf": 5,
-        "icf60": 9.25069371498342,
-        "rel_xgfp": -0.21209219,
+        "icf60": 9.082651421121872,
+        "rel_xgfp": -0.21209216,
         "rel_xgap": -0.21209222078323364,
         "metrics": {
           "topScorer": {
@@ -89963,17 +89968,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.004681945,
-            "rank": 13
+            "value": 0.01712808,
+            "rank": 9
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 19.1340649493398,
+            "value": 19.527485135738125,
             "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 32.43,
+            "value": 33.030003,
             "rank": 8
           }
         }
@@ -90354,33 +90359,33 @@
         "source": "49ing_nhl",
         "player_id": 424453,
         "team": "PHI",
-        "toi": 0.74999994,
-        "toig": 0.01973684052631579,
-        "gp": 38,
+        "toi": 0.75,
+        "toig": 0.019230769230769232,
+        "gp": 39,
         "igf": 0,
         "icf": 1,
-        "icf60": 80.00000635782928,
+        "icf60": 80,
         "rel_xgfp": 0.6987615,
         "rel_xgap": 0.6987615823745728,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 7,
-            "rank": 5
+            "rank": 6
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.024875224,
-            "rank": 16
+            "value": -0.03823626,
+            "rank": 18
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 21.12503249973669,
+            "value": 20.880546856505,
             "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 0.74999994,
+            "value": 0.75,
             "rank": 17
           }
         }
@@ -90759,23 +90764,23 @@
         "source": "49ing_nhl",
         "player_id": 107099,
         "team": "PHI",
-        "toi": 68.850006,
-        "toig": 1.9125001666666666,
+        "toi": 68.85002,
+        "toig": 1.9125005555555556,
         "gp": 36,
         "igf": 0,
         "icf": 4,
-        "icf60": 3.4858384709387136,
-        "rel_xgfp": 0.13288206,
-        "rel_xgap": 0.13288211822509766,
+        "icf60": 3.4858376983946697,
+        "rel_xgfp": 0.13288203,
+        "rel_xgap": 0.13288217782974243,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.014429659,
-            "rank": 9
+            "value": 0.014429599,
+            "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 68.850006,
+            "value": 68.85002,
             "rank": 5
           }
         }
@@ -91155,8 +91160,8 @@
         "player_id": 726243,
         "team": "PHI",
         "toi": 0.06,
-        "toig": 0.0017142857142857142,
-        "gp": 35,
+        "toig": 0.0016666666666666666,
+        "gp": 36,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -91170,12 +91175,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0068184137,
-            "rank": 10
+            "value": 0.0026309192,
+            "rank": 14
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 26.129563838607,
+            "value": 25.999355001556296,
             "rank": 1
           },
           "pkToi": {
@@ -92350,14 +92355,14 @@
         "source": "49ing_nhl",
         "player_id": 201868,
         "team": "PHI",
-        "toi": 27.380001,
-        "toig": 0.7205263421052631,
-        "gp": 38,
+        "toi": 27.379995,
+        "toig": 0.7020511538461539,
+        "gp": 39,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.039026298,
-        "rel_xgap": 0.03902614116668701,
+        "rel_xgfp": 0.039026275,
+        "rel_xgap": 0.03902643918991089,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -92366,17 +92371,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.06553802,
-            "rank": 19
+            "value": -0.07922199,
+            "rank": 21
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.822922759609675,
+            "value": 17.133960141884586,
             "rank": 9
           },
           "pkToi": {
             "field": "TOI",
-            "value": 27.380001,
+            "value": 27.379995,
             "rank": 10
           }
         }
@@ -109304,20 +109309,25 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 201837,
-        "team": "MIN",
-        "toi": 13.949999,
-        "toig": 1.2681817272727274,
-        "gp": 11,
+        "team": "NSH",
+        "toi": 0.02,
+        "toig": 0.0015384615384615385,
+        "gp": 13,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.115163065,
-        "rel_xgap": -0.11516308784484863,
+        "rel_xgfp": 0,
+        "rel_xgap": 1,
         "metrics": {
+          "impact": {
+            "field": "Rel.xGFP",
+            "value": -0.077347964,
+            "rank": 18
+          },
           "pkToi": {
             "field": "TOI",
-            "value": 13.949999,
-            "rank": 14
+            "value": 0.02,
+            "rank": 19
           }
         }
       },
@@ -129143,14 +129153,14 @@
         "source": "49ing_nhl",
         "player_id": 205562,
         "team": "CAR",
-        "toi": 95.48003,
-        "toig": 2.7280008571428573,
-        "gp": 35,
+        "toi": 99.490005,
+        "toig": 2.76361125,
+        "gp": 36,
         "igf": 0,
         "icf": 5,
-        "icf60": 3.142018407387502,
-        "rel_xgfp": -0.12844965,
-        "rel_xgap": -0.12844979763031006,
+        "icf60": 3.0153782635041964,
+        "rel_xgfp": -0.12878992,
+        "rel_xgap": -0.128790020942688,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -129159,12 +129169,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.07401037,
+            "value": -0.06539059,
             "rank": 18
           },
           "pkToi": {
             "field": "TOI",
-            "value": 95.48003,
+            "value": 99.490005,
             "rank": 2
           }
         }
@@ -129545,33 +129555,33 @@
         "source": "49ing_nhl",
         "player_id": 95032,
         "team": "FLA",
-        "toi": 43.49,
-        "toig": 1.2425714285714287,
-        "gp": 35,
+        "toi": 45.430004,
+        "toig": 1.2619445555555555,
+        "gp": 36,
         "igf": 0,
         "icf": 1,
-        "icf60": 1.3796274473290673,
-        "rel_xgfp": -0.037663076,
-        "rel_xgap": -0.03766310214996338,
+        "icf60": 1.3207130653495451,
+        "rel_xgfp": -0.036102075,
+        "rel_xgap": -0.03610199689865112,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 15,
+            "value": 16,
             "rank": 2
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.07107818,
+            "value": -0.06317344,
             "rank": 15
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 29.291078259232357,
+            "value": 29.19904831378294,
             "rank": 2
           },
           "pkToi": {
             "field": "TOI",
-            "value": 43.49,
+            "value": 45.430004,
             "rank": 9
           }
         }
@@ -129953,13 +129963,13 @@
         "player_id": 66581,
         "team": "CAR",
         "toi": 0.02,
-        "toig": 0.0007407407407407407,
-        "gp": 27,
+        "toig": 0.0007142857142857143,
+        "gp": 28,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.029730022,
-        "rel_xgap": -0.029729943722486496,
+        "rel_xgfp": -0.029729903,
+        "rel_xgap": -0.029729939997196198,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -129968,12 +129978,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.04370433,
-            "rank": 3
+            "value": 0.021344006,
+            "rank": 10
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 19.214801332153193,
+            "value": 19.06555227405697,
             "rank": 9
           },
           "pkToi": {
@@ -130359,28 +130369,28 @@
         "source": "49ing_nhl",
         "player_id": 206755,
         "team": "CAR",
-        "toi": 40.09,
-        "toig": 1.2148484848484848,
-        "gp": 33,
+        "toi": 40.989998,
+        "toig": 1.2055881764705882,
+        "gp": 34,
         "igf": 1,
         "icf": 6,
-        "icf60": 8.979795426036217,
-        "rel_xgfp": -0.021472976,
+        "icf60": 8.782630367448709,
+        "rel_xgfp": -0.021472946,
         "rel_xgap": -0.0214729905128479,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 5,
-            "rank": 9
+            "rank": 10
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.091884375,
+            "value": -0.095555305,
             "rank": 19
           },
           "pkToi": {
             "field": "TOI",
-            "value": 40.09,
+            "value": 40.989998,
             "rank": 10
           }
         }
@@ -130761,12 +130771,12 @@
         "source": "49ing_nhl",
         "player_id": 189371,
         "team": "FLA",
-        "toi": 5.3099995,
-        "toig": 0.15171427142857144,
-        "gp": 35,
+        "toi": 5.3100004,
+        "toig": 0.1475000111111111,
+        "gp": 36,
         "igf": 1,
         "icf": 1,
-        "icf60": 11.299436164698673,
+        "icf60": 11.299434135323681,
         "rel_xgfp": 0.116009474,
         "rel_xgap": 0.11600953340530396,
         "metrics": {
@@ -130777,17 +130787,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.11822492,
-            "rank": 2
+            "value": 0.11216575,
+            "rank": 3
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 19.532906173685816,
+            "value": 20.955573646677824,
             "rank": 9
           },
           "pkToi": {
             "field": "TOI",
-            "value": 5.3099995,
+            "value": 5.3100004,
             "rank": 13
           }
         }
@@ -131168,14 +131178,14 @@
         "source": "49ing_nhl",
         "player_id": 299319,
         "team": "FLA",
-        "toi": 82.420006,
-        "toig": 2.3548573142857143,
-        "gp": 35,
+        "toi": 83.94001,
+        "toig": 2.3316669444444447,
+        "gp": 36,
         "igf": 0,
         "icf": 4,
-        "icf60": 2.9119143789824173,
-        "rel_xgfp": -0.10471814,
-        "rel_xgap": -0.10471796989440918,
+        "icf60": 2.8591847892032356,
+        "rel_xgfp": -0.10695785,
+        "rel_xgap": -0.10695779323577881,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -131184,18 +131194,18 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0051647723,
-            "rank": 11
+            "value": -0.0009799302,
+            "rank": 12
           },
           "ppShooter": {
             "field": "iCF60",
             "value": 15.242935298901964,
-            "rank": 11
+            "rank": 12
           },
           "pkToi": {
             "field": "TOI",
-            "value": 82.420006,
-            "rank": 4
+            "value": 83.94001,
+            "rank": 5
           }
         }
       },
@@ -131575,33 +131585,33 @@
         "source": "49ing_nhl",
         "player_id": 360145,
         "team": "FLA",
-        "toi": 84.950005,
-        "toig": 2.4985295588235297,
-        "gp": 34,
+        "toi": 86.37999,
+        "toig": 2.4679997142857144,
+        "gp": 35,
         "igf": 0,
         "icf": 13,
-        "icf60": 9.181871194452375,
-        "rel_xgfp": -0.0132905245,
-        "rel_xgap": -0.01329052448272705,
+        "icf60": 9.029869109674811,
+        "rel_xgfp": -0.018891856,
+        "rel_xgap": -0.01889193058013916,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 9,
-            "rank": 5
+            "rank": 6
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.036468685,
-            "rank": 6
+            "value": 0.029519737,
+            "rank": 7
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 21.967045186473843,
+            "value": 21.653540922260532,
             "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 84.950005,
+            "value": 86.37999,
             "rank": 3
           }
         }
@@ -132334,7 +132344,7 @@
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.16488713,
+            "value": -0.16488716,
             "rank": 20
           },
           "pkToi": {
@@ -132718,14 +132728,14 @@
         "source": "49ing_nhl",
         "player_id": 160791,
         "team": "CAR",
-        "toi": 68.33,
-        "toig": 1.9522857142857142,
-        "gp": 35,
+        "toi": 69.299995,
+        "toig": 1.924999861111111,
+        "gp": 36,
         "igf": 1,
         "icf": 4,
-        "icf60": 3.5123663627786494,
-        "rel_xgfp": 0.13848995,
-        "rel_xgap": 0.13848990201950073,
+        "icf60": 3.4632036919666436,
+        "rel_xgfp": 0.13780142,
+        "rel_xgap": 0.1378016471862793,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -132734,17 +132744,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.023595572,
-            "rank": 10
+            "value": 0.027818918,
+            "rank": 9
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 8.50661708521225,
+            "value": 8.506616318431316,
             "rank": 14
           },
           "pkToi": {
             "field": "TOI",
-            "value": 68.33,
+            "value": 69.299995,
             "rank": 5
           }
         }
@@ -133126,8 +133136,8 @@
         "player_id": 233030,
         "team": "FLA",
         "toi": 2.97,
-        "toig": 0.09000000000000001,
-        "gp": 33,
+        "toig": 0.08735294117647059,
+        "gp": 34,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -133136,18 +133146,18 @@
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 9,
+            "value": 10,
             "rank": 5
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.15953475,
+            "value": 0.15290293,
             "rank": 1
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 18.17395019071835,
-            "rank": 10
+            "value": 18.14558394282687,
+            "rank": 11
           },
           "pkToi": {
             "field": "TOI",
@@ -133532,14 +133542,14 @@
         "source": "49ing_nhl",
         "player_id": 10157,
         "team": "CAR",
-        "toi": 47.889996,
-        "toig": 2.2804759999999997,
-        "gp": 21,
+        "toi": 50.46,
+        "toig": 2.2936363636363635,
+        "gp": 22,
         "igf": 0,
         "icf": 2,
-        "icf60": 2.5057425576954095,
-        "rel_xgfp": -0.027619064,
-        "rel_xgap": -0.027619004249572754,
+        "icf60": 2.3781213273332362,
+        "rel_xgfp": -0.040673137,
+        "rel_xgap": -0.040673255920410156,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -133548,17 +133558,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.041850865,
-            "rank": 4
+            "value": 0.03675306,
+            "rank": 5
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 25.078368206553286,
+            "value": 27.579162518085962,
             "rank": 3
           },
           "pkToi": {
             "field": "TOI",
-            "value": 47.889996,
+            "value": 50.46,
             "rank": 8
           }
         }
@@ -133937,28 +133947,28 @@
         "source": "49ing_nhl",
         "player_id": 86366,
         "team": "FLA",
-        "toi": 101.549995,
-        "toig": 2.986764558823529,
-        "gp": 34,
+        "toi": 102.83002,
+        "toig": 2.9380005714285717,
+        "gp": 35,
         "igf": 0,
         "icf": 4,
-        "icf60": 2.36336790564884,
-        "rel_xgfp": -0.03710024,
-        "rel_xgap": -0.037100255489349365,
+        "icf60": 2.333948848713205,
+        "rel_xgfp": -0.029041521,
+        "rel_xgap": -0.02904146909713745,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 2,
-            "rank": 14
+            "value": 3,
+            "rank": 12
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.032277644,
-            "rank": 7
+            "value": 0.030044317,
+            "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 101.549995,
+            "value": 102.83002,
             "rank": 1
           }
         }
@@ -134340,8 +134350,8 @@
         "player_id": 574744,
         "team": "CAR",
         "toi": 1.51,
-        "toig": 0.04314285714285714,
-        "gp": 35,
+        "toig": 0.041944444444444444,
+        "gp": 36,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -134355,13 +134365,13 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.01956296,
+            "value": 0.015021741,
             "rank": 11
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 21.85199483388612,
-            "rank": 6
+            "value": 21.515217167328014,
+            "rank": 7
           },
           "pkToi": {
             "field": "TOI",
@@ -134747,8 +134757,8 @@
         "player_id": 88662,
         "team": "CAR",
         "toi": 0.67,
-        "toig": 0.019142857142857145,
-        "gp": 35,
+        "toig": 0.018611111111111113,
+        "gp": 36,
         "igf": 0,
         "icf": 1,
         "icf60": 89.55223657527733,
@@ -134762,7 +134772,7 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.058947742,
+            "value": 0.07672769,
             "rank": 1
           },
           "pkToi": {
@@ -135152,8 +135162,8 @@
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.1776683,
-        "rel_xgap": -0.17766815423965454,
+        "rel_xgfp": -0.17766833,
+        "rel_xgap": -0.17766818404197693,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -135162,7 +135172,7 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.1776683,
+            "value": -0.17766833,
             "rank": 20
           },
           "pkToi": {
@@ -135901,8 +135911,8 @@
         "player_id": 328556,
         "team": "CAR",
         "toi": 0.3,
-        "toig": 0.00909090909090909,
-        "gp": 33,
+        "toig": 0.008823529411764706,
+        "gp": 34,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -135916,12 +135926,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.026923954,
-            "rank": 9
+            "value": 0.03606987,
+            "rank": 6
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 25.002171453346406,
+            "value": 25.59726695847579,
             "rank": 4
           },
           "pkToi": {
@@ -136307,33 +136317,33 @@
         "source": "49ing_nhl",
         "player_id": 49042,
         "team": "FLA",
-        "toi": 93.76999,
-        "toig": 2.8415148484848487,
-        "gp": 33,
+        "toi": 94.289986,
+        "toig": 2.7732348823529414,
+        "gp": 34,
         "igf": 1,
         "icf": 9,
-        "icf60": 5.758772136800259,
-        "rel_xgfp": -0.007415071,
-        "rel_xgap": -0.007415056228637695,
+        "icf60": 5.727013279712062,
+        "rel_xgfp": -0.006072201,
+        "rel_xgap": -0.006072044372558594,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 3,
-            "rank": 11
+            "rank": 12
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.08594194,
+            "value": 0.0875012,
             "rank": 4
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 21.83582733504442,
-            "rank": 7
+            "value": 21.2933780848322,
+            "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 93.76999,
+            "value": 94.289986,
             "rank": 2
           }
         }
@@ -136715,8 +136725,8 @@
         "player_id": 638444,
         "team": "FLA",
         "toi": 2.24,
-        "toig": 0.07,
-        "gp": 32,
+        "toig": 0.06787878787878789,
+        "gp": 33,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -136730,8 +136740,8 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.031894,
-            "rank": 14
+            "value": -0.028059006,
+            "rank": 13
           },
           "pkToi": {
             "field": "TOI",
@@ -137116,14 +137126,14 @@
         "source": "49ing_nhl",
         "player_id": 556512,
         "team": "CAR",
-        "toi": 22.320004,
-        "toig": 0.656470705882353,
-        "gp": 34,
+        "toi": 22.469997,
+        "toig": 0.6419999142857142,
+        "gp": 35,
         "igf": 1,
         "icf": 2,
-        "icf60": 5.376343240663436,
-        "rel_xgfp": -0.014490008,
-        "rel_xgap": -0.014489948749542236,
+        "icf60": 5.340454555100481,
+        "rel_xgfp": -0.014490038,
+        "rel_xgap": -0.014489829540252686,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -137132,17 +137142,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.023641288,
+            "value": -0.027717829,
             "rank": 14
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 28.86929229244387,
+            "value": 28.464129697624664,
             "rank": 2
           },
           "pkToi": {
             "field": "TOI",
-            "value": 22.320004,
+            "value": 22.469997,
             "rank": 11
           }
         }
@@ -137523,33 +137533,33 @@
         "source": "49ing_nhl",
         "player_id": 50044,
         "team": "FLA",
-        "toi": 22.740002,
-        "toig": 1.7492309230769232,
-        "gp": 13,
+        "toi": 24.660004,
+        "toig": 1.7614288571428571,
+        "gp": 14,
         "igf": 0,
         "icf": 1,
-        "icf60": 2.6385222326881284,
-        "rel_xgfp": 0.053604104,
-        "rel_xgap": 0.0536041259765625,
+        "icf60": 2.4330896630072805,
+        "rel_xgfp": 0.049073968,
+        "rel_xgap": 0.04907393455505371,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 3,
+            "value": 4,
             "rank": 11
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.021608353,
-            "rank": 12
+            "value": 0.0031921864,
+            "rank": 10
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 15.215552957486604,
-            "rank": 12
+            "value": 20.260492487916906,
+            "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 22.740002,
+            "value": 24.660004,
             "rank": 10
           }
         }
@@ -137931,13 +137941,13 @@
         "player_id": 116967,
         "team": "FLA",
         "toi": 1.0899999,
-        "toig": 0.031142854285714287,
-        "gp": 35,
+        "toig": 0.030277775,
+        "gp": 36,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.043168783,
-        "rel_xgap": 0.04316878691315651,
+        "rel_xgfp": 0.02441281,
+        "rel_xgap": 0.02441299334168434,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -137946,12 +137956,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.051591367,
+            "value": 0.045658708,
             "rank": 5
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 23.73000234554568,
+            "value": 23.891964297448876,
             "rank": 5
           },
           "pkToi": {
@@ -138337,14 +138347,14 @@
         "source": "49ing_nhl",
         "player_id": 5995,
         "team": "FLA",
-        "toi": 71.69999,
-        "toig": 2.1088232352941176,
-        "gp": 34,
+        "toi": 72.329994,
+        "toig": 2.066571257142857,
+        "gp": 35,
         "igf": 0,
         "icf": 6,
-        "icf60": 5.020921250058923,
-        "rel_xgfp": -0.010130465,
-        "rel_xgap": -0.01013040542602539,
+        "icf60": 4.977188287839474,
+        "rel_xgfp": -0.010130458,
+        "rel_xgap": -0.010130345821380615,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -138353,17 +138363,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.08103639,
+            "value": -0.0784328,
             "rank": 16
           },
           "ppShooter": {
             "field": "iCF60",
             "value": 21.60215902926089,
-            "rank": 8
+            "rank": 7
           },
           "pkToi": {
             "field": "TOI",
-            "value": 71.69999,
+            "value": 72.329994,
             "rank": 7
           }
         }
@@ -138744,9 +138754,9 @@
         "source": "49ing_nhl",
         "player_id": 201473,
         "team": "FLA",
-        "toi": 0.93,
-        "toig": 0.026571428571428572,
-        "gp": 35,
+        "toi": 0.92999995,
+        "toig": 0.025833331944444444,
+        "gp": 36,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -138760,17 +138770,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.11447081,
-            "rank": 3
+            "value": 0.1216979,
+            "rank": 2
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 28.84838811823827,
+            "value": 29.164825715139152,
             "rank": 3
           },
           "pkToi": {
             "field": "TOI",
-            "value": 0.93,
+            "value": 0.92999995,
             "rank": 22
           }
         }
@@ -139150,27 +139160,27 @@
         "player_id": 122787,
         "team": "CAR",
         "toi": 0.8,
-        "toig": 0.022857142857142857,
-        "gp": 35,
+        "toig": 0.022222222222222223,
+        "gp": 36,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.03979045,
-        "rel_xgap": -0.039790503680706024,
+        "rel_xgfp": -0.03912586,
+        "rel_xgap": -0.039125796407461166,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 5,
-            "rank": 9
+            "rank": 10
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.04106289,
-            "rank": 6
+            "value": 0.028661132,
+            "rank": 8
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 20.079678833533197,
+            "value": 20.240056290051776,
             "rank": 8
           },
           "pkToi": {
@@ -139556,33 +139566,33 @@
         "source": "49ing_nhl",
         "player_id": 14360,
         "team": "CAR",
-        "toi": 0.87000006,
-        "toig": 0.03346154076923077,
-        "gp": 26,
+        "toi": 0.87,
+        "toig": 0.03222222222222222,
+        "gp": 27,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.036623955,
-        "rel_xgap": 0.03662402927875519,
+        "rel_xgfp": 0.036624014,
+        "rel_xgap": 0.036624033004045486,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 5,
-            "rank": 9
+            "rank": 10
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.041594505,
-            "rank": 5
+            "value": 0.038500607,
+            "rank": 4
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 13.363029634421995,
+            "value": 13.160781930165012,
             "rank": 11
           },
           "pkToi": {
             "field": "TOI",
-            "value": 0.87000006,
+            "value": 0.87,
             "rank": 18
           }
         }
@@ -139961,29 +139971,29 @@
         "source": "49ing_nhl",
         "player_id": 94439,
         "team": "FLA",
-        "toi": 81.78,
-        "toig": 2.3365714285714287,
-        "gp": 35,
+        "toi": 84.579994,
+        "toig": 2.3494442777777778,
+        "gp": 36,
         "igf": 0,
         "icf": 1,
-        "icf60": 0.7336757262851584,
-        "rel_xgfp": -0.048713923,
-        "rel_xgap": -0.048713862895965576,
+        "icf60": 0.7093876107031266,
+        "rel_xgfp": -0.05433338,
+        "rel_xgap": -0.054333508014678955,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 3,
-            "rank": 11
+            "rank": 12
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.026394397,
+            "value": 0.025135279,
             "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 81.78,
-            "rank": 5
+            "value": 84.579994,
+            "rank": 4
           }
         }
       },
@@ -140363,14 +140373,14 @@
         "source": "49ing_nhl",
         "player_id": 97621,
         "team": "CAR",
-        "toi": 101.10002,
-        "toig": 2.888572,
-        "gp": 35,
+        "toi": 105.09002,
+        "toig": 2.9191672222222222,
+        "gp": 36,
         "igf": 0,
         "icf": 3,
-        "icf60": 1.7804150540675683,
-        "rel_xgfp": -0.19571021,
-        "rel_xgap": -0.19571024179458618,
+        "icf60": 1.7128172715695882,
+        "rel_xgfp": -0.19418839,
+        "rel_xgap": -0.19418859481811523,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -140379,12 +140389,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.07183647,
+            "value": -0.06487805,
             "rank": 17
           },
           "pkToi": {
             "field": "TOI",
-            "value": 101.10002,
+            "value": 105.09002,
             "rank": 1
           }
         }
@@ -140763,23 +140773,23 @@
         "source": "49ing_nhl",
         "player_id": 18085,
         "team": "FLA",
-        "toi": 11.349999,
-        "toig": 0.5159090454545455,
+        "toi": 11.35,
+        "toig": 0.5159090909090909,
         "gp": 22,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.110477954,
-        "rel_xgap": 0.1104779839515686,
+        "rel_xgfp": 0.11047796,
+        "rel_xgap": 0.11047786474227905,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.029691517,
-            "rank": 13
+            "value": -0.029691368,
+            "rank": 14
           },
           "pkToi": {
             "field": "TOI",
-            "value": 11.349999,
+            "value": 11.35,
             "rank": 12
           }
         }
@@ -141158,23 +141168,23 @@
         "source": "49ing_nhl",
         "player_id": 75018,
         "team": "FLA",
-        "toi": 58.530003,
-        "toig": 2.0182759655172413,
-        "gp": 29,
+        "toi": 59.05,
+        "toig": 1.9683333333333333,
+        "gp": 30,
         "igf": 0,
         "icf": 2,
-        "icf60": 2.050230560083956,
-        "rel_xgfp": 0.11288941,
-        "rel_xgap": 0.11288946866989136,
+        "icf60": 2.032176148186746,
+        "rel_xgfp": 0.112889424,
+        "rel_xgap": 0.11288958787918091,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.14687628,
+            "value": -0.14337659,
             "rank": 19
           },
           "pkToi": {
             "field": "TOI",
-            "value": 58.530003,
+            "value": 59.05,
             "rank": 8
           }
         }
@@ -141555,14 +141565,14 @@
         "source": "49ing_nhl",
         "player_id": 152111,
         "team": "CAR",
-        "toi": 59.610004,
-        "toig": 1.7031429714285715,
-        "gp": 35,
+        "toi": 61.620003,
+        "toig": 1.71166675,
+        "gp": 36,
         "igf": 1,
-        "icf": 14,
-        "icf60": 14.0915943238384,
-        "rel_xgfp": 0.1832876,
-        "rel_xgap": 0.1832876205444336,
+        "icf": 15,
+        "icf60": 14.605646866023902,
+        "rel_xgfp": 0.18328762,
+        "rel_xgap": 0.18328779935836792,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -141571,17 +141581,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.03192079,
-            "rank": 7
+            "value": 0.04357624,
+            "rank": 3
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 31.725377991169438,
+            "value": 31.204993865595434,
             "rank": 1
           },
           "pkToi": {
             "field": "TOI",
-            "value": 59.610004,
+            "value": 61.620003,
             "rank": 6
           }
         }
@@ -141962,14 +141972,14 @@
         "source": "49ing_nhl",
         "player_id": 44271,
         "team": "CAR",
-        "toi": 75.749985,
-        "toig": 2.1642852857142856,
-        "gp": 35,
+        "toi": 78.31999,
+        "toig": 2.175555277777778,
+        "gp": 36,
         "igf": 0,
         "icf": 11,
-        "icf60": 8.712873042216394,
-        "rel_xgfp": -0.067877755,
-        "rel_xgap": -0.06787782907485962,
+        "icf60": 8.426967145867765,
+        "rel_xgfp": -0.076321766,
+        "rel_xgap": -0.07632178068161011,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -141978,12 +141988,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.005317509,
-            "rank": 13
+            "value": 0.00080263615,
+            "rank": 12
           },
           "pkToi": {
             "field": "TOI",
-            "value": 75.749985,
+            "value": 78.31999,
             "rank": 3
           }
         }
@@ -142362,14 +142372,14 @@
         "source": "49ing_nhl",
         "player_id": 90355,
         "team": "FLA",
-        "toi": 79.17,
-        "toig": 2.262,
-        "gp": 35,
+        "toi": 81.899994,
+        "toig": 2.2749998333333337,
+        "gp": 36,
         "igf": 0,
         "icf": 3,
-        "icf60": 2.2735885330689016,
-        "rel_xgfp": 0.023137532,
-        "rel_xgap": 0.02313750982284546,
+        "icf60": 2.1978023615912217,
+        "rel_xgfp": 0.011438571,
+        "rel_xgap": 0.011438548564910889,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -142378,17 +142388,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0176768,
+            "value": 0.016646743,
             "rank": 9
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 23.783311051294092,
+            "value": 24.809031442586242,
             "rank": 4
           },
           "pkToi": {
             "field": "TOI",
-            "value": 79.17,
+            "value": 81.899994,
             "rank": 6
           }
         }
@@ -142769,14 +142779,14 @@
         "source": "49ing_nhl",
         "player_id": 146518,
         "team": "CAR",
-        "toi": 55.87,
-        "toig": 1.802258064516129,
-        "gp": 31,
+        "toi": 57.359997,
+        "toig": 1.79249990625,
+        "gp": 32,
         "igf": 0,
         "icf": 3,
-        "icf60": 3.221764872762057,
-        "rel_xgfp": -0.066701874,
-        "rel_xgap": -0.06670200824737549,
+        "icf60": 3.138075489112251,
+        "rel_xgfp": -0.06670186,
+        "rel_xgap": -0.06670194864273071,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -142785,17 +142795,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0354051,
-            "rank": 15
+            "value": -0.040338874,
+            "rank": 16
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 22.328549278295153,
-            "rank": 5
+            "value": 21.926387007208593,
+            "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 55.87,
+            "value": 57.359997,
             "rank": 7
           }
         }
@@ -143174,14 +143184,14 @@
         "source": "49ing_nhl",
         "player_id": 308192,
         "team": "CAR",
-        "toi": 69.999985,
-        "toig": 2.058823088235294,
-        "gp": 34,
+        "toi": 72.03,
+        "toig": 2.058,
+        "gp": 35,
         "igf": 0,
         "icf": 3,
-        "icf60": 2.5714291319556386,
-        "rel_xgfp": 0.13820904,
-        "rel_xgap": 0.13820910453796387,
+        "icf60": 2.4989588095305684,
+        "rel_xgfp": 0.13716492,
+        "rel_xgap": 0.1371648907661438,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -143190,17 +143200,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.03174734,
-            "rank": 8
+            "value": 0.03482914,
+            "rank": 7
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 13.066201526161288,
+            "value": 13.066202611605652,
             "rank": 12
           },
           "pkToi": {
             "field": "TOI",
-            "value": 69.999985,
+            "value": 72.03,
             "rank": 4
           }
         }
@@ -143581,33 +143591,33 @@
         "source": "49ing_nhl",
         "player_id": 191959,
         "team": "VGK",
-        "toi": 48.420002,
-        "toig": 1.3450000555555555,
-        "gp": 36,
+        "toi": 50.380005,
+        "toig": 1.3616217567567568,
+        "gp": 37,
         "igf": 1,
         "icf": 7,
-        "icf60": 8.674101255549017,
-        "rel_xgfp": -0.059840247,
-        "rel_xgap": -0.05984020233154297,
+        "icf60": 8.336640716430061,
+        "rel_xgfp": -0.06387336,
+        "rel_xgap": -0.063873291015625,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 13,
-            "rank": 1
+            "rank": 2
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.028736413,
-            "rank": 15
+            "value": -0.03375244,
+            "rank": 17
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 15.865485097460631,
+            "value": 15.383600822696438,
             "rank": 7
           },
           "pkToi": {
             "field": "TOI",
-            "value": 48.420002,
+            "value": 50.380005,
             "rank": 5
           }
         }
@@ -144725,27 +144735,27 @@
         "player_id": 56038,
         "team": "VGK",
         "toi": 1.96,
-        "toig": 0.05444444444444444,
-        "gp": 36,
+        "toig": 0.05297297297297297,
+        "gp": 37,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
         "rel_xgfp": -0.1122357,
-        "rel_xgap": -0.11223572492599487,
+        "rel_xgap": -0.11223578453063965,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 13,
-            "rank": 1
+            "rank": 2
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.15820587,
-            "rank": 1
+            "value": 0.14060414,
+            "rank": 2
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 30.75345811492235,
+            "value": 31.51395060046358,
             "rank": 1
           },
           "pkToi": {
@@ -145131,33 +145141,33 @@
         "source": "49ing_nhl",
         "player_id": 582646,
         "team": "VGK",
-        "toi": 5.5800004,
-        "toig": 0.15942858285714287,
-        "gp": 35,
+        "toi": 5.58,
+        "toig": 0.155,
+        "gp": 36,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.27127162,
-        "rel_xgap": -0.2712715268135071,
+        "rel_xgfp": -0.27127156,
+        "rel_xgap": -0.27127155661582947,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 5,
+            "value": 6,
             "rank": 10
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.053988963,
-            "rank": 17
+            "value": -0.0284549,
+            "rank": 15
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 23.88199749396423,
-            "rank": 3
+            "value": 23.08736769766809,
+            "rank": 4
           },
           "pkToi": {
             "field": "TOI",
-            "value": 5.5800004,
+            "value": 5.58,
             "rank": 14
           }
         }
@@ -145554,13 +145564,13 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.14074224,
-            "rank": 2
+            "value": 0.14074194,
+            "rank": 1
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 23.28683490688208,
-            "rank": 4
+            "value": 23.286843526140974,
+            "rank": 3
           },
           "pkToi": {
             "field": "TOI",
@@ -146353,8 +146363,8 @@
         "player_id": 446950,
         "team": "VGK",
         "toi": 2.1,
-        "toig": 0.06363636363636364,
-        "gp": 33,
+        "toig": 0.061764705882352944,
+        "gp": 34,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -146368,8 +146378,8 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.11077288,
-            "rank": 19
+            "value": -0.09989804,
+            "rank": 18
           },
           "pkToi": {
             "field": "TOI",
@@ -147936,13 +147946,13 @@
         "player_id": 597781,
         "team": "VGK",
         "toi": 0.21000001,
-        "toig": 0.005833333611111111,
-        "gp": 36,
+        "toig": 0.0056756759459459455,
+        "gp": 37,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.0015731454,
-        "rel_xgap": 0.0015731751918792725,
+        "rel_xgfp": 0.013163865,
+        "rel_xgap": 0.013163909316062927,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -147951,12 +147961,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.055575192,
+            "value": 0.05957395,
             "rank": 3
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 12.679960614555624,
+            "value": 11.950703076280456,
             "rank": 11
           },
           "pkToi": {
@@ -148747,33 +148757,33 @@
         "source": "49ing_nhl",
         "player_id": 101581,
         "team": "VGK",
-        "toi": 46.399998,
-        "toig": 1.2888888333333333,
-        "gp": 36,
+        "toi": 46.399986,
+        "toig": 1.2540536756756757,
+        "gp": 37,
         "igf": 0,
         "icf": 3,
-        "icf60": 3.879310536186146,
-        "rel_xgfp": 0.018690571,
-        "rel_xgap": 0.01869070529937744,
+        "icf60": 3.8793114929792285,
+        "rel_xgfp": 0.018690586,
+        "rel_xgap": 0.018690526485443115,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 5,
-            "rank": 10
+            "rank": 11
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.033438206,
+            "value": 0.02137494,
             "rank": 6
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 15.004412321729689,
+            "value": 14.714366593028856,
             "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 46.399998,
+            "value": 46.399986,
             "rank": 6
           }
         }
@@ -151114,16 +151124,16 @@
         "icf": 3,
         "icf60": 5.291004626525262,
         "rel_xgfp": -0.09656889,
-        "rel_xgap": -0.09656888246536255,
+        "rel_xgap": -0.09656894207000732,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 8,
-            "rank": 7
+            "rank": 8
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.03122142,
+            "value": -0.03122127,
             "rank": 16
           },
           "pkToi": {
@@ -151507,13 +151517,13 @@
         "source": "49ing_nhl",
         "player_id": 86137,
         "team": "VGK",
-        "toi": 30.440008,
-        "toig": 0.8455557777777778,
-        "gp": 36,
+        "toi": 31.08,
+        "toig": 0.84,
+        "gp": 37,
         "igf": 0,
         "icf": 3,
-        "icf60": 5.913270424681335,
-        "rel_xgfp": 0.0025239885,
+        "icf60": 5.791505805722549,
+        "rel_xgfp": 0.0025240034,
         "rel_xgap": 0.0025238990783691406,
         "metrics": {
           "topScorer": {
@@ -151523,17 +151533,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.017232358,
+            "value": -0.012270093,
             "rank": 12
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 14.36093604512189,
+            "value": 13.904980897784249,
             "rank": 9
           },
           "pkToi": {
             "field": "TOI",
-            "value": 30.440008,
+            "value": 31.08,
             "rank": 12
           }
         }
@@ -152314,23 +152324,23 @@
         "source": "49ing_nhl",
         "player_id": 195951,
         "team": "VGK",
-        "toi": 30.909994,
-        "toig": 1.3439127826086956,
-        "gp": 23,
+        "toi": 31.679996,
+        "toig": 1.3199998333333334,
+        "gp": 24,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.055567004,
-        "rel_xgap": -0.055567145347595215,
+        "rel_xgfp": -0.05556699,
+        "rel_xgap": -0.055567026138305664,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.027603388,
+            "value": -0.022045076,
             "rank": 14
           },
           "pkToi": {
             "field": "TOI",
-            "value": 30.909994,
+            "value": 31.679996,
             "rank": 11
           }
         }
@@ -152709,13 +152719,13 @@
         "source": "49ing_nhl",
         "player_id": 177710,
         "team": "VGK",
-        "toi": 36.339996,
-        "toig": 1.5141665,
-        "gp": 24,
+        "toi": 36.34,
+        "toig": 1.4536000000000002,
+        "gp": 25,
         "igf": 0,
         "icf": 1,
-        "icf60": 1.6510733639628852,
-        "rel_xgfp": 0.18600702,
+        "icf60": 1.651073190645741,
+        "rel_xgfp": 0.18600701,
         "rel_xgap": 0.18600702285766602,
         "metrics": {
           "topScorer": {
@@ -152725,12 +152735,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0062233806,
-            "rank": 10
+            "value": 0.0089454055,
+            "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 36.339996,
+            "value": 36.34,
             "rank": 8
           }
         }
@@ -155092,14 +155102,14 @@
         "source": "49ing_nhl",
         "player_id": 39372,
         "team": "VGK",
-        "toi": 35.010002,
-        "toig": 1.0002857714285713,
-        "gp": 35,
+        "toi": 35.759995,
+        "toig": 0.9933331944444446,
+        "gp": 36,
         "igf": 1,
         "icf": 3,
-        "icf60": 5.141387861091419,
-        "rel_xgfp": -0.08191836,
-        "rel_xgap": -0.08191835880279541,
+        "icf60": 5.033557820194601,
+        "rel_xgfp": -0.08191843,
+        "rel_xgap": -0.08191841840744019,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -155108,12 +155118,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.13782197,
+            "value": -0.1198937,
             "rank": 20
           },
           "pkToi": {
             "field": "TOI",
-            "value": 35.010002,
+            "value": 35.759995,
             "rank": 9
           }
         }
@@ -155494,14 +155504,14 @@
         "source": "49ing_nhl",
         "player_id": 19432,
         "team": "VGK",
-        "toi": 63.229992,
-        "toig": 1.7563886666666668,
-        "gp": 36,
+        "toi": 63.929996,
+        "toig": 1.7278377297297298,
+        "gp": 37,
         "igf": 1,
         "icf": 10,
-        "icf60": 9.489167748543425,
-        "rel_xgfp": 0.07088973,
-        "rel_xgap": 0.07088965177536011,
+        "icf60": 9.385265648956537,
+        "rel_xgfp": 0.06780651,
+        "rel_xgap": 0.06780648231506348,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -155510,17 +155520,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.014012933,
-            "rank": 11
+            "value": -0.0088841915,
+            "rank": 10
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 13.65187689611933,
+            "value": 13.242108393292801,
             "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 63.229992,
+            "value": 63.929996,
             "rank": 3
           }
         }
@@ -156222,14 +156232,14 @@
         "source": "49ing_nhl",
         "player_id": 31079,
         "team": "VGK",
-        "toi": 88.07002,
-        "toig": 2.4463894444444443,
-        "gp": 36,
+        "toi": 90.19002,
+        "toig": 2.4375681081081084,
+        "gp": 37,
         "igf": 0,
         "icf": 2,
-        "icf60": 1.3625521656577018,
-        "rel_xgfp": -0.11531289,
-        "rel_xgap": -0.11531281471252441,
+        "icf60": 1.330524187265351,
+        "rel_xgfp": -0.118042305,
+        "rel_xgap": -0.11804211139678955,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -156238,12 +156248,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0031804442,
-            "rank": 9
+            "value": -0.015645266,
+            "rank": 13
           },
           "pkToi": {
             "field": "TOI",
-            "value": 88.07002,
+            "value": 90.19002,
             "rank": 1
           }
         }
@@ -156622,33 +156632,33 @@
         "source": "49ing_nhl",
         "player_id": 32806,
         "team": "VGK",
-        "toi": 38.309998,
-        "toig": 1.1971874375,
-        "gp": 32,
+        "toi": 39.55,
+        "toig": 1.1984848484848485,
+        "gp": 33,
         "igf": 3,
         "icf": 4,
-        "icf60": 6.264683249664235,
-        "rel_xgfp": -0.023763567,
-        "rel_xgap": -0.023763537406921387,
+        "icf60": 6.068268132230624,
+        "rel_xgfp": -0.021922365,
+        "rel_xgap": -0.02192234992980957,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 13,
+            "value": 14,
             "rank": 1
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.08410609,
-            "rank": 18
+            "value": -0.11046222,
+            "rank": 19
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.372476377466356,
+            "value": 16.25615620989753,
             "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 38.309998,
+            "value": 39.55,
             "rank": 7
           }
         }
@@ -157821,14 +157831,14 @@
         "source": "49ing_nhl",
         "player_id": 186311,
         "team": "CBJ",
-        "toi": 62.70001,
-        "toig": 1.8441179411764705,
-        "gp": 34,
+        "toi": 64.140015,
+        "toig": 1.8325718571428573,
+        "gp": 35,
         "igf": 0,
-        "icf": 2,
-        "icf60": 1.9138753419157724,
-        "rel_xgfp": 0.11166877,
-        "rel_xgap": 0.11166870594024658,
+        "icf": 4,
+        "icf60": 3.7418139256044993,
+        "rel_xgfp": 0.13167268,
+        "rel_xgap": 0.13167273998260498,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -157837,17 +157847,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.05902955,
-            "rank": 2
+            "value": 0.047011852,
+            "rank": 4
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 24.66067428905966,
+            "value": 24.91976712557542,
             "rank": 3
           },
           "pkToi": {
             "field": "TOI",
-            "value": 62.70001,
+            "value": 64.140015,
             "rank": 2
           }
         }
@@ -158635,13 +158645,13 @@
         "source": "49ing_nhl",
         "player_id": 201844,
         "team": "CBJ",
-        "toi": 28.760004,
-        "toig": 0.8458824705882353,
-        "gp": 34,
+        "toi": 28.759998,
+        "toig": 0.8217142285714285,
+        "gp": 35,
         "igf": 0,
         "icf": 4,
-        "icf60": 8.344922331594105,
-        "rel_xgfp": -0.021415077,
+        "icf60": 8.344923991887269,
+        "rel_xgfp": -0.021415114,
         "rel_xgap": -0.02141517400741577,
         "metrics": {
           "topScorer": {
@@ -158651,12 +158661,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0047387183,
-            "rank": 9
+            "value": -0.013439387,
+            "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 28.760004,
+            "value": 28.759998,
             "rank": 11
           }
         }
@@ -159025,18 +159035,18 @@
         "source": "49ing_nhl",
         "player_id": 107449,
         "team": "CBJ",
-        "toi": 8.61,
-        "toig": 1.23,
+        "toi": 8.610001,
+        "toig": 1.230000142857143,
         "gp": 7,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.03960466,
-        "rel_xgap": -0.03960460424423218,
+        "rel_xgfp": -0.039604656,
+        "rel_xgap": -0.0396045446395874,
         "metrics": {
           "pkToi": {
             "field": "TOI",
-            "value": 8.61,
+            "value": 8.610001,
             "rank": 16
           }
         }
@@ -160184,33 +160194,33 @@
         "source": "49ing_nhl",
         "player_id": 85013,
         "team": "CBJ",
-        "toi": 33.93,
-        "toig": 1.17,
-        "gp": 29,
+        "toi": 33.929996,
+        "toig": 1.1309998666666667,
+        "gp": 30,
         "igf": 0,
         "icf": 1,
-        "icf60": 1.7683465800278058,
-        "rel_xgfp": -0.037141517,
-        "rel_xgap": -0.03714168071746826,
+        "icf60": 1.7683467788402891,
+        "rel_xgfp": -0.03714153,
+        "rel_xgap": -0.037141501903533936,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 1,
-            "rank": 15
+            "value": 2,
+            "rank": 12
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.06535843,
-            "rank": 18
+            "value": -0.053623617,
+            "rank": 17
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 12.830793957707131,
+            "value": 12.796586847868335,
             "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 33.93,
+            "value": 33.929996,
             "rank": 8
           }
         }
@@ -162587,14 +162597,14 @@
         "source": "49ing_nhl",
         "player_id": 297920,
         "team": "CBJ",
-        "toi": 38.569996,
-        "toig": 1.3774998571428572,
-        "gp": 28,
+        "toi": 39.029995,
+        "toig": 1.3458618965517242,
+        "gp": 29,
         "igf": 0,
         "icf": 1,
-        "icf60": 1.5556133370217646,
-        "rel_xgfp": 0.05493118,
-        "rel_xgap": 0.0549311637878418,
+        "icf60": 1.537279214471339,
+        "rel_xgfp": 0.047280237,
+        "rel_xgap": 0.04728037118911743,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -162603,12 +162613,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.021811873,
+            "value": -0.020150691,
             "rank": 14
           },
           "pkToi": {
             "field": "TOI",
-            "value": 38.569996,
+            "value": 39.029995,
             "rank": 6
           }
         }
@@ -162989,9 +162999,9 @@
         "source": "49ing_nhl",
         "player_id": 292083,
         "team": "CBJ",
-        "toi": 1.97,
-        "toig": 0.05794117647058823,
-        "gp": 34,
+        "toi": 1.9699999,
+        "toig": 0.056285711428571424,
+        "gp": 35,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -163001,21 +163011,21 @@
           "topScorer": {
             "field": "iGF",
             "value": 10,
-            "rank": 1
+            "rank": 3
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.026438922,
-            "rank": 7
+            "value": 0.0477117,
+            "rank": 3
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 13.349514933915229,
+            "value": 13.09783603949207,
             "rank": 7
           },
           "pkToi": {
             "field": "TOI",
-            "value": 1.97,
+            "value": 1.9699999,
             "rank": 18
           }
         }
@@ -163396,33 +163406,33 @@
         "source": "49ing_nhl",
         "player_id": 603785,
         "team": "CBJ",
-        "toi": 6.8799996,
-        "toig": 0.2023529294117647,
-        "gp": 34,
+        "toi": 6.88,
+        "toig": 0.19657142857142856,
+        "gp": 35,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
         "rel_xgfp": -0.0982697,
-        "rel_xgap": -0.09826964139938354,
+        "rel_xgap": -0.09826958179473877,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 10,
+            "value": 12,
             "rank": 1
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.06170091,
+            "value": 0.06076023,
             "rank": 1
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 26.34541778923647,
+            "value": 26.168640665011498,
             "rank": 2
           },
           "pkToi": {
             "field": "TOI",
-            "value": 6.8799996,
+            "value": 6.88,
             "rank": 17
           }
         }
@@ -164210,14 +164220,14 @@
         "source": "49ing_nhl",
         "player_id": 570931,
         "team": "CBJ",
-        "toi": 26.860003,
-        "toig": 0.8953334333333333,
-        "gp": 30,
+        "toi": 26.86,
+        "toig": 0.8664516129032258,
+        "gp": 31,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.07369009,
-        "rel_xgap": -0.07369011640548706,
+        "rel_xgfp": -0.07369008,
+        "rel_xgap": -0.07369023561477661,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -164226,8 +164236,8 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.03148383,
-            "rank": 15
+            "value": -0.016079247,
+            "rank": 12
           },
           "ppShooter": {
             "field": "iCF60",
@@ -164236,7 +164246,7 @@
           },
           "pkToi": {
             "field": "TOI",
-            "value": 26.860003,
+            "value": 26.86,
             "rank": 12
           }
         }
@@ -164615,19 +164625,19 @@
         "source": "49ing_nhl",
         "player_id": 76376,
         "team": "CBJ",
-        "toi": 163.75998,
-        "toig": 7.798094285714287,
+        "toi": 163.75996,
+        "toig": 7.798093333333334,
         "gp": 21,
         "igf": 0,
         "icf": 43,
-        "icf60": 15.754765064375587,
-        "rel_xgfp": -0.021400481,
-        "rel_xgap": -0.021400630474090576,
+        "icf60": 15.75476653236954,
+        "rel_xgfp": -0.021400541,
+        "rel_xgap": -0.021400392055511475,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.021400481,
-            "rank": 13
+            "value": -0.021400541,
+            "rank": 15
           }
         }
       },
@@ -165411,7 +165421,7 @@
         "icf": 5,
         "icf60": 8.643041628993192,
         "rel_xgfp": -0.060256276,
-        "rel_xgap": -0.060256242752075195,
+        "rel_xgap": -0.06025618314743042,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -165420,8 +165430,8 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.043911457,
-            "rank": 5
+            "value": 0.043911695,
+            "rank": 6
           },
           "pkToi": {
             "field": "TOI",
@@ -167023,8 +167033,8 @@
         "player_id": 177208,
         "team": "CBJ",
         "toi": 0.73,
-        "toig": 0.0365,
-        "gp": 20,
+        "toig": 0.03476190476190476,
+        "gp": 21,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -167034,16 +167044,16 @@
           "topScorer": {
             "field": "iGF",
             "value": 1,
-            "rank": 15
+            "rank": 16
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.06638363,
-            "rank": 19
+            "value": -0.055686653,
+            "rank": 18
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.260160248275763,
+            "value": 16.26016144896458,
             "rank": 5
           },
           "pkToi": {
@@ -167832,7 +167842,7 @@
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.0044908375,
+        "rel_xgfp": 0.00449083,
         "rel_xgap": 0.004490792751312256,
         "metrics": {
           "pkToi": {
@@ -168218,33 +168228,33 @@
         "source": "49ing_nhl",
         "player_id": 60251,
         "team": "CBJ",
-        "toi": 69.29,
-        "toig": 2.0379411764705884,
-        "gp": 34,
+        "toi": 70.66001,
+        "toig": 2.0188574285714287,
+        "gp": 35,
         "igf": 0,
         "icf": 5,
-        "icf60": 4.32962903790022,
-        "rel_xgfp": -0.05770407,
-        "rel_xgap": -0.057704150676727295,
+        "icf60": 4.245682876590083,
+        "rel_xgfp": -0.07106553,
+        "rel_xgap": -0.07106542587280273,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 10,
-            "rank": 1
+            "rank": 3
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.053789586,
-            "rank": 3
+            "value": 0.056143224,
+            "rank": 2
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 13.414243517127026,
+            "value": 13.1551452842654,
             "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 69.29,
+            "value": 70.66001,
             "rank": 1
           }
         }
@@ -169797,12 +169807,12 @@
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.064588726,
-        "rel_xgap": -0.06458866596221924,
+        "rel_xgfp": -0.06458874,
+        "rel_xgap": -0.06458872556686401,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.048835963,
+            "value": -0.048836023,
             "rank": 16
           },
           "pkToi": {
@@ -170188,14 +170198,14 @@
         "source": "49ing_nhl",
         "player_id": 108661,
         "team": "CBJ",
-        "toi": 47.859993,
-        "toig": 1.4076468529411765,
-        "gp": 34,
+        "toi": 48.420002,
+        "toig": 1.3834286285714286,
+        "gp": 35,
         "igf": 0,
         "icf": 5,
-        "icf60": 6.2682834098903175,
-        "rel_xgfp": -0.0015960038,
-        "rel_xgap": -0.0015960335731506348,
+        "icf60": 6.195786611106441,
+        "rel_xgfp": 0.042730726,
+        "rel_xgap": 0.04273080825805664,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -170204,17 +170214,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.006799221,
-            "rank": 12
+            "value": 0.0027279854,
+            "rank": 9
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 5.876592103837488,
+            "value": 5.855086911632473,
             "rank": 12
           },
           "pkToi": {
             "field": "TOI",
-            "value": 47.859993,
+            "value": 48.420002,
             "rank": 3
           }
         }
@@ -171000,24 +171010,24 @@
         "source": "49ing_nhl",
         "player_id": 450012,
         "team": "CBJ",
-        "toi": 218.58998,
-        "toig": 9.935908181818181,
+        "toi": 218.59001,
+        "toig": 9.935909545454546,
         "gp": 22,
         "igf": 1,
         "icf": 31,
-        "icf60": 8.509081664300608,
-        "rel_xgfp": -0.056820214,
-        "rel_xgap": -0.05682039260864258,
+        "icf60": 8.509080476338896,
+        "rel_xgfp": -0.056820363,
+        "rel_xgap": -0.056820183992385864,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 1,
-            "rank": 15
+            "rank": 16
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.056820214,
-            "rank": 17
+            "value": -0.056820363,
+            "rank": 20
           }
         }
       },
@@ -172099,27 +172109,27 @@
         "player_id": 521697,
         "team": "CBJ",
         "toi": 0.25,
-        "toig": 0.007352941176470588,
-        "gp": 34,
+        "toig": 0.007142857142857143,
+        "gp": 35,
         "igf": 0,
         "icf": 1,
         "icf60": 240,
-        "rel_xgfp": 0.02882725,
-        "rel_xgap": 0.028827175498008728,
+        "rel_xgfp": 0.029288769,
+        "rel_xgap": 0.029288731515407562,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 10,
-            "rank": 1
+            "value": 11,
+            "rank": 2
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0024210215,
+            "value": -0.013752371,
             "rank": 11
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 21.468005869221923,
+            "value": 21.069529834247632,
             "rank": 4
           },
           "pkToi": {
@@ -187556,14 +187566,14 @@
         "source": "49ing_nhl",
         "player_id": 97908,
         "team": "UTA",
-        "toi": 97.05001,
-        "toig": 2.5539476315789473,
-        "gp": 38,
+        "toi": 97.62999,
+        "toig": 2.5033330769230773,
+        "gp": 39,
         "igf": 0,
         "icf": 1,
-        "icf60": 0.6182379535961487,
-        "rel_xgfp": -0.13247928,
-        "rel_xgap": -0.13247913122177124,
+        "icf60": 0.614565260439565,
+        "rel_xgfp": -0.13282323,
+        "rel_xgap": -0.13282305002212524,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -187572,17 +187582,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.009733677,
-            "rank": 9
+            "value": 0.005172789,
+            "rank": 11
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 26.315794128209465,
+            "value": 26.07076251320108,
             "rank": 2
           },
           "pkToi": {
             "field": "TOI",
-            "value": 97.05001,
+            "value": 97.62999,
             "rank": 1
           }
         }
@@ -187964,13 +187974,13 @@
         "player_id": 226432,
         "team": "UTA",
         "toi": 0.06,
-        "toig": 0.0016216216216216215,
-        "gp": 37,
+        "toig": 0.0015789473684210526,
+        "gp": 38,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.02091068,
-        "rel_xgap": 0.02091071382164955,
+        "rel_xgfp": 0.021516323,
+        "rel_xgap": 0.02151636779308319,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -187979,12 +187989,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.007491231,
-            "rank": 11
+            "value": 0.005031705,
+            "rank": 12
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 17.60664362413095,
+            "value": 17.3841051551147,
             "rank": 9
           },
           "pkToi": {
@@ -188765,9 +188775,9 @@
         "source": "49ing_nhl",
         "player_id": 476538,
         "team": "UTA",
-        "toi": 3.4799998,
-        "toig": 0.10874999375,
-        "gp": 32,
+        "toi": 3.4800003,
+        "toig": 0.10545455454545455,
+        "gp": 33,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -188776,22 +188786,22 @@
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 10,
-            "rank": 3
+            "value": 11,
+            "rank": 2
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0014659166,
+            "value": 0.0018334985,
             "rank": 13
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 41.67028023567071,
+            "value": 40.36545055125546,
             "rank": 1
           },
           "pkToi": {
             "field": "TOI",
-            "value": 3.4799998,
+            "value": 3.4800003,
             "rank": 16
           }
         }
@@ -189172,14 +189182,14 @@
         "source": "49ing_nhl",
         "player_id": 19068,
         "team": "UTA",
-        "toi": 39.250004,
-        "toig": 1.032894842105263,
-        "gp": 38,
+        "toi": 39.71,
+        "toig": 1.0182051282051283,
+        "gp": 39,
         "igf": 0,
         "icf": 16,
-        "icf60": 24.45859634899005,
-        "rel_xgfp": 0.022567272,
-        "rel_xgap": 0.02256716415286064,
+        "icf60": 24.175271270035807,
+        "rel_xgfp": 0.022221208,
+        "rel_xgap": 0.022221166640520096,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -189188,12 +189198,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.08392203,
-            "rank": 2
+            "value": 0.074655116,
+            "rank": 3
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 24.45859634899005,
+            "value": 24.175271270035807,
             "rank": 4
           }
         }
@@ -189572,13 +189582,13 @@
         "source": "49ing_nhl",
         "player_id": 291905,
         "team": "UTA",
-        "toi": 72.19002,
-        "toig": 1.8997373684210528,
-        "gp": 38,
+        "toi": 72.19,
+        "toig": 1.851025641025641,
+        "gp": 39,
         "igf": 0,
         "icf": 1,
-        "icf60": 0.8311398433115729,
-        "rel_xgfp": 0.061895482,
+        "icf60": 0.8311400189894662,
+        "rel_xgfp": 0.061895467,
         "rel_xgap": 0.061895549297332764,
         "metrics": {
           "topScorer": {
@@ -189588,12 +189598,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.03774047,
+            "value": -0.04519874,
             "rank": 17
           },
           "pkToi": {
             "field": "TOI",
-            "value": 72.19002,
+            "value": 72.19,
             "rank": 4
           }
         }
@@ -189974,14 +189984,14 @@
         "source": "49ing_nhl",
         "player_id": 142262,
         "team": "UTA",
-        "toi": 84.09001,
-        "toig": 2.212895,
-        "gp": 38,
+        "toi": 84.66997,
+        "toig": 2.171024871794872,
+        "gp": 39,
         "igf": 1,
         "icf": 5,
-        "icf60": 3.5676056442813664,
-        "rel_xgfp": -0.056571282,
-        "rel_xgap": -0.056571364402770996,
+        "icf60": 3.54316894551401,
+        "rel_xgfp": -0.057244606,
+        "rel_xgap": -0.057244718074798584,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -189990,12 +190000,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.06617218,
+            "value": -0.07032579,
             "rank": 21
           },
           "pkToi": {
             "field": "TOI",
-            "value": 84.09001,
+            "value": 84.66997,
             "rank": 2
           }
         }
@@ -190376,14 +190386,14 @@
         "source": "49ing_nhl",
         "player_id": 784195,
         "team": "UTA",
-        "toi": 249.38994,
-        "toig": 9.9755976,
+        "toi": 249.38998,
+        "toig": 9.9755992,
         "gp": 25,
         "igf": 2,
         "icf": 61,
-        "icf60": 14.675812601539437,
-        "rel_xgfp": -0.05090761,
-        "rel_xgap": -0.050907522439956665,
+        "icf60": 14.675809907744862,
+        "rel_xgfp": -0.050907552,
+        "rel_xgap": -0.05090755224227905,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -190392,7 +190402,7 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.05090761,
+            "value": -0.050907552,
             "rank": 19
           }
         }
@@ -190773,14 +190783,14 @@
         "source": "49ing_nhl",
         "player_id": 205155,
         "team": "UTA",
-        "toi": 81.55001,
-        "toig": 2.146052894736842,
-        "gp": 38,
+        "toi": 82.130005,
+        "toig": 2.105897564102564,
+        "gp": 39,
         "igf": 1,
         "icf": 9,
-        "icf60": 6.621703608492642,
-        "rel_xgfp": -0.08013356,
-        "rel_xgap": -0.08013349771499634,
+        "icf60": 6.574941773965568,
+        "rel_xgfp": -0.080740966,
+        "rel_xgap": -0.08074092864990234,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -190789,12 +190799,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.056043625,
-            "rank": 20
+            "value": -0.049595535,
+            "rank": 18
           },
           "pkToi": {
             "field": "TOI",
-            "value": 81.55001,
+            "value": 82.130005,
             "rank": 3
           }
         }
@@ -191176,13 +191186,13 @@
         "player_id": 363685,
         "team": "UTA",
         "toi": 51.140007,
-        "toig": 1.3457896578947368,
-        "gp": 38,
+        "toig": 1.3112822307692307,
+        "gp": 39,
         "igf": 0,
         "icf": 1,
         "icf60": 1.1732497411988592,
-        "rel_xgfp": -0.08276252,
-        "rel_xgap": -0.08276242017745972,
+        "rel_xgfp": -0.08276255,
+        "rel_xgap": -0.08276230096817017,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -191191,7 +191201,7 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.13246018,
+            "value": -0.13627714,
             "rank": 22
           },
           "pkToi": {
@@ -191577,33 +191587,33 @@
         "source": "49ing_nhl",
         "player_id": 45560,
         "team": "UTA",
-        "toi": 58.45,
-        "toig": 1.5381578947368422,
-        "gp": 38,
+        "toi": 58.44999,
+        "toig": 1.4987176923076924,
+        "gp": 39,
         "igf": 2,
         "icf": 8,
-        "icf60": 8.212147027110847,
-        "rel_xgfp": -0.021908857,
-        "rel_xgap": -0.02190876007080078,
+        "icf60": 8.212148634990772,
+        "rel_xgfp": -0.021908864,
+        "rel_xgap": -0.02190864086151123,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 10,
-            "rank": 3
+            "rank": 4
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.06822407,
+            "value": 0.0722689,
             "rank": 4
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 15.686268252197165,
+            "value": 15.556130293114506,
             "rank": 11
           },
           "pkToi": {
             "field": "TOI",
-            "value": 58.45,
+            "value": 58.44999,
             "rank": 6
           }
         }
@@ -191982,14 +191992,14 @@
         "source": "49ing_nhl",
         "player_id": 38039,
         "team": "UTA",
-        "toi": 43.96,
-        "toig": 1.911304347826087,
-        "gp": 23,
+        "toi": 43.960007,
+        "toig": 1.8316669583333332,
+        "gp": 24,
         "igf": 0,
         "icf": 2,
-        "icf60": 2.729754378961892,
-        "rel_xgfp": -0.11373636,
-        "rel_xgap": -0.11373633146286011,
+        "icf60": 2.729753905204614,
+        "rel_xgfp": -0.11373638,
+        "rel_xgap": -0.11373639106750488,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -191998,12 +192008,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.029437006,
+            "value": 0.031134069,
             "rank": 7
           },
           "pkToi": {
             "field": "TOI",
-            "value": 43.96,
+            "value": 43.960007,
             "rank": 9
           }
         }
@@ -192400,7 +192410,7 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.008958578,
+            "value": 0.008958459,
             "rank": 10
           },
           "ppShooter": {
@@ -193133,14 +193143,14 @@
         "source": "49ing_nhl",
         "player_id": 317885,
         "team": "UTA",
-        "toi": 22.380001,
-        "toig": 0.5889473947368421,
-        "gp": 38,
+        "toi": 22.380003,
+        "toig": 0.5738462307692307,
+        "gp": 39,
         "igf": 0,
         "icf": 4,
-        "icf60": 10.723860078001863,
-        "rel_xgfp": 0.11489912,
-        "rel_xgap": 0.11489921808242798,
+        "icf60": 10.723859164054716,
+        "rel_xgfp": 0.11489915,
+        "rel_xgap": 0.1148991584777832,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -193149,17 +193159,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.020349503,
+            "value": 0.011609495,
             "rank": 8
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 24.747931528124163,
+            "value": 24.37372768109651,
             "rank": 3
           },
           "pkToi": {
             "field": "TOI",
-            "value": 22.380001,
+            "value": 22.380003,
             "rank": 11
           }
         }
@@ -193540,14 +193550,14 @@
         "source": "49ing_nhl",
         "player_id": 651538,
         "team": "UTA",
-        "toi": 22.679996,
-        "toig": 0.687272606060606,
-        "gp": 33,
+        "toi": 22.679998,
+        "toig": 0.6670587647058824,
+        "gp": 34,
         "igf": 0,
         "icf": 2,
-        "icf60": 5.291006109739842,
+        "icf60": 5.291005664775381,
         "rel_xgfp": 0.14051321,
-        "rel_xgap": 0.1405133605003357,
+        "rel_xgap": 0.14051324129104614,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -193556,17 +193566,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.040428758,
-            "rank": 5
+            "value": 0.036547363,
+            "rank": 6
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 12.813414506759916,
+            "value": 13.18881298110931,
             "rank": 12
           },
           "pkToi": {
             "field": "TOI",
-            "value": 22.679996,
+            "value": 22.679998,
             "rank": 10
           }
         }
@@ -194268,13 +194278,13 @@
         "source": "49ing_nhl",
         "player_id": 156966,
         "team": "UTA",
-        "toi": 16.989998,
-        "toig": 0.67959992,
-        "gp": 25,
+        "toi": 16.99,
+        "toig": 0.6534615384615384,
+        "gp": 26,
         "igf": 0,
         "icf": 2,
-        "icf60": 7.062979110544507,
-        "rel_xgfp": 0.08573506,
+        "icf60": 7.0629783176331635,
+        "rel_xgfp": 0.085735075,
         "rel_xgap": 0.08573508262634277,
         "metrics": {
           "topScorer": {
@@ -194284,17 +194294,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0154749155,
+            "value": -0.017398775,
             "rank": 15
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 19.86755070507931,
-            "rank": 8
+            "value": 20.008081174402335,
+            "rank": 7
           },
           "pkToi": {
             "field": "TOI",
-            "value": 16.989998,
+            "value": 16.99,
             "rank": 12
           }
         }
@@ -194664,8 +194674,8 @@
         "player_id": 278675,
         "team": "UTA",
         "toi": 5.6899996,
-        "toig": 0.3793333066666667,
-        "gp": 15,
+        "toig": 0.355624975,
+        "gp": 16,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -194679,12 +194689,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.03515756,
-            "rank": 6
+            "value": 0.057994485,
+            "rank": 5
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 6.798867002468098,
+            "value": 6.7796607247191725,
             "rank": 14
           },
           "pkToi": {
@@ -195041,14 +195051,14 @@
         "source": "49ing_nhl",
         "player_id": 708607,
         "team": "UTA",
-        "toi": 57.090004,
-        "toig": 1.5023685263157895,
-        "gp": 38,
+        "toi": 57.67,
+        "toig": 1.4787179487179487,
+        "gp": 39,
         "igf": 1,
         "icf": 1,
-        "icf60": 1.0509720762041352,
-        "rel_xgfp": -0.0045625046,
-        "rel_xgap": -0.0045626163482666016,
+        "icf60": 1.04040232191839,
+        "rel_xgfp": -0.0063279346,
+        "rel_xgap": -0.006327807903289795,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -195057,17 +195067,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.04553306,
-            "rank": 18
+            "value": -0.056678295,
+            "rank": 20
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 22.029373169842906,
+            "value": 20.164988883413606,
             "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 57.090004,
+            "value": 57.67,
             "rank": 7
           }
         }
@@ -195819,14 +195829,14 @@
         "source": "49ing_nhl",
         "player_id": 191271,
         "team": "WSH",
-        "toi": 81.70002,
-        "toig": 3.0259266666666664,
-        "gp": 27,
+        "toi": 82.969986,
+        "toig": 2.9632137857142857,
+        "gp": 28,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.116246335,
-        "rel_xgap": -0.11624622344970703,
+        "rel_xgfp": -0.11712354,
+        "rel_xgap": -0.117123544216156,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -195835,12 +195845,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.048207343,
-            "rank": 15
+            "value": -0.060073078,
+            "rank": 18
           },
           "pkToi": {
             "field": "TOI",
-            "value": 81.70002,
+            "value": 82.969986,
             "rank": 2
           }
         }
@@ -196221,13 +196231,13 @@
         "source": "49ing_nhl",
         "player_id": 45587,
         "team": "WSH",
-        "toi": 79.85999,
-        "toig": 2.5761287096774192,
+        "toi": 79.85997,
+        "toig": 2.576128064516129,
         "gp": 31,
         "igf": 0,
         "icf": 6,
-        "icf60": 4.5078892016161785,
-        "rel_xgfp": -0.15401074,
+        "icf60": 4.50789049359507,
+        "rel_xgfp": -0.1540107,
         "rel_xgap": -0.1540108323097229,
         "metrics": {
           "topScorer": {
@@ -196237,12 +196247,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.009143889,
-            "rank": 7
+            "value": 0.009144068,
+            "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 79.85999,
+            "value": 79.85997,
             "rank": 3
           }
         }
@@ -196944,14 +196954,14 @@
         "source": "49ing_nhl",
         "player_id": 178526,
         "team": "WSH",
-        "toi": 74.28,
-        "toig": 2.250909090909091,
-        "gp": 33,
+        "toi": 75.549995,
+        "toig": 2.222058676470588,
+        "gp": 34,
         "igf": 2,
         "icf": 14,
-        "icf60": 11.308562382934806,
-        "rel_xgfp": 0.026710875,
-        "rel_xgap": 0.026710927486419678,
+        "icf60": 11.118465266661746,
+        "rel_xgfp": 0.025025114,
+        "rel_xgap": 0.025025129318237305,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -196960,17 +196970,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0012081861,
-            "rank": 11
+            "value": 0.01705861,
+            "rank": 7
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 12.038526616144194,
+            "value": 11.83120933187278,
             "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 74.28,
+            "value": 75.549995,
             "rank": 4
           }
         }
@@ -197352,8 +197362,8 @@
         "player_id": 252480,
         "team": "WSH",
         "toi": 1.04,
-        "toig": 0.037142857142857144,
-        "gp": 28,
+        "toig": 0.03586206896551724,
+        "gp": 29,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -197367,12 +197377,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.0010356307,
-            "rank": 10
+            "value": -0.013609648,
+            "rank": 13
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 11.66267990479227,
+            "value": 11.438624395572871,
             "rank": 11
           },
           "pkToi": {
@@ -197759,27 +197769,27 @@
         "player_id": 603021,
         "team": "WSH",
         "toi": 0.83000004,
-        "toig": 0.025151516363636366,
-        "gp": 33,
+        "toig": 0.024411765882352943,
+        "gp": 34,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
         "rel_xgfp": -0.045339167,
-        "rel_xgap": -0.04533921182155609,
+        "rel_xgap": -0.04533921927213669,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 13,
-            "rank": 4
+            "value": 14,
+            "rank": 3
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.015892684,
-            "rank": 13
+            "value": -0.0017575026,
+            "rank": 10
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 30.940113620819265,
+            "value": 31.19313651994907,
             "rank": 1
           },
           "pkToi": {
@@ -198136,23 +198146,23 @@
         "source": "49ing_nhl",
         "player_id": 274991,
         "team": "WSH",
-        "toi": 104.91,
-        "toig": 3.179090909090909,
-        "gp": 33,
+        "toi": 106.14998,
+        "toig": 3.1220582352941175,
+        "gp": 34,
         "igf": 0,
         "icf": 1,
-        "icf60": 0.5719187675681148,
-        "rel_xgfp": -0.20891154,
-        "rel_xgap": -0.2089114785194397,
+        "icf60": 0.5652379846894587,
+        "rel_xgfp": -0.20920894,
+        "rel_xgap": -0.2092089056968689,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.048635483,
-            "rank": 16
+            "value": -0.03832203,
+            "rank": 15
           },
           "pkToi": {
             "field": "TOI",
-            "value": 104.91,
+            "value": 106.14998,
             "rank": 1
           }
         }
@@ -198874,9 +198884,9 @@
         "source": "49ing_nhl",
         "player_id": 228107,
         "team": "WSH",
-        "toi": 0.88,
-        "toig": 0.02666666666666667,
-        "gp": 33,
+        "toi": 0.88000005,
+        "toig": 0.025882354411764705,
+        "gp": 34,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -198890,17 +198900,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.048824847,
-            "rank": 17
+            "value": -0.03965813,
+            "rank": 16
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 19.510926815665467,
+            "value": 19.339862714202887,
             "rank": 4
           },
           "pkToi": {
             "field": "TOI",
-            "value": 0.88,
+            "value": 0.88000005,
             "rank": 17
           }
         }
@@ -199282,27 +199292,27 @@
         "player_id": 98663,
         "team": "WSH",
         "toi": 69.020004,
-        "toig": 2.0915152727272726,
-        "gp": 33,
+        "toig": 2.030000117647059,
+        "gp": 34,
         "igf": 1,
         "icf": 5,
         "icf60": 4.346565943631799,
-        "rel_xgfp": -0.18575314,
+        "rel_xgfp": -0.18575312,
         "rel_xgap": -0.18575310707092285,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 5,
-            "rank": 8
+            "rank": 9
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.024386466,
-            "rank": 5
+            "value": 0.021742761,
+            "rank": 6
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 15.546412271314368,
+            "value": 15.386935976962429,
             "rank": 6
           },
           "pkToi": {
@@ -199676,23 +199686,23 @@
         "source": "49ing_nhl",
         "player_id": 264690,
         "team": "WSH",
-        "toi": 44.95,
-        "toig": 2.4972222222222222,
-        "gp": 18,
+        "toi": 45.719997,
+        "toig": 2.406315631578947,
+        "gp": 19,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
         "rel_xgfp": -0.16663212,
-        "rel_xgap": -0.16663223505020142,
+        "rel_xgap": -0.16663211584091187,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0065314174,
-            "rank": 8
+            "value": 0.002239406,
+            "rank": 9
           },
           "pkToi": {
             "field": "TOI",
-            "value": 44.95,
+            "value": 45.719997,
             "rank": 8
           }
         }
@@ -200074,8 +200084,8 @@
         "player_id": 597819,
         "team": "WSH",
         "toi": 1.69,
-        "toig": 0.05121212121212121,
-        "gp": 33,
+        "toig": 0.049705882352941176,
+        "gp": 34,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -200089,12 +200099,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.045957386,
-            "rank": 2
+            "value": 0.05144906,
+            "rank": 3
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 14.150943825076995,
+            "value": 13.809815553451015,
             "rank": 9
           },
           "pkToi": {
@@ -200480,14 +200490,14 @@
         "source": "49ing_nhl",
         "player_id": 213435,
         "team": "WSH",
-        "toi": 20.55,
-        "toig": 0.6421875,
-        "gp": 32,
+        "toi": 21.26,
+        "toig": 0.6442424242424243,
+        "gp": 33,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.12976988,
-        "rel_xgap": -0.12976980209350586,
+        "rel_xgfp": -0.12976986,
+        "rel_xgap": -0.12976986169815063,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -200496,12 +200506,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.08382025,
+            "value": -0.08340976,
             "rank": 19
           },
           "pkToi": {
             "field": "TOI",
-            "value": 20.55,
+            "value": 21.26,
             "rank": 10
           }
         }
@@ -200880,13 +200890,13 @@
         "source": "49ing_nhl",
         "player_id": 243386,
         "team": "WSH",
-        "toi": 30.499996,
-        "toig": 1.2708331666666666,
+        "toi": 30.5,
+        "toig": 1.2708333333333333,
         "gp": 24,
         "igf": 0,
         "icf": 1,
-        "icf60": 1.9672133607974895,
-        "rel_xgfp": 0.25171033,
+        "icf60": 1.9672131147540983,
+        "rel_xgfp": 0.2517103,
         "rel_xgap": 0.25171029567718506,
         "metrics": {
           "topScorer": {
@@ -200896,17 +200906,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.032509565,
+            "value": 0.032509506,
             "rank": 4
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.93719229783769,
+            "value": 16.937190018012128,
             "rank": 5
           },
           "pkToi": {
             "field": "TOI",
-            "value": 30.499996,
+            "value": 30.5,
             "rank": 9
           }
         }
@@ -201621,13 +201631,13 @@
         "source": "49ing_nhl",
         "player_id": 224910,
         "team": "WSH",
-        "toi": 49.649998,
-        "toig": 1.6549999333333332,
-        "gp": 30,
+        "toi": 49.650005,
+        "toig": 1.601613064516129,
+        "gp": 31,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.19232549,
+        "rel_xgfp": 0.19232552,
         "rel_xgap": 0.19232553243637085,
         "metrics": {
           "topScorer": {
@@ -201637,12 +201647,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.019049346,
-            "rank": 6
+            "value": 0.03179884,
+            "rank": 5
           },
           "pkToi": {
             "field": "TOI",
-            "value": 49.649998,
+            "value": 49.650005,
             "rank": 7
           }
         }
@@ -202024,27 +202034,27 @@
         "player_id": 791031,
         "team": "WSH",
         "toi": 0.69,
-        "toig": 0.02090909090909091,
-        "gp": 33,
+        "toig": 0.020294117647058824,
+        "gp": 34,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.04484409,
-        "rel_xgap": -0.04484398663043976,
+        "rel_xgfp": -0.044843912,
+        "rel_xgap": -0.04484394192695618,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 5,
-            "rank": 8
+            "value": 6,
+            "rank": 7
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.045296073,
-            "rank": 3
+            "value": 0.05785483,
+            "rank": 2
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 14.536642577006736,
+            "value": 14.313407227871878,
             "rank": 8
           },
           "pkToi": {
@@ -202752,8 +202762,8 @@
         "player_id": 269034,
         "team": "WSH",
         "toi": 0.07,
-        "toig": 0.0030434782608695656,
-        "gp": 23,
+        "toig": 0.002916666666666667,
+        "gp": 24,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -202767,12 +202777,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.05464235,
-            "rank": 18
+            "value": -0.053676337,
+            "rank": 17
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 14.745035541608173,
+            "value": 14.460738145226221,
             "rank": 7
           },
           "pkToi": {
@@ -203158,23 +203168,23 @@
         "source": "49ing_nhl",
         "player_id": 290346,
         "team": "WSH",
-        "toi": 18.819998,
-        "toig": 0.6070967096774192,
-        "gp": 31,
+        "toi": 19.499996,
+        "toig": 0.609374875,
+        "gp": 32,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.1712285,
-        "rel_xgap": 0.1712283492088318,
+        "rel_xgfp": 0.17122851,
+        "rel_xgap": 0.17122840881347656,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 4,
-            "rank": 10
+            "value": 5,
+            "rank": 9
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.102026224,
+            "value": 0.08380175,
             "rank": 1
           },
           "ppShooter": {
@@ -203184,7 +203194,7 @@
           },
           "pkToi": {
             "field": "TOI",
-            "value": 18.819998,
+            "value": 19.499996,
             "rank": 11
           }
         }
@@ -211075,28 +211085,28 @@
         "source": "49ing_nhl",
         "player_id": 135775,
         "team": "STL",
-        "toi": 86.81999,
-        "toig": 2.346486216216216,
-        "gp": 37,
+        "toi": 90.54002,
+        "toig": 2.382632105263158,
+        "gp": 38,
         "igf": 2,
-        "icf": 15,
-        "icf60": 10.366275999216146,
-        "rel_xgfp": 0.06919621,
-        "rel_xgap": 0.06919610500335693,
+        "icf": 16,
+        "icf60": 10.603045588780294,
+        "rel_xgfp": 0.07415236,
+        "rel_xgap": 0.07415235042572021,
         "metrics": {
           "topScorer": {
             "field": "iGF",
             "value": 7,
-            "rank": 6
+            "rank": 8
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.10732007,
+            "value": -0.10290933,
             "rank": 19
           },
           "pkToi": {
             "field": "TOI",
-            "value": 86.81999,
+            "value": 90.54002,
             "rank": 3
           }
         }
@@ -212663,33 +212673,33 @@
         "source": "49ing_nhl",
         "player_id": 201681,
         "team": "STL",
-        "toi": 46.339993,
-        "toig": 1.3239998,
-        "gp": 35,
+        "toi": 48.019997,
+        "toig": 1.3338888055555556,
+        "gp": 36,
         "igf": 1,
         "icf": 6,
-        "icf60": 7.768667632387262,
-        "rel_xgfp": -0.031441495,
-        "rel_xgap": -0.031441569328308105,
+        "icf60": 7.496876825625107,
+        "rel_xgfp": -0.016276047,
+        "rel_xgap": -0.016276121139526367,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 7,
-            "rank": 6
+            "value": 8,
+            "rank": 5
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.033351153,
-            "rank": 8
+            "value": 0.023798823,
+            "rank": 9
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 12.89767829096972,
+            "value": 12.46623600934359,
             "rank": 12
           },
           "pkToi": {
             "field": "TOI",
-            "value": 46.339993,
+            "value": 48.019997,
             "rank": 8
           }
         }
@@ -213478,27 +213488,27 @@
         "player_id": 623832,
         "team": "STL",
         "toi": 0.77,
-        "toig": 0.022647058823529412,
-        "gp": 34,
+        "toig": 0.022000000000000002,
+        "gp": 35,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.014270127,
-        "rel_xgap": 0.01427014172077179,
+        "rel_xgfp": 0.0115920305,
+        "rel_xgap": 0.011591963469982147,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 20,
+            "value": 21,
             "rank": 1
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.022446185,
+            "value": 0.018148065,
             "rank": 11
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 20.689651090098856,
+            "value": 22.495310688023988,
             "rank": 3
           },
           "pkToi": {
@@ -213884,28 +213894,28 @@
         "source": "49ing_nhl",
         "player_id": 89411,
         "team": "STL",
-        "toi": 87.939995,
-        "toig": 2.5125712857142855,
-        "gp": 35,
+        "toi": 92.81,
+        "toig": 2.5780555555555558,
+        "gp": 36,
         "igf": 0,
         "icf": 5,
-        "icf60": 3.4114170763974507,
-        "rel_xgfp": 0.029584609,
-        "rel_xgap": 0.029584646224975586,
+        "icf60": 3.2324103856440782,
+        "rel_xgfp": 0.0046324506,
+        "rel_xgap": 0.004632294178009033,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 4,
+            "value": 5,
             "rank": 12
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.022676617,
+            "value": -0.027332574,
             "rank": 18
           },
           "pkToi": {
             "field": "TOI",
-            "value": 87.939995,
+            "value": 92.81,
             "rank": 2
           }
         }
@@ -214287,8 +214297,8 @@
         "player_id": 479812,
         "team": "STL",
         "toi": 1.75,
-        "toig": 0.0472972972972973,
-        "gp": 37,
+        "toig": 0.046052631578947366,
+        "gp": 38,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -214298,17 +214308,17 @@
           "topScorer": {
             "field": "iGF",
             "value": 12,
-            "rank": 2
+            "rank": 3
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.06994131,
+            "value": 0.069791615,
             "rank": 1
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 18.23503001776986,
-            "rank": 7
+            "value": 18.00200064958798,
+            "rank": 8
           },
           "pkToi": {
             "field": "TOI",
@@ -214694,8 +214704,8 @@
         "player_id": 274796,
         "team": "STL",
         "toi": 8.94,
-        "toig": 0.26294117647058823,
-        "gp": 34,
+        "toig": 0.2554285714285714,
+        "gp": 35,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -214709,12 +214719,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.055369228,
-            "rank": 3
+            "value": 0.051605463,
+            "rank": 4
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 2.56300686091365,
+            "value": 2.5630070697366856,
             "rank": 14
           },
           "pkToi": {
@@ -215501,7 +215511,7 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.013435721,
+            "value": 0.013435781,
             "rank": 12
           },
           "ppShooter": {
@@ -216296,8 +216306,8 @@
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.13826323,
-        "rel_xgap": -0.1382630467414856,
+        "rel_xgfp": -0.13826317,
+        "rel_xgap": -0.13826298713684082,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -216306,7 +216316,7 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.13826323,
+            "value": -0.13826317,
             "rank": 20
           },
           "pkToi": {
@@ -216686,8 +216696,8 @@
         "igf": 0,
         "icf": 5,
         "icf60": 14.278914646921265,
-        "rel_xgfp": -0.18503392,
-        "rel_xgap": -0.18503396213054657,
+        "rel_xgfp": -0.18503386,
+        "rel_xgap": -0.1850339025259018,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -216696,8 +216706,8 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.006652236,
-            "rank": 15
+            "value": -0.006652355,
+            "rank": 16
           },
           "ppShooter": {
             "field": "iCF60",
@@ -217082,34 +217092,34 @@
         "source": "49ing_nhl",
         "player_id": 391048,
         "team": "STL",
-        "toi": 5.6099997,
-        "toig": 0.15162161351351353,
-        "gp": 37,
+        "toi": 6.68,
+        "toig": 0.17578947368421052,
+        "gp": 38,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.023832858,
-        "rel_xgap": -0.023832857608795166,
+        "rel_xgfp": -0.038808398,
+        "rel_xgap": -0.038808345794677734,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 9,
+            "value": 10,
             "rank": 4
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.026679516,
+            "value": 0.023768693,
             "rank": 10
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 17.95611464256627,
-            "rank": 8
+            "value": 18.035426435642762,
+            "rank": 7
           },
           "pkToi": {
             "field": "TOI",
-            "value": 5.6099997,
-            "rank": 15
+            "value": 6.68,
+            "rank": 13
           }
         }
       },
@@ -218609,14 +218619,14 @@
         "source": "49ing_nhl",
         "player_id": 349467,
         "team": "STL",
-        "toi": 97.69,
-        "toig": 2.6402702702702703,
-        "gp": 37,
+        "toi": 102.39,
+        "toig": 2.6944736842105264,
+        "gp": 38,
         "igf": 0,
         "icf": 2,
-        "icf60": 1.228375442737604,
-        "rel_xgfp": -0.020034723,
-        "rel_xgap": -0.02003467082977295,
+        "icf60": 1.171989459081215,
+        "rel_xgfp": -0.025903821,
+        "rel_xgap": -0.025903820991516113,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -218625,17 +218635,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.004353404,
-            "rank": 14
+            "value": -0.005978197,
+            "rank": 15
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 19.178085866413284,
-            "rank": 4
+            "value": 18.4981297817079,
+            "rank": 5
           },
           "pkToi": {
             "field": "TOI",
-            "value": 97.69,
+            "value": 102.39,
             "rank": 1
           }
         }
@@ -219016,33 +219026,33 @@
         "source": "49ing_nhl",
         "player_id": 424496,
         "team": "STL",
-        "toi": 27.739998,
-        "toig": 0.8668749375,
-        "gp": 32,
+        "toi": 27.739996,
+        "toig": 0.8406059393939395,
+        "gp": 33,
         "igf": 0,
         "icf": 4,
-        "icf60": 8.65176706857132,
-        "rel_xgfp": -0.099296615,
-        "rel_xgap": -0.09929656982421875,
+        "icf60": 8.65176766345014,
+        "rel_xgfp": -0.09929661,
+        "rel_xgap": -0.09929662942886353,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 4,
+            "value": 5,
             "rank": 12
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.058871716,
+            "value": 0.060299277,
             "rank": 2
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 18.489981168242004,
+            "value": 18.223233198986193,
             "rank": 6
           },
           "pkToi": {
             "field": "TOI",
-            "value": 27.739998,
+            "value": 27.739996,
             "rank": 9
           }
         }
@@ -219421,28 +219431,28 @@
         "source": "49ing_nhl",
         "player_id": 31261,
         "team": "STL",
-        "toi": 65.549995,
-        "toig": 1.7716214864864863,
-        "gp": 37,
+        "toi": 68.429985,
+        "toig": 1.8007890789473684,
+        "gp": 38,
         "igf": 0,
         "icf": 1,
-        "icf60": 0.9153318717018579,
-        "rel_xgfp": -0.03848958,
-        "rel_xgap": -0.038489460945129395,
+        "icf60": 0.8768086089647357,
+        "rel_xgfp": -0.010113835,
+        "rel_xgap": -0.010113775730133057,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0005467236,
+            "value": 0.0036138892,
             "rank": 13
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.40240828613279,
+            "value": 16.40240657562909,
             "rank": 9
           },
           "pkToi": {
             "field": "TOI",
-            "value": 65.549995,
+            "value": 68.429985,
             "rank": 4
           }
         }
@@ -220226,28 +220236,28 @@
         "player_id": 322111,
         "team": "STL",
         "toi": 5.38,
-        "toig": 0.1454054054054054,
-        "gp": 37,
+        "toig": 0.14157894736842105,
+        "gp": 38,
         "igf": 0,
         "icf": 1,
         "icf60": 11.15241611964819,
-        "rel_xgfp": -0.03935173,
-        "rel_xgap": -0.039351820945739746,
+        "rel_xgfp": -0.039351746,
+        "rel_xgap": -0.03935176134109497,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 12,
+            "value": 13,
             "rank": 2
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.05432555,
-            "rank": 4
+            "value": 0.0569793,
+            "rank": 3
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 19.03388650387031,
-            "rank": 5
+            "value": 18.749995529652708,
+            "rank": 4
           },
           "pkToi": {
             "field": "TOI",
@@ -224254,14 +224264,14 @@
         "source": "49ing_nhl",
         "player_id": 120965,
         "team": "STL",
-        "toi": 58.65001,
-        "toig": 1.7250002941176472,
-        "gp": 34,
+        "toi": 61.7,
+        "toig": 1.762857142857143,
+        "gp": 35,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.07683329,
-        "rel_xgap": -0.07683324813842773,
+        "rel_xgfp": -0.053275578,
+        "rel_xgap": -0.05327576398849487,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -224270,12 +224280,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.008487046,
-            "rank": 16
+            "value": -0.004336208,
+            "rank": 14
           },
           "pkToi": {
             "field": "TOI",
-            "value": 58.65001,
+            "value": 61.7,
             "rank": 6
           }
         }
@@ -225056,33 +225066,33 @@
         "source": "49ing_nhl",
         "player_id": 158906,
         "team": "STL",
-        "toi": 60.46999,
-        "toig": 1.8896871875,
-        "gp": 32,
+        "toi": 63.42,
+        "toig": 1.9218181818181819,
+        "gp": 33,
         "igf": 0,
         "icf": 2,
-        "icf60": 1.9844554372062053,
-        "rel_xgfp": 0.0021134317,
-        "rel_xgap": 0.002113521099090576,
+        "icf60": 1.8921476421416874,
+        "rel_xgfp": -0.007812485,
+        "rel_xgap": -0.0078125,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 7,
-            "rank": 6
+            "value": 8,
+            "rank": 5
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.018630296,
+            "value": -0.02342999,
             "rank": 17
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 16.27670409377558,
+            "value": 15.531466096472025,
             "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 60.46999,
+            "value": 63.42,
             "rank": 5
           }
         }
@@ -249683,23 +249693,28 @@
         "player_id": 559522,
         "team": "PHI",
         "toi": 0.03,
-        "toig": 0.0025,
-        "gp": 12,
+        "toig": 0.0023076923076923075,
+        "gp": 13,
         "igf": 0,
         "icf": 1,
         "icf60": 2000.0000447034845,
         "rel_xgfp": -1,
         "rel_xgap": 0,
         "metrics": {
+          "impact": {
+            "field": "Rel.xGFP",
+            "value": 0.05964473,
+            "rank": 2
+          },
           "ppShooter": {
             "field": "iCF60",
-            "value": 20.734341594363872,
+            "value": 20.33036960476196,
             "rank": 7
           },
           "pkToi": {
             "field": "TOI",
             "value": 0.03,
-            "rank": 21
+            "rank": 22
           }
         }
       },
@@ -250471,16 +250486,16 @@
           "topScorer": {
             "field": "iGF",
             "value": 5,
-            "rank": 9
+            "rank": 10
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.03876978,
-            "rank": 16
+            "value": -0.03877002,
+            "rank": 15
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 10.613208120087396,
+            "value": 10.613206926509164,
             "rank": 13
           },
           "pkToi": {
@@ -256682,8 +256697,8 @@
         "source": "49ing_nhl",
         "player_id": 467384,
         "team": "VAN",
-        "toi": 1.27,
-        "toig": 0.3175,
+        "toi": 1.2700001,
+        "toig": 0.317500025,
         "gp": 4,
         "igf": 0,
         "icf": 0,
@@ -256698,7 +256713,7 @@
           },
           "pkToi": {
             "field": "TOI",
-            "value": 1.27,
+            "value": 1.2700001,
             "rank": 25
           }
         }
@@ -259841,14 +259856,14 @@
         "source": "49ing_nhl",
         "player_id": 157256,
         "team": "STL",
-        "toi": 6.2999997,
-        "toig": 2.0999999,
+        "toi": 6.3,
+        "toig": 2.1,
         "gp": 3,
         "igf": 1,
         "icf": 2,
-        "icf60": 19.047619912629806,
+        "icf60": 19.047618470945253,
         "rel_xgfp": -0.02714631,
-        "rel_xgap": -0.027146339416503906,
+        "rel_xgap": -0.02714627981185913,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -259857,8 +259872,8 @@
           },
           "pkToi": {
             "field": "TOI",
-            "value": 6.2999997,
-            "rank": 14
+            "value": 6.3,
+            "rank": 15
           }
         }
       },
@@ -261626,8 +261641,8 @@
         "player_id": 10439,
         "team": "FLA",
         "toi": 2.8899999,
-        "toig": 0.2223076846153846,
-        "gp": 13,
+        "toig": 0.20642856428571427,
+        "gp": 14,
         "igf": 0,
         "icf": 3,
         "icf60": 62.283739901652744,
@@ -261637,16 +261652,16 @@
           "topScorer": {
             "field": "iGF",
             "value": 2,
-            "rank": 14
+            "rank": 15
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.010544449,
-            "rank": 10
+            "value": 0.0007593632,
+            "rank": 11
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 41.27579550241487,
+            "value": 38.61907513792843,
             "rank": 1
           },
           "pkToi": {
@@ -263092,9 +263107,9 @@
         "source": "49ing_nhl",
         "player_id": 723026,
         "team": "PHI",
-        "toi": 1.9499999,
-        "toig": 0.05735293823529412,
-        "gp": 34,
+        "toi": 1.9999999,
+        "toig": 0.057142854285714285,
+        "gp": 35,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -263104,21 +263119,21 @@
           "topScorer": {
             "field": "iGF",
             "value": 8,
-            "rank": 3
+            "rank": 4
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.050121963,
-            "rank": 3
+            "value": 0.06711149,
+            "rank": 1
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 12.303045937181894,
+            "value": 12.75375001185885,
             "rank": 13
           },
           "pkToi": {
             "field": "TOI",
-            "value": 1.9499999,
+            "value": 1.9999999,
             "rank": 15
           }
         }
@@ -263814,8 +263829,8 @@
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.04642037,
-        "rel_xgap": -0.04642033576965332,
+        "rel_xgfp": -0.046420366,
+        "rel_xgap": -0.046420395374298096,
         "metrics": {
           "pkToi": {
             "field": "TOI",
@@ -270837,30 +270852,35 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 177693,
-        "team": "DET",
-        "toi": 16.23,
-        "toig": 1.623,
-        "gp": 10,
+        "team": "MTL",
+        "toi": 2.96,
+        "toig": 0.2276923076923077,
+        "gp": 13,
         "igf": 0,
-        "icf": 2,
-        "icf60": 7.393715550497497,
-        "rel_xgfp": 0.0061327815,
-        "rel_xgap": 0.006132841110229492,
+        "icf": 1,
+        "icf60": 20.270270009037354,
+        "rel_xgfp": 0.05729355,
+        "rel_xgap": 0.057293593883514404,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 2,
-            "rank": 10
+            "value": 5,
+            "rank": 9
+          },
+          "impact": {
+            "field": "Rel.xGFP",
+            "value": 0.055618912,
+            "rank": 6
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 13.83196688874119,
-            "rank": 9
+            "value": 29.17578334152447,
+            "rank": 1
           },
           "pkToi": {
             "field": "TOI",
-            "value": 16.23,
-            "rank": 14
+            "value": 2.96,
+            "rank": 15
           }
         }
       },
@@ -276302,13 +276322,13 @@
         "player_id": 245191,
         "team": "PHI",
         "toi": 0.04,
-        "toig": 0.0017391304347826088,
-        "gp": 23,
+        "toig": 0.0016666666666666668,
+        "gp": 24,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.2136839,
-        "rel_xgap": 0.2136840522289276,
+        "rel_xgfp": 0.21368402,
+        "rel_xgap": 0.21368399262428284,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -276317,18 +276337,18 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.05790025,
-            "rank": 2
+            "value": 0.058882058,
+            "rank": 4
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 23.25581273090253,
+            "value": 23.255816551483715,
             "rank": 3
           },
           "pkToi": {
             "field": "TOI",
             "value": 0.04,
-            "rank": 20
+            "rank": 21
           }
         }
       },
@@ -277838,14 +277858,14 @@
         "source": "49ing_nhl",
         "player_id": 294613,
         "team": "STL",
-        "toi": 25.12,
-        "toig": 0.7388235294117648,
-        "gp": 34,
+        "toi": 25.119999,
+        "toig": 0.7177142571428572,
+        "gp": 35,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
         "rel_xgfp": 0.031290904,
-        "rel_xgap": 0.03129100799560547,
+        "rel_xgap": 0.03129088878631592,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -277854,18 +277874,18 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.03166282,
-            "rank": 9
+            "value": 0.029672444,
+            "rank": 8
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 24.418603568028136,
+            "value": 26.72605926884399,
             "rank": 2
           },
           "pkToi": {
             "field": "TOI",
-            "value": 25.12,
-            "rank": 10
+            "value": 25.119999,
+            "rank": 11
           }
         }
       },
@@ -281146,12 +281166,12 @@
         "player_id": 55867,
         "team": "CBJ",
         "toi": 45.809998,
-        "toig": 1.4315624375,
-        "gp": 32,
+        "toig": 1.3881817575757576,
+        "gp": 33,
         "igf": 0,
         "icf": 3,
         "icf60": 3.929273293886758,
-        "rel_xgfp": 0.04650037,
+        "rel_xgfp": 0.046500415,
         "rel_xgap": 0.046500325202941895,
         "metrics": {
           "topScorer": {
@@ -281161,13 +281181,13 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.05350426,
-            "rank": 4
+            "value": 0.04444936,
+            "rank": 5
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 10.915707902878582,
-            "rank": 10
+            "value": 10.817306849157735,
+            "rank": 9
           },
           "pkToi": {
             "field": "TOI",
@@ -282668,14 +282688,14 @@
         "source": "49ing_nhl",
         "player_id": 247915,
         "team": "UTA",
-        "toi": 11.040002,
-        "toig": 0.40888896296296295,
-        "gp": 27,
+        "toi": 11.04,
+        "toig": 0.39428571428571424,
+        "gp": 28,
         "igf": 0,
         "icf": 2,
-        "icf60": 10.869563377046566,
+        "icf60": 10.869565254949366,
         "rel_xgfp": 0.39795655,
-        "rel_xgap": 0.3979566693305969,
+        "rel_xgap": 0.39795660972595215,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -282684,17 +282704,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.103779614,
+            "value": 0.10569602,
             "rank": 1
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 15.978693233527004,
+            "value": 15.79639865201783,
             "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 11.040002,
+            "value": 11.04,
             "rank": 13
           }
         }
@@ -283423,8 +283443,8 @@
         "source": "49ing_nhl",
         "player_id": 259043,
         "team": "FLA",
-        "toi": 2.09,
-        "toig": 0.418,
+        "toi": 2.0900002,
+        "toig": 0.41800004,
         "gp": 5,
         "igf": 0,
         "icf": 0,
@@ -283434,7 +283454,7 @@
         "metrics": {
           "pkToi": {
             "field": "TOI",
-            "value": 2.09,
+            "value": 2.0900002,
             "rank": 18
           }
         }
@@ -287464,8 +287484,8 @@
         "source": "49ing_nhl",
         "player_id": 213397,
         "team": "VAN",
-        "toi": 7.67,
-        "toig": 1.2783333333333333,
+        "toi": 7.6699996,
+        "toig": 1.2783332666666667,
         "gp": 6,
         "igf": 0,
         "icf": 0,
@@ -287475,7 +287495,7 @@
         "metrics": {
           "pkToi": {
             "field": "TOI",
-            "value": 7.67,
+            "value": 7.6699996,
             "rank": 18
           }
         }
@@ -289566,14 +289586,14 @@
         "source": "49ing_nhl",
         "player_id": 590255,
         "team": "PHI",
-        "toi": 1.9999999,
-        "toig": 0.07692307307692307,
-        "gp": 26,
+        "toi": 2,
+        "toig": 0.07407407407407407,
+        "gp": 27,
         "igf": 0,
         "icf": 1,
-        "icf60": 30.00000178813945,
-        "rel_xgfp": 0.019777298,
-        "rel_xgap": 0.01977727562189102,
+        "icf60": 30,
+        "rel_xgfp": 0.022936523,
+        "rel_xgap": 0.022936664521694183,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -289582,17 +289602,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.008372784,
-            "rank": 14
+            "value": 0.012539089,
+            "rank": 11
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 13.141882401129351,
+            "value": 12.996388937140036,
             "rank": 12
           },
           "pkToi": {
             "field": "TOI",
-            "value": 1.9999999,
+            "value": 2,
             "rank": 14
           }
         }
@@ -289971,19 +289991,19 @@
         "source": "49ing_nhl",
         "player_id": 247901,
         "team": "VGK",
-        "toi": 321.55005,
-        "toig": 13.98043695652174,
+        "toi": 321.5499,
+        "toig": 13.980430434782608,
         "gp": 23,
         "igf": 0,
         "icf": 60,
-        "icf60": 11.195768786601157,
-        "rel_xgfp": 0.0016586185,
-        "rel_xgap": 0.0016589462757110596,
+        "icf60": 11.19577409942745,
+        "rel_xgfp": 0.001658678,
+        "rel_xgap": 0.0016588866710662842,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0016586185,
-            "rank": 8
+            "value": 0.001658678,
+            "rank": 9
           }
         }
       },
@@ -295671,14 +295691,14 @@
         "source": "49ing_nhl",
         "player_id": 526255,
         "team": "WSH",
-        "toi": 101.029976,
-        "toig": 10.1029976,
-        "gp": 10,
+        "toi": 111.46001,
+        "toig": 10.132728181818182,
+        "gp": 11,
         "igf": 2,
-        "icf": 24,
-        "icf60": 14.253195522405981,
-        "rel_xgfp": 0.14000961,
-        "rel_xgap": 0.14000976085662842,
+        "icf": 28,
+        "icf60": 15.072670902602633,
+        "rel_xgfp": 0.080082566,
+        "rel_xgap": 0.08008262515068054,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -297151,13 +297171,13 @@
         "source": "49ing_nhl",
         "player_id": 236806,
         "team": "VAN",
-        "toi": 24.24,
-        "toig": 1.6159999999999999,
+        "toi": 24.240002,
+        "toig": 1.6160001333333334,
         "gp": 15,
         "igf": 1,
         "icf": 3,
-        "icf60": 7.425742644373663,
-        "rel_xgfp": 0.05695697,
+        "icf60": 7.4257420600717206,
+        "rel_xgfp": 0.056956977,
         "rel_xgap": 0.05695688724517822,
         "metrics": {
           "topScorer": {
@@ -297167,17 +297187,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.1551232,
-            "rank": 21
+            "value": -0.15512314,
+            "rank": 22
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 20.969854644043686,
+            "value": 20.96985639139295,
             "rank": 2
           },
           "pkToi": {
             "field": "TOI",
-            "value": 24.24,
+            "value": 24.240002,
             "rank": 9
           }
         }
@@ -298219,14 +298239,14 @@
         "source": "49ing_nhl",
         "player_id": 223475,
         "team": "TOR",
-        "toi": 212.41,
-        "toig": 8.850416666666666,
+        "toi": 212.40999,
+        "toig": 8.85041625,
         "gp": 24,
         "igf": 3,
         "icf": 49,
-        "icf60": 13.841156015781614,
-        "rel_xgfp": 0.09549487,
-        "rel_xgap": 0.09549492597579956,
+        "icf60": 13.84115701008175,
+        "rel_xgfp": 0.095494956,
+        "rel_xgap": 0.09549489617347717,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -298235,7 +298255,7 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.09549487,
+            "value": 0.095494956,
             "rank": 2
           }
         }
@@ -304373,8 +304393,8 @@
         "source": "49ing_nhl",
         "player_id": 226606,
         "team": "UTA",
-        "toi": 3.2300003,
-        "toig": 0.20187501875,
+        "toi": 3.23,
+        "toig": 0.201875,
         "gp": 16,
         "igf": 0,
         "icf": 0,
@@ -304389,7 +304409,7 @@
           },
           "pkToi": {
             "field": "TOI",
-            "value": 3.2300003,
+            "value": 3.23,
             "rank": 17
           }
         }
@@ -305510,24 +305530,29 @@
         "source": "49ing_nhl",
         "player_id": 566424,
         "team": "PHI",
-        "toi": 273.5,
-        "toig": 11.891304347826088,
-        "gp": 23,
-        "igf": 6,
-        "icf": 51,
-        "icf60": 11.188299817184644,
-        "rel_xgfp": -0.023262978,
-        "rel_xgap": -0.023263007402420044,
+        "toi": 0.05,
+        "toig": 0.0020833333333333333,
+        "gp": 24,
+        "igf": 0,
+        "icf": 0,
+        "icf60": 0,
+        "rel_xgfp": 0.00011187792,
+        "rel_xgap": 0.00011211633682250977,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 6,
-            "rank": 9
+            "value": 7,
+            "rank": 6
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.023262978,
+            "value": 0.00011187792,
             "rank": 15
+          },
+          "pkToi": {
+            "field": "TOI",
+            "value": 0.05,
+            "rank": 20
           }
         }
       },
@@ -305903,8 +305928,8 @@
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.16340128,
-        "rel_xgap": -0.16340115666389465,
+        "rel_xgfp": -0.16340107,
+        "rel_xgap": -0.16340121626853943,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -307064,9 +307089,9 @@
         "source": "49ing_nhl",
         "player_id": 534828,
         "team": "STL",
-        "toi": 6.5,
-        "toig": 0.5,
-        "gp": 13,
+        "toi": 6.4999995,
+        "toig": 0.4642856785714286,
+        "gp": 14,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -307080,13 +307105,13 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.045466453,
-            "rank": 6
+            "value": 0.043417573,
+            "rank": 5
           },
           "pkToi": {
             "field": "TOI",
-            "value": 6.5,
-            "rank": 13
+            "value": 6.4999995,
+            "rank": 14
           }
         }
       },
@@ -308941,7 +308966,7 @@
         "icf": 0,
         "icf60": 0,
         "rel_xgfp": 0.34234297,
-        "rel_xgap": 0.34234297275543213,
+        "rel_xgap": 0.3423430323600769,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -308951,7 +308976,7 @@
           "pkToi": {
             "field": "TOI",
             "value": 5.73,
-            "rank": 12
+            "rank": 13
           }
         }
       },
@@ -310865,8 +310890,8 @@
         "player_id": 281691,
         "team": "VAN",
         "toi": 1.73,
-        "toig": 0.24714285714285714,
-        "gp": 7,
+        "toig": 0.21625,
+        "gp": 8,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -311940,33 +311965,33 @@
         "source": "49ing_nhl",
         "player_id": 201952,
         "team": "CAR",
-        "toi": 42.140003,
-        "toig": 1.7558334583333333,
-        "gp": 24,
+        "toi": 44.449997,
+        "toig": 1.77799988,
+        "gp": 25,
         "igf": 1,
         "icf": 8,
-        "icf60": 11.390601886582196,
-        "rel_xgfp": 0.13521066,
-        "rel_xgap": 0.13521069288253784,
+        "icf60": 10.798650910120749,
+        "rel_xgfp": 0.1352107,
+        "rel_xgap": 0.13521063327789307,
         "metrics": {
           "topScorer": {
             "field": "iGF",
-            "value": 5,
+            "value": 6,
             "rank": 9
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.04862207,
+            "value": 0.049436152,
             "rank": 2
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 21.433074106526004,
-            "rank": 7
+            "value": 23.19902348717054,
+            "rank": 5
           },
           "pkToi": {
             "field": "TOI",
-            "value": 42.140003,
+            "value": 44.449997,
             "rank": 9
           }
         }
@@ -316834,12 +316859,12 @@
         "igf": 0,
         "icf": 1,
         "icf60": 5.454545454545454,
-        "rel_xgfp": -0.030592531,
-        "rel_xgap": -0.03059244155883789,
+        "rel_xgfp": -0.030592538,
+        "rel_xgap": -0.03059256076812744,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0074985027,
+            "value": 0.007498324,
             "rank": 8
           },
           "pkToi": {
@@ -317855,23 +317880,23 @@
         "source": "49ing_nhl",
         "player_id": 247041,
         "team": "CBJ",
-        "toi": 20.33,
-        "toig": 0.924090909090909,
-        "gp": 22,
+        "toi": 20.79,
+        "toig": 0.9039130434782608,
+        "gp": 23,
         "igf": 0,
         "icf": 1,
-        "icf60": 2.9513035034513817,
-        "rel_xgfp": -0.06444533,
-        "rel_xgap": -0.06444519758224487,
+        "icf60": 2.8860027589122446,
+        "rel_xgfp": -0.07652432,
+        "rel_xgap": -0.07652419805526733,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.019542873,
+            "value": 0.01710093,
             "rank": 8
           },
           "pkToi": {
             "field": "TOI",
-            "value": 20.33,
+            "value": 20.79,
             "rank": 13
           }
         }
@@ -318959,8 +318984,8 @@
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.010318518,
-        "rel_xgap": -0.010318636894226074,
+        "rel_xgfp": -0.010318458,
+        "rel_xgap": -0.010318666696548462,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -318969,7 +318994,7 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.010318518,
+            "value": -0.010318458,
             "rank": 14
           },
           "pkToi": {
@@ -323550,13 +323575,13 @@
         "player_id": 194948,
         "team": "TOR",
         "toi": 13.98,
-        "toig": 0.7766666666666667,
-        "gp": 18,
+        "toig": 0.7357894736842105,
+        "gp": 19,
         "igf": 0,
         "icf": 1,
         "icf60": 4.291845634095209,
-        "rel_xgfp": -0.109177,
-        "rel_xgap": -0.10917699337005615,
+        "rel_xgfp": -0.10917696,
+        "rel_xgap": -0.1091771125793457,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -323565,8 +323590,8 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.04198855,
-            "rank": 6
+            "value": 0.06609094,
+            "rank": 5
           },
           "pkToi": {
             "field": "TOI",
@@ -323949,24 +323974,29 @@
         "source": "49ing_nhl",
         "player_id": 318454,
         "team": "VAN",
-        "toi": 3.5499997,
-        "toig": 0.22187498125,
-        "gp": 16,
+        "toi": 3.91,
+        "toig": 0.23,
+        "gp": 17,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
         "rel_xgfp": 0,
         "rel_xgap": 0,
         "metrics": {
+          "topScorer": {
+            "field": "iGF",
+            "value": 1,
+            "rank": 18
+          },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.15208262,
-            "rank": 20
+            "value": -0.11777586,
+            "rank": 21
           },
           "pkToi": {
             "field": "TOI",
-            "value": 3.5499997,
-            "rank": 20
+            "value": 3.91,
+            "rank": 19
           }
         }
       },
@@ -325133,14 +325163,14 @@
         "source": "49ing_nhl",
         "player_id": 242584,
         "team": "CBJ",
-        "toi": 42.41,
-        "toig": 1.8439130434782607,
-        "gp": 23,
+        "toi": 43.850002,
+        "toig": 1.8270834166666667,
+        "gp": 24,
         "igf": 0,
         "icf": 2,
-        "icf60": 2.8295213494871656,
-        "rel_xgfp": -0.24085715,
-        "rel_xgap": -0.2408570647239685,
+        "icf60": 2.7366019096103833,
+        "rel_xgfp": -0.19207388,
+        "rel_xgap": -0.19207382202148438,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -325149,17 +325179,17 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.07309064,
-            "rank": 20
+            "value": -0.05583951,
+            "rank": 19
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 33.12302510276629,
+            "value": 32.25806574478634,
             "rank": 1
           },
           "pkToi": {
             "field": "TOI",
-            "value": 42.41,
+            "value": 43.850002,
             "rank": 5
           }
         }
@@ -331444,14 +331474,14 @@
         "source": "49ing_nhl",
         "player_id": 514652,
         "team": "CAR",
-        "toi": 5.0199995,
-        "toig": 0.31374996875,
-        "gp": 16,
+        "toi": 6.0599995,
+        "toig": 0.3564705588235294,
+        "gp": 17,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
         "rel_xgfp": 0.34408307,
-        "rel_xgap": 0.34408318996429443,
+        "rel_xgap": 0.3440830707550049,
         "metrics": {
           "topScorer": {
             "field": "iGF",
@@ -331460,18 +331490,18 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.0083607435,
-            "rank": 12
+            "value": -0.018575907,
+            "rank": 13
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 14.234876003102137,
+            "value": 13.830195562948841,
             "rank": 10
           },
           "pkToi": {
             "field": "TOI",
-            "value": 5.0199995,
-            "rank": 13
+            "value": 6.0599995,
+            "rank": 12
           }
         }
       },
@@ -333331,23 +333361,23 @@
         "source": "49ing_nhl",
         "player_id": 498800,
         "team": "CBJ",
-        "toi": 29.920002,
-        "toig": 1.4960001,
-        "gp": 20,
+        "toi": 31.250002,
+        "toig": 1.4880953333333333,
+        "gp": 21,
         "igf": 0,
         "icf": 8,
-        "icf60": 16.042779685055454,
-        "rel_xgfp": 0.12138544,
-        "rel_xgap": 0.12138551473617554,
+        "icf60": 15.359999062500057,
+        "rel_xgfp": 0.024409562,
+        "rel_xgap": 0.024409472942352295,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.028546661,
-            "rank": 6
+            "value": 0.027347326,
+            "rank": 7
           },
           "pkToi": {
             "field": "TOI",
-            "value": 29.920002,
+            "value": 31.250002,
             "rank": 10
           }
         }
@@ -334124,8 +334154,8 @@
         "player_id": 582695,
         "team": "STL",
         "toi": 0.27,
-        "toig": 0.013500000000000002,
-        "gp": 20,
+        "toig": 0.012857142857142859,
+        "gp": 21,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -334139,12 +334169,12 @@
           },
           "impact": {
             "field": "Rel.xGFP",
-            "value": 0.037879586,
+            "value": 0.035078943,
             "rank": 7
           },
           "ppShooter": {
             "field": "iCF60",
-            "value": 29.451138085403258,
+            "value": 31.074660297314196,
             "rank": 1
           },
           "pkToi": {
@@ -342645,8 +342675,8 @@
         "player_id": 265570,
         "team": "CBJ",
         "toi": 0.68,
-        "toig": 0.04857142857142858,
-        "gp": 14,
+        "toig": 0.04533333333333334,
+        "gp": 15,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -344180,23 +344210,23 @@
         "source": "49ing_nhl",
         "player_id": 475179,
         "team": "VAN",
-        "toi": 21.170002,
-        "toig": 1.6284616923076922,
-        "gp": 13,
+        "toi": 24.08,
+        "toig": 1.72,
+        "gp": 14,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0.040871195,
-        "rel_xgap": 0.04087120294570923,
+        "rel_xgfp": 0.039523132,
+        "rel_xgap": 0.03952306509017944,
         "metrics": {
           "impact": {
             "field": "Rel.xGFP",
-            "value": -0.09698209,
-            "rank": 18
+            "value": -0.114943326,
+            "rank": 20
           },
           "pkToi": {
             "field": "TOI",
-            "value": 21.170002,
+            "value": 24.08,
             "rank": 10
           }
         }
@@ -347489,8 +347519,8 @@
         "player_id": 791037,
         "team": "UTA",
         "toi": 1.27,
-        "toig": 0.11545454545454546,
-        "gp": 11,
+        "toig": 0.10583333333333333,
+        "gp": 12,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -348194,19 +348224,19 @@
         "source": "49ing_nhl",
         "player_id": 282350,
         "team": "VAN",
-        "toi": 8.35,
-        "toig": 0.9277777777777777,
-        "gp": 9,
+        "toi": 10.3,
+        "toig": 1.03,
+        "gp": 10,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.01099323,
-        "rel_xgap": -0.010993242263793945,
+        "rel_xgfp": -0.010341948,
+        "rel_xgap": -0.010341942310333252,
         "metrics": {
           "pkToi": {
             "field": "TOI",
-            "value": 8.35,
-            "rank": 16
+            "value": 10.3,
+            "rank": 15
           }
         }
       },
@@ -348575,14 +348605,19 @@
         "player_id": 699365,
         "team": "VAN",
         "toi": 0.58,
-        "toig": 0.0725,
-        "gp": 8,
+        "toig": 0.06444444444444444,
+        "gp": 9,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": null,
-        "rel_xgap": null,
+        "rel_xgfp": 0.14796388,
+        "rel_xgap": 0.14796414971351624,
         "metrics": {
+          "impact": {
+            "field": "Rel.xGFP",
+            "value": 0.14796388,
+            "rank": 2
+          },
           "pkToi": {
             "field": "TOI",
             "value": 0.58,
@@ -353876,9 +353911,9 @@
         "source": "49ing_nhl",
         "player_id": 289453,
         "team": "WSH",
-        "toi": 4.2,
-        "toig": 0.7000000000000001,
-        "gp": 6,
+        "toi": 4.95,
+        "toig": 0.7071428571428572,
+        "gp": 7,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -353887,7 +353922,7 @@
         "metrics": {
           "pkToi": {
             "field": "TOI",
-            "value": 4.2,
+            "value": 4.95,
             "rank": 13
           }
         }
@@ -359632,9 +359667,9 @@
         "source": "49ing_nhl",
         "player_id": 785481,
         "team": "TOR",
-        "toi": 6.54,
-        "toig": 2.18,
-        "gp": 3,
+        "toi": 6.92,
+        "toig": 1.73,
+        "gp": 4,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
@@ -359643,7 +359678,7 @@
         "metrics": {
           "pkToi": {
             "field": "TOI",
-            "value": 6.54,
+            "value": 6.92,
             "rank": 16
           }
         }
