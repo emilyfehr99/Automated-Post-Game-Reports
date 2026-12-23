@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-12-23T11:30:42 · real_data_only · 909 skaters · 32 teams
+Generated 2026-12-23T21:22:13 · real_data_only · 909 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -146,7 +146,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 
 ## Goalie · rebound-diet × opp slot pressure (higher=worse) (`goalie_rebound_diet_x_slot`)
 1. **Igor Shesterkin** — 3.109  (NYR, 5 gp, rebCtrl=0.8716)
-2. **Alex Nedeljkovic** — 3.003  (SJS, 15 gp, rebCtrl=0.8908)
+2. **Alex Nedeljkovic** — 3.003  (SJS, 16 gp, rebCtrl=0.8908)
 3. **Semyon Varlamov** — 2.903  (NYI, 14 gp, rebCtrl=0.8856)
 4. **Yaroslav Askarov** — 2.887  (SJS, 27 gp, rebCtrl=0.895)
 5. **Jordan Binnington** — 2.658  (STL, 12 gp, rebCtrl=0.8895)
