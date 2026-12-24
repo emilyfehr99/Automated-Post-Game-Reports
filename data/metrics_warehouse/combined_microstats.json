@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T21:22:13",
+  "updated_at": "2026-12-24T11:30:44",
   "schema_version": 5,
   "season": "20262027",
   "season_label": "2026-27",
@@ -109299,25 +109299,20 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 201837,
-        "team": "NSH",
-        "toi": 0.02,
-        "toig": 0.0014285714285714286,
-        "gp": 14,
+        "team": "MIN",
+        "toi": 13.950001,
+        "toig": 1.2681819090909092,
+        "gp": 11,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0,
-        "rel_xgap": 1,
+        "rel_xgfp": -0.115163065,
+        "rel_xgap": -0.11516308784484863,
         "metrics": {
-          "impact": {
-            "field": "Rel.xGFP",
-            "value": -0.071347,
-            "rank": 18
-          },
           "pkToi": {
             "field": "TOI",
-            "value": 0.02,
-            "rank": 19
+            "value": 13.950001,
+            "rank": 14
           }
         }
       },
