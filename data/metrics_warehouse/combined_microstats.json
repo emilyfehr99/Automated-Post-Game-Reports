@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:30:44",
+  "updated_at": "2026-12-24T21:20:46",
   "schema_version": 5,
   "season": "20262027",
   "season_label": "2026-27",
@@ -26343,20 +26343,30 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 465181,
-        "team": "MTL",
-        "toi": 2.41,
-        "toig": 0.8033333333333333,
-        "gp": 3,
+        "team": "NSH",
+        "toi": 14.180001,
+        "toig": 0.429697,
+        "gp": 33,
         "igf": 0,
-        "icf": 0,
-        "icf60": 0,
-        "rel_xgfp": 0,
-        "rel_xgap": 1,
+        "icf": 1,
+        "icf60": 4.2313113309882455,
+        "rel_xgfp": 0.11915089,
+        "rel_xgap": 0.11915087699890137,
         "metrics": {
+          "topScorer": {
+            "field": "iGF",
+            "value": 5,
+            "rank": 9
+          },
+          "impact": {
+            "field": "Rel.xGFP",
+            "value": 0.016030133,
+            "rank": 8
+          },
           "pkToi": {
             "field": "TOI",
-            "value": 2.41,
-            "rank": 17
+            "value": 14.180001,
+            "rank": 9
           }
         }
       },
@@ -109299,20 +109309,25 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 201837,
-        "team": "MIN",
-        "toi": 13.950001,
-        "toig": 1.2681819090909092,
-        "gp": 11,
+        "team": "NSH",
+        "toi": 0.02,
+        "toig": 0.0014285714285714286,
+        "gp": 14,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.115163065,
-        "rel_xgap": -0.11516308784484863,
+        "rel_xgfp": 0,
+        "rel_xgap": 1,
         "metrics": {
+          "impact": {
+            "field": "Rel.xGFP",
+            "value": -0.071347,
+            "rank": 18
+          },
           "pkToi": {
             "field": "TOI",
-            "value": 13.950001,
-            "rank": 14
+            "value": 0.02,
+            "rank": 19
           }
         }
       },
@@ -250103,20 +250118,20 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 106295,
-        "team": "COL",
-        "toi": 0.21000001,
-        "toig": 0.023333334444444444,
-        "gp": 9,
+        "team": "CAR",
+        "toi": 3.05,
+        "toig": 0.38125,
+        "gp": 8,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": null,
-        "rel_xgap": null,
+        "rel_xgfp": 0.75116456,
+        "rel_xgap": 0.7511646151542664,
         "metrics": {
           "pkToi": {
             "field": "TOI",
-            "value": 0.21000001,
-            "rank": 20
+            "value": 3.05,
+            "rank": 14
           }
         }
       },
