@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:34:07",
+  "updated_at": "2026-12-25T21:21:15",
   "schema_version": 5,
   "season": "20262027",
   "season_label": "2026-27",
@@ -26343,30 +26343,20 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 465181,
-        "team": "NSH",
-        "toi": 14.180001,
-        "toig": 0.429697,
-        "gp": 33,
+        "team": "MTL",
+        "toi": 2.41,
+        "toig": 0.8033333333333333,
+        "gp": 3,
         "igf": 0,
-        "icf": 1,
-        "icf60": 4.2313113309882455,
-        "rel_xgfp": 0.11915089,
-        "rel_xgap": 0.11915087699890137,
+        "icf": 0,
+        "icf60": 0,
+        "rel_xgfp": 0,
+        "rel_xgap": 1,
         "metrics": {
-          "topScorer": {
-            "field": "iGF",
-            "value": 5,
-            "rank": 9
-          },
-          "impact": {
-            "field": "Rel.xGFP",
-            "value": 0.016030133,
-            "rank": 8
-          },
           "pkToi": {
             "field": "TOI",
-            "value": 14.180001,
-            "rank": 9
+            "value": 2.41,
+            "rank": 17
           }
         }
       },
@@ -250118,20 +250108,20 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 106295,
-        "team": "COL",
-        "toi": 0.21000001,
-        "toig": 0.023333334444444444,
-        "gp": 9,
+        "team": "CAR",
+        "toi": 3.05,
+        "toig": 0.38125,
+        "gp": 8,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": null,
-        "rel_xgap": null,
+        "rel_xgfp": 0.75116456,
+        "rel_xgap": 0.7511646151542664,
         "metrics": {
           "pkToi": {
             "field": "TOI",
-            "value": 0.21000001,
-            "rank": 20
+            "value": 3.05,
+            "rank": 14
           }
         }
       },
@@ -256733,25 +256723,20 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 467384,
-        "team": "VAN",
-        "toi": 1.2700001,
-        "toig": 0.317500025,
-        "gp": 4,
+        "team": "TOR",
+        "toi": 0.91,
+        "toig": 0.30333333333333334,
+        "gp": 3,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.3979693,
-        "rel_xgap": -0.39796924591064453,
+        "rel_xgfp": 0,
+        "rel_xgap": 1,
         "metrics": {
-          "topScorer": {
-            "field": "iGF",
-            "value": 1,
-            "rank": 18
-          },
           "pkToi": {
             "field": "TOI",
-            "value": 1.2700001,
-            "rank": 25
+            "value": 0.91,
+            "rank": 19
           }
         }
       },
