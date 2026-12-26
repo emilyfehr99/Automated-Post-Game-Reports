@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T21:21:15",
+  "updated_at": "2026-12-26T11:00:42",
   "schema_version": 5,
   "season": "20262027",
   "season_label": "2026-27",
@@ -256723,20 +256723,25 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 467384,
-        "team": "TOR",
-        "toi": 0.91,
-        "toig": 0.30333333333333334,
-        "gp": 3,
+        "team": "VAN",
+        "toi": 1.2700001,
+        "toig": 0.317500025,
+        "gp": 4,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": 0,
-        "rel_xgap": 1,
+        "rel_xgfp": -0.3979693,
+        "rel_xgap": -0.39796924591064453,
         "metrics": {
+          "topScorer": {
+            "field": "iGF",
+            "value": 1,
+            "rank": 18
+          },
           "pkToi": {
             "field": "TOI",
-            "value": 0.91,
-            "rank": 19
+            "value": 1.2700001,
+            "rank": 25
           }
         }
       },
@@ -259487,30 +259492,20 @@
       "fortynine": {
         "source": "49ing_nhl",
         "player_id": 115148,
-        "team": "DET",
-        "toi": 24.419998,
-        "toig": 1.0174999166666667,
-        "gp": 24,
+        "team": "CGY",
+        "toi": 1.88,
+        "toig": 0.6266666666666666,
+        "gp": 3,
         "igf": 0,
         "icf": 0,
         "icf60": 0,
-        "rel_xgfp": -0.06590718,
-        "rel_xgap": -0.06590718030929565,
+        "rel_xgfp": 0,
+        "rel_xgap": 0,
         "metrics": {
-          "topScorer": {
-            "field": "iGF",
-            "value": 1,
-            "rank": 14
-          },
-          "impact": {
-            "field": "Rel.xGFP",
-            "value": -0.05413109,
-            "rank": 16
-          },
           "pkToi": {
             "field": "TOI",
-            "value": 24.419998,
-            "rank": 10
+            "value": 1.88,
+            "rank": 14
           }
         }
       },
