@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-29T00:39:37",
+  "updated_at": "2026-12-29T12:35:45",
   "ok": true,
   "live_auth_ok": true,
   "league_id": 7,
   "season_end_year": 2027,
   "teams": 32,
-  "skaters": 781,
-  "shot_games": 611,
-  "shots": 70114,
-  "new_shot_games": 0,
+  "skaters": 783,
+  "shot_games": 618,
+  "shots": 70923,
+  "new_shot_games": 7,
   "on_net": {
-    "on_net_shots": 33974,
+    "on_net_shots": 34334,
     "with_true_net_impact_xy": 0,
     "net_impact_fill_pct": 0.0,
     "note": "NHL live-shots expose netImpactX/Y but currently return null; NCAA 49ing fills them. Ice xy kept for all on-net outcomes.",
@@ -23,18 +23,18 @@
         "ice_xy": 998
       },
       "DET": {
-        "on_net": 1041,
-        "goals": 96,
+        "on_net": 1066,
+        "goals": 102,
         "iron": 30,
         "with_net_xy": 0,
-        "ice_xy": 1041
+        "ice_xy": 1066
       },
       "FLA": {
-        "on_net": 1110,
-        "goals": 123,
-        "iron": 40,
+        "on_net": 1153,
+        "goals": 126,
+        "iron": 41,
         "with_net_xy": 0,
-        "ice_xy": 1110
+        "ice_xy": 1153
       },
       "MTL": {
         "on_net": 1100,
@@ -58,11 +58,11 @@
         "ice_xy": 975
       },
       "SJS": {
-        "on_net": 1112,
-        "goals": 111,
-        "iron": 35,
+        "on_net": 1128,
+        "goals": 116,
+        "iron": 36,
         "with_net_xy": 0,
-        "ice_xy": 1111
+        "ice_xy": 1127
       },
       "NYI": {
         "on_net": 1020,
@@ -72,18 +72,18 @@
         "ice_xy": 1020
       },
       "MIN": {
-        "on_net": 1156,
-        "goals": 135,
-        "iron": 36,
+        "on_net": 1183,
+        "goals": 139,
+        "iron": 39,
         "with_net_xy": 0,
-        "ice_xy": 1156
+        "ice_xy": 1183
       },
       "LAK": {
-        "on_net": 1036,
-        "goals": 112,
-        "iron": 40,
+        "on_net": 1061,
+        "goals": 115,
+        "iron": 41,
         "with_net_xy": 0,
-        "ice_xy": 1036
+        "ice_xy": 1061
       },
       "STL": {
         "on_net": 1063,
@@ -100,18 +100,18 @@
         "ice_xy": 873
       },
       "BUF": {
-        "on_net": 1043,
-        "goals": 126,
-        "iron": 41,
+        "on_net": 1072,
+        "goals": 128,
+        "iron": 43,
         "with_net_xy": 0,
-        "ice_xy": 1043
+        "ice_xy": 1072
       },
       "VAN": {
-        "on_net": 892,
-        "goals": 100,
+        "on_net": 909,
+        "goals": 102,
         "iron": 26,
         "with_net_xy": 0,
-        "ice_xy": 892
+        "ice_xy": 909
       },
       "ANA": {
         "on_net": 1099,
@@ -128,18 +128,18 @@
         "ice_xy": 1175
       },
       "VGK": {
-        "on_net": 1145,
-        "goals": 130,
+        "on_net": 1163,
+        "goals": 133,
         "iron": 33,
         "with_net_xy": 0,
-        "ice_xy": 1145
+        "ice_xy": 1163
       },
       "NSH": {
-        "on_net": 1069,
-        "goals": 121,
-        "iron": 40,
+        "on_net": 1099,
+        "goals": 123,
+        "iron": 42,
         "with_net_xy": 0,
-        "ice_xy": 1069
+        "ice_xy": 1099
       },
       "CBJ": {
         "on_net": 1005,
@@ -156,11 +156,11 @@
         "ice_xy": 1070
       },
       "WSH": {
-        "on_net": 1024,
-        "goals": 127,
-        "iron": 26,
+        "on_net": 1054,
+        "goals": 131,
+        "iron": 27,
         "with_net_xy": 0,
-        "ice_xy": 1024
+        "ice_xy": 1054
       },
       "NJD": {
         "on_net": 1270,
@@ -184,11 +184,11 @@
         "ice_xy": 1008
       },
       "TBL": {
-        "on_net": 1093,
-        "goals": 116,
-        "iron": 33,
+        "on_net": 1111,
+        "goals": 118,
+        "iron": 35,
         "with_net_xy": 0,
-        "ice_xy": 1093
+        "ice_xy": 1111
       },
       "OTT": {
         "on_net": 1011,
@@ -205,18 +205,18 @@
         "ice_xy": 1078
       },
       "CAR": {
-        "on_net": 1249,
-        "goals": 143,
-        "iron": 48,
+        "on_net": 1279,
+        "goals": 149,
+        "iron": 49,
         "with_net_xy": 0,
-        "ice_xy": 1249
+        "ice_xy": 1279
       },
       "WPG": {
-        "on_net": 1094,
+        "on_net": 1124,
         "goals": 121,
-        "iron": 34,
+        "iron": 36,
         "with_net_xy": 0,
-        "ice_xy": 1094
+        "ice_xy": 1124
       },
       "COL": {
         "on_net": 1174,
@@ -233,11 +233,11 @@
         "ice_xy": 1000
       },
       "EDM": {
-        "on_net": 1042,
-        "goals": 143,
+        "on_net": 1064,
+        "goals": 145,
         "iron": 50,
         "with_net_xy": 0,
-        "ice_xy": 1041
+        "ice_xy": 1063
       }
     }
   },
