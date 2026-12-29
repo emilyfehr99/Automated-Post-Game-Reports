@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2026-12-28T13:09:52 · real_data_only · 911 skaters · 32 teams
+Generated 2026-12-29T00:39:42 · real_data_only · 911 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -47,7 +47,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **Mikael Granlund** — 76.8  (ANA, F, n=54, 39 gp)
 
 ## F · Ctrl entry residual (`f_controlled_entry_pct_residual`)
-1. **Victor Olofsson** — 34.8  (VGK, F, n=18, 21 gp)
+1. **Victor Olofsson** — 35.1  (VGK, F, n=18, 21 gp)
 2. **Jared McCann** — 32.7  (SEA, F, n=15, 14 gp)
 3. **Corey Perry** — 30.3  (LAK, F, n=18, 24 gp)
 4. **Egor Chinakhov** — 29.0  (PIT, F, n=27, 19 gp)
@@ -75,7 +75,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 5. **K'Andre Miller** — 1.26  (CAR, D, n=16, 36 gp)
 
 ## D · DZ→ctrl exit % rank (`d_dz_retrieval_to_controlled_exit_pct_rank`)
-1. **Philip Broberg** — 33.6  (STL, D, n=14, 40 gp)
+1. **Philip Broberg** — 33.7  (STL, D, n=14, 40 gp)
 2. **Sam Rinzel** — 30.4  (CHI, D, n=10, 36 gp)
 3. **Rasmus Dahlin** — 30.4  (BUF, D, n=10, 35 gp)
 4. **Jamie Oleksiak** — 28.2  (VAN, D, n=8, 38 gp)
@@ -154,7 +154,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 ## Goalie · best rebound diet × slot (lower=better) (`goalie_rebound_diet_best`)
 1. **Ilya Nabokov** — 0.778  (COL, 5 gp, rebCtrl=0.9635)
 2. **Justus Annunen** — 1.383  (NSH, 11 gp, rebCtrl=0.9435)
-3. **Casey DeSmith** — 1.404  (DAL, 10 gp, rebCtrl=0.9318)
-4. **Jesper Wallstedt** — 1.405  (MIN, 33 gp, rebCtrl=0.9325)
+3. **Jesper Wallstedt** — 1.39  (MIN, 33 gp, rebCtrl=0.9325)
+4. **Casey DeSmith** — 1.404  (DAL, 10 gp, rebCtrl=0.9318)
 5. **John Gibson** — 1.421  (DET, 19 gp, rebCtrl=0.9364)
 
