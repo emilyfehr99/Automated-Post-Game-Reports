@@ -1,10 +1,16 @@
 {
-  "updated_at": "2026-12-30T22:07:01",
+  "updated_at": "2026-12-31T12:22:07",
   "mode": "season_append",
   "full_rebuild": false,
   "prior_game_count": 636,
-  "new_games": [],
-  "new_game_count": 0,
-  "after_game_count": 636,
-  "skipped_historical_refetch": true
+  "new_games": [
+    "2026020638",
+    "2026020639",
+    "2026020640",
+    "2026020641",
+    "2026020637"
+  ],
+  "new_game_count": 5,
+  "after_game_count": 641,
+  "skipped_historical_refetch": false
 }
