@@ -1,19 +1,19 @@
 {
-  "updated_at": "2027-01-01T12:54:19",
+  "updated_at": "2027-01-01T22:18:04",
   "real_data_only": true,
   "skater_count": 916,
   "team_count": 32,
   "position_model": {
     "F": {
-      "intercept": 0.8091729586229313,
+      "intercept": 0.8092458515337497,
       "team_dump_share_coef": -0.6,
       "pos_mean_ctrl_pct": 59.5,
-      "pos_mean_entries_per_60": 5.47,
+      "pos_mean_entries_per_60": 5.48,
       "n": 431
     },
     "D": {
-      "intercept": 0.8236632478131469,
-      "team_dump_share_coef": -0.2546579672398994,
+      "intercept": 0.8279788304608549,
+      "team_dump_share_coef": -0.26766974666620685,
       "pos_mean_ctrl_pct": 73.3,
       "pos_mean_entries_per_60": 2.56,
       "n": 195
@@ -162,12 +162,12 @@
         },
         {
           "rank": 5,
-          "value": 5.36,
-          "label": "Mark Kastelic",
-          "team": "BOS",
+          "value": 5.43,
+          "label": "Ross Colton",
+          "team": "NSH",
           "pos": "F",
-          "n": 72,
-          "gp": 40
+          "n": 78,
+          "gp": 39
         }
       ]
     },
@@ -585,7 +585,7 @@
         },
         {
           "rank": 2,
-          "value": 20.4,
+          "value": 20.5,
           "label": "Ty Emberson",
           "team": "EDM",
           "pos": "D",
@@ -594,16 +594,16 @@
         },
         {
           "rank": 3,
-          "value": 19.2,
+          "value": 19.3,
           "label": "Adam Wilsby",
           "team": "NSH",
           "pos": "D",
           "n": 28,
-          "gp": 40
+          "gp": 41
         },
         {
           "rank": 4,
-          "value": 18.5,
+          "value": 18.6,
           "label": "Esa Lindell",
           "team": "DAL",
           "pos": "D",
@@ -626,12 +626,12 @@
       "top": [
         {
           "rank": 1,
-          "value": 81.1,
+          "value": 80.3,
           "label": "Roman Josi",
           "team": "NSH",
           "pos": "D",
-          "n": 51,
-          "raw": 90.2
+          "n": 53,
+          "raw": 88.7
         },
         {
           "rank": 2,
@@ -830,7 +830,7 @@
           "rank": 3,
           "value": 1.38,
           "label": "NSH",
-          "gp": 40
+          "gp": 41
         },
         {
           "rank": 4,
@@ -902,11 +902,11 @@
         },
         {
           "rank": 2,
-          "value": 5.56,
+          "value": 5.21,
           "label": "FLA: Verhaeghe-Jones-Reinhart-Tkachuk-Tkachuk",
           "team": "FLA",
-          "gp": 18,
-          "events": 104,
+          "gp": 19,
+          "events": 105,
           "player_ids": [
             8477409,
             8477495,
@@ -914,7 +914,7 @@
             8479314,
             8480801
           ],
-          "n": 104
+          "n": 105
         },
         {
           "rank": 3,

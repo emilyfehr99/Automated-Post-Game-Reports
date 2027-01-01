@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2027-01-01T12:54:19 · real_data_only · 916 skaters · 32 teams
+Generated 2027-01-01T22:18:04 · real_data_only · 916 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
@@ -23,7 +23,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 2. **Avery Hayes** — 6.04  (PIT, F, n=14, 7 gp)
 3. **Brandon Hagel** — 6.02  (TBL, F, n=53, 23 gp)
 4. **Matthew Wood** — 5.7  (SEA, F, n=43, 36 gp)
-5. **Mark Kastelic** — 5.36  (BOS, F, n=72, 40 gp)
+5. **Ross Colton** — 5.43  (NSH, F, n=78, 39 gp)
 
 ## F · Entries / 60 (`f_entries_per_60`)
 1. **Martin Pospisil** — 11.57  (CGY, F, n=98, 38 gp)
@@ -83,13 +83,13 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 
 ## D · Ctrl entry residual (`d_controlled_entry_pct_residual`)
 1. **Dante Fabbro** — 20.8  (CBJ, D, n=16, 28 gp)
-2. **Ty Emberson** — 20.4  (EDM, D, n=15, 33 gp)
-3. **Adam Wilsby** — 19.2  (NSH, D, n=28, 40 gp)
-4. **Esa Lindell** — 18.5  (DAL, D, n=23, 34 gp)
+2. **Ty Emberson** — 20.5  (EDM, D, n=15, 33 gp)
+3. **Adam Wilsby** — 19.3  (NSH, D, n=28, 41 gp)
+4. **Esa Lindell** — 18.6  (DAL, D, n=23, 34 gp)
 5. **K'Andre Miller** — 16.8  (CAR, D, n=40, 39 gp)
 
 ## Controlled entry % (secondary, regressed n≥25) (`controlled_entry_pct_secondary`)
-1. **Roman Josi** — 81.1  (NSH, D, n=51, raw=90.2)
+1. **Roman Josi** — 80.3  (NSH, D, n=53, raw=88.7)
 2. **K'Andre Miller** — 79.5  (CAR, D, n=40, raw=90.0)
 3. **Brandon Hagel** — 79.0  (TBL, F, n=53, raw=86.8)
 4. **Adam Wilsby** — 78.6  (NSH, D, n=28, raw=92.9)
@@ -126,7 +126,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 ## Team · Rush chain avg length (`rush_chain_len`)
 1. **DAL** — 1.46  (39 gp)
 2. **WSH** — 1.4  (38 gp)
-3. **NSH** — 1.38  (40 gp)
+3. **NSH** — 1.38  (41 gp)
 4. **TOR** — 1.36  (42 gp)
 5. **BUF** — 1.36  (40 gp)
 
@@ -139,7 +139,7 @@ Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed
 
 ## Line units · on-ice SC diff / game (`line_sc_diff`)
 1. **NYR: Miller-Bjorkstrand-Fox-Kartye-Cuylle** — 6.4  (NYR, n=34, 5 gp)
-2. **FLA: Verhaeghe-Jones-Reinhart-Tkachuk-Tkachuk** — 5.56  (FLA, n=104, 18 gp)
+2. **FLA: Verhaeghe-Jones-Reinhart-Tkachuk-Tkachuk** — 5.21  (FLA, n=105, 19 gp)
 3. **TBL: Carlson-Kucherov-Guentzel-Point-Hagel** — 4.75  (TBL, n=44, 8 gp)
 4. **NJD: Bratt-Hischier-Hughes-Evangelista-Hughes** — 4.57  (NJD, n=34, 7 gp)
 5. **MTL: Kreider-Suzuki-Caufield-Hutson-Slafkovský** — 4.5  (MTL, n=31, 6 gp)

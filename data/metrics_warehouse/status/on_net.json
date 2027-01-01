@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-31T18:59:15",
+  "updated_at": "2027-01-01T19:01:22",
   "ok": true,
-  "on_net_events": 35197,
-  "with_net_xy": 35193,
+  "on_net_events": 35608,
+  "with_net_xy": 35604,
   "net_xy_fill_pct": 100.0,
   "real_net_xy": 3161,
-  "real_net_xy_pct": 9.0,
+  "real_net_xy_pct": 8.9,
   "by_source": {
-    "fortynine_native_blend": 32032,
+    "fortynine_native_blend": 32443,
     "instat_nx_ny": 3161
   },
-  "mapped_games": 634,
+  "mapped_games": 642,
   "joined_instat": 3161,
   "joined_49ing_netImpact": 0,
-  "filled_model": 32032,
+  "filled_model": 32443,
   "fill_config": {
     "native_k": 40,
     "native_power": 1.5,
@@ -28,5 +28,5 @@
     "instat_catalog": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/on_net/nhl_instat_net_catalog.json",
     "fortynine_raw": "/home/runner/work/Automated-Post-Game-Reports/Automated-Post-Game-Reports/nhl-goalie-hub/metrics-warehouse/curated/fortynine/nhl_on_net_shots.json"
   },
-  "note": "On-net events=35197; net xy=35193 (100.0%); real=3161 (9.0%); model_fill=32032."
+  "note": "On-net events=35608; net xy=35604 (100.0%); real=3161 (8.9%); model_fill=32443."
 }
