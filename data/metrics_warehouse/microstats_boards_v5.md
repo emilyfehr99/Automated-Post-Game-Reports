@@ -1,6 +1,6 @@
 # Microstats boards v5 (role-safe + residuals + deltas)
 
-Generated 2027-01-02T11:32:30 · real_data_only · 916 skaters · 32 teams
+Generated 2027-01-02T20:47:19 · real_data_only · 916 skaters · 32 teams
 
 Primary entry board = **/60 volume**. Controlled-entry % is secondary (regressed, n≥25).
 
